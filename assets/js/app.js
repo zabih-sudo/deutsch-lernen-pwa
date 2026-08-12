@@ -16,6 +16,16 @@ function displayWord(entry) {
   return entry.id;
 }
 
+// The one extra grammatical form worth memorizing at a glance per word type —
+// Präteritum for verbs (the actual pain point), article+plural for nouns,
+// comparative for adjectives.
+function secondaryForm(entry) {
+  if (entry.wordType === "verb") return entry.verb.praeteritum;
+  if (entry.wordType === "noun") return `${entry.noun.artikel} · ${entry.noun.plural || "–"}`;
+  if (entry.wordType === "adjective") return entry.adjective.komparativ;
+  return "";
+}
+
 function loadFavorites() {
   try {
     return new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
@@ -61,6 +71,8 @@ function switchView(name) {
   document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
   const tabBtn = document.querySelector(`.tab-btn[data-view="${name}"]`);
   if (tabBtn) tabBtn.classList.add("active");
+  document.getElementById("search").style.display = name === "dictionary" ? "" : "none";
+  closeDrawer();
 }
 
 function renderEntryRow(entry) {
@@ -69,6 +81,7 @@ function renderEntryRow(entry) {
   row.innerHTML = `
     <span>
       <span class="word">${displayWord(entry)}</span><br>
+      <span class="secondary-form">${secondaryForm(entry)}</span><br>
       <span class="persian">${entry.persian}</span>
     </span>
     <button class="fav-toggle" aria-label="Favorit" data-id="${entry.id}">
@@ -243,14 +256,22 @@ function startQuiz(lesson) {
   renderQuizQuestion();
 }
 
+function resultMessage(ratio) {
+  if (ratio === 1) return "Perfekt getroffen.";
+  if (ratio >= 0.7) return "Stark — die sitzen bald alle.";
+  if (ratio >= 0.4) return "Guter Start, ein zweiter Durchlauf festigt's.";
+  return "Erste Runde zählt auch — nochmal drüber hilft.";
+}
+
 function renderQuizQuestion() {
   const q = state.currentLesson;
   const content = document.getElementById("quiz-content");
   if (q.index >= q.questions.length) {
+    const ratio = q.correct / q.questions.length;
     content.innerHTML = `
       <div class="quiz-result">
         <div class="score">${q.correct} / ${q.questions.length}</div>
-        <p>richtig beantwortet 🎉</p>
+        <p class="score-label">${resultMessage(ratio)}</p>
         <button id="quiz-back">Zurück zu den Lektionen</button>
       </div>
     `;
@@ -264,9 +285,11 @@ function renderQuizQuestion() {
   const entry = q.questions[q.index];
   const distractors = shuffle(state.entries.filter((e) => e.id !== entry.id)).slice(0, 3);
   const options = shuffle([entry, ...distractors]);
+  const progressPct = Math.round((q.index / q.questions.length) * 100);
 
   content.innerHTML = `
-    <div class="quiz-progress">Frage ${q.index + 1} / ${q.questions.length}</div>
+    <div class="quiz-progress-track"><div class="quiz-progress-fill" style="width:${progressPct}%"></div></div>
+    <div class="quiz-progress-label">Frage ${q.index + 1} von ${q.questions.length}</div>
     <div class="quiz-question">Was bedeutet <strong>${displayWord(entry)}</strong>?</div>
     <div class="quiz-options"></div>
   `;
@@ -278,14 +301,28 @@ function renderQuizQuestion() {
       const isCorrect = opt.id === entry.id;
       btn.classList.add(isCorrect ? "correct" : "wrong");
       if (isCorrect) q.correct++;
+      else optionsEl.querySelector(`button:nth-child(${options.indexOf(entry) + 1})`)?.classList.add("correct");
       optionsEl.querySelectorAll("button").forEach((b) => (b.disabled = true));
       setTimeout(() => {
         q.index++;
         renderQuizQuestion();
-      }, 700);
+      }, 800);
     });
     optionsEl.appendChild(btn);
   });
+}
+
+// ---------- Nav drawer (hamburger) ----------
+
+function openDrawer() {
+  document.getElementById("nav-drawer").classList.add("open");
+  document.getElementById("nav-scrim").hidden = false;
+  document.getElementById("menu-toggle").setAttribute("aria-expanded", "true");
+}
+function closeDrawer() {
+  document.getElementById("nav-drawer").classList.remove("open");
+  document.getElementById("nav-scrim").hidden = true;
+  document.getElementById("menu-toggle").setAttribute("aria-expanded", "false");
 }
 
 // ---------- Init ----------
@@ -302,6 +339,14 @@ function initNav() {
   });
   document.getElementById("back-btn").addEventListener("click", () => switchView("dictionary"));
   document.getElementById("search").addEventListener("input", (e) => renderDictionary(e.target.value));
+
+  const menuToggle = document.getElementById("menu-toggle");
+  menuToggle.addEventListener("click", () => {
+    const isOpen = document.getElementById("nav-drawer").classList.contains("open");
+    if (isOpen) closeDrawer();
+    else openDrawer();
+  });
+  document.getElementById("nav-scrim").addEventListener("click", closeDrawer);
 }
 
 async function init() {

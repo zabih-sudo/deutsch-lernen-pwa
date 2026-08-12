@@ -6,25 +6,39 @@
 <title>Deutsch Lernen — Wörterbuch</title>
 <meta name="description" content="Offline, werbefreies Deutsch-Wörterbuch mit persischer Übersetzung.">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#1a237e">
+<meta name="theme-color" content="#1C8C93">
 <link rel="icon" href="assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header class="app-header no-print">
-  <h1>Deutsch Lernen</h1>
-  <nav class="tabs">
-    <button class="tab-btn active" data-view="dictionary">Wörterbuch</button>
-    <button class="tab-btn" data-view="lessons">Lektionen</button>
-    <button class="tab-btn" data-view="favorites">Favoriten</button>
-  </nav>
+  <div class="header-row">
+    <div class="wordmark">
+      <h1>Deutsch Lernen</h1>
+      <p class="wordmark-fa">واژه‌نامه آلمانی–فارسی</p>
+    </div>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="motif-divider" aria-hidden="true"></div>
+  <input id="search" type="search" placeholder="Wort suchen (Deutsch oder Farsi) …" autocomplete="off">
 </header>
+
+<nav id="nav-drawer" class="nav-drawer no-print" aria-hidden="true">
+  <button class="tab-btn active" data-view="dictionary">📖 Wörterbuch</button>
+  <button class="tab-btn" data-view="lessons">🎯 Lektionen</button>
+  <button class="tab-btn" data-view="favorites">♥ Favoriten</button>
+</nav>
+<div id="nav-scrim" class="nav-scrim no-print" hidden></div>
 
 <main id="app">
 
   <section id="view-dictionary" class="view active">
-    <input id="search" type="search" placeholder="Wort suchen (Deutsch oder Farsi) …" autocomplete="off">
     <div id="dictionary-list" class="entry-list"></div>
   </section>
 
