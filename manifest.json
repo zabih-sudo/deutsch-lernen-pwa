@@ -1,7 +1,7 @@
 {
-  "name": "Deutsch Lernen — B2 Wörterbuch",
+  "name": "Deutsch Lernen — Wörterbuch",
   "short_name": "DE Lernen",
-  "description": "Offline-fähiges, werbefreies Deutsch-Wörterbuch mit persischer Übersetzung für Zertifikatsvorbereitung.",
+  "description": "Offline-fähiges, werbefreies Deutsch-Wörterbuch mit persischer Übersetzung.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

@@ -1,8 +1,12 @@
-# Deutsch Lernen — B2 Wörterbuch (mit Farsi)
+# Deutsch Lernen (mit Farsi)
+
+**🔗 App öffnen: https://zabih-sudo.github.io/deutsch-lernen-pwa/**
 
 Eine schlanke, werbefreie, quelloffene Progressive Web App zum Deutschlernen — Wörterbuch mit persischer Übersetzung, Favoriten, thematischen Lektionen mit Quiz, und Aussprache per Tap-to-Listen.
 
 Entstanden, weil die verfügbaren Store-Apps für Sprachlernen entweder tracken oder vor Werbung kaum benutzbar sind. Diese App macht beides bewusst nicht.
+
+Der Wortschatz startet aktuell auf B2-Niveau (Zabihs Zertifikatsvorbereitung), die App selbst ist aber nicht darauf beschränkt — offen für alle Niveaus und alle, die Deutsch lernen wollen.
 
 ## Prinzipien
 
