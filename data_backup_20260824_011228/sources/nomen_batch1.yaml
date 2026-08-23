@@ -1,0 +1,1007 @@
+# Deutsche B2-Substantive – Batch 1 (100 Einträge)
+# Kompiliert via Claude Web, 2026-08-12.
+# STATUS: topic "alltag" (10 Einträge) wurde beim Review als zu A1/A2-Niveau
+# abgelehnt und muss neu kompiliert werden -> scripts/convert_nomen.py filtert
+# diese 10 Einträge aus data/nomen.json heraus, bis ein Ersatz-Batch vorliegt.
+# Bekannter Fix: `diskriminierung` hatte plural: null, ist aber ein echter,
+# gebräuchlicher Plural ("Diskriminierungen") -> wird im Converter korrigiert.
+
+- id: wohnung
+  word_type: noun
+  topic: wohnen
+  persian: "آپارتمان"
+  example: "Nach langer Suche haben sie endlich eine bezahlbare Wohnung im Zentrum gefunden."
+  noun:
+    artikel: die
+    singular: Wohnung
+    plural: Wohnungen
+
+- id: miete
+  word_type: noun
+  topic: wohnen
+  persian: "اجاره‌بها"
+  example: "Die Miete steigt in dieser Stadt seit Jahren kontinuierlich an."
+  noun:
+    artikel: die
+    singular: Miete
+    plural: Mieten
+
+- id: vermieter
+  word_type: noun
+  topic: wohnen
+  persian: "موجر"
+  example: "Der Vermieter verlangte vor dem Einzug eine Kaution von zwei Monatsmieten."
+  noun:
+    artikel: der
+    singular: Vermieter
+    plural: Vermieter
+
+- id: nachbarschaft
+  word_type: noun
+  topic: wohnen
+  persian: "همسایگی"
+  example: "In dieser Nachbarschaft kennt fast jeder jeden."
+  noun:
+    artikel: die
+    singular: Nachbarschaft
+    plural: Nachbarschaften
+
+- id: umzug
+  word_type: noun
+  topic: wohnen
+  persian: "اسباب‌کشی"
+  example: "Der Umzug in die neue Wohnung dauerte den ganzen Samstag."
+  noun:
+    artikel: der
+    singular: Umzug
+    plural: Umzüge
+
+- id: renovierung
+  word_type: noun
+  topic: wohnen
+  persian: "بازسازی"
+  example: "Wegen der Renovierung konnten wir die Küche zwei Wochen lang nicht benutzen."
+  noun:
+    artikel: die
+    singular: Renovierung
+    plural: Renovierungen
+
+- id: mietvertrag
+  word_type: noun
+  topic: wohnen
+  persian: "قرارداد اجاره"
+  example: "Bevor du unterschreibst, solltest du den Mietvertrag genau durchlesen."
+  noun:
+    artikel: der
+    singular: Mietvertrag
+    plural: Mietverträge
+
+- id: wohngemeinschaft
+  word_type: noun
+  topic: wohnen
+  persian: "خانه اشتراکی"
+  example: "Er lebt seit dem Studium in einer Wohngemeinschaft mit drei anderen Studenten."
+  noun:
+    artikel: die
+    singular: Wohngemeinschaft
+    plural: Wohngemeinschaften
+
+- id: balkon
+  word_type: noun
+  topic: wohnen
+  persian: "بالکن"
+  example: "Im Sommer frühstücken wir am liebsten auf dem Balkon."
+  noun:
+    artikel: der
+    singular: Balkon
+    plural: Balkone
+
+- id: heizung
+  word_type: noun
+  topic: wohnen
+  persian: "سیستم گرمایش"
+  example: "Die Heizung fiel mitten im Winter plötzlich aus."
+  noun:
+    artikel: die
+    singular: Heizung
+    plural: Heizungen
+
+- id: bewerbung
+  word_type: noun
+  topic: arbeit
+  persian: "درخواست شغل"
+  example: "Sie hat ihre Bewerbung sorgfältig auf die Stelle zugeschnitten."
+  noun:
+    artikel: die
+    singular: Bewerbung
+    plural: Bewerbungen
+
+- id: arbeitgeber
+  word_type: noun
+  topic: arbeit
+  persian: "کارفرما"
+  example: "Ein guter Arbeitgeber achtet auf die Work-Life-Balance seiner Mitarbeiter."
+  noun:
+    artikel: der
+    singular: Arbeitgeber
+    plural: Arbeitgeber
+
+- id: arbeitnehmer
+  word_type: noun
+  topic: arbeit
+  persian: "کارمند / نیروی کار"
+  example: "Das neue Gesetz stärkt die Rechte der Arbeitnehmer bei Kündigungen."
+  noun:
+    artikel: der
+    singular: Arbeitnehmer
+    plural: Arbeitnehmer
+
+- id: gehalt
+  word_type: noun
+  topic: arbeit
+  persian: "حقوق"
+  example: "Nach der Beförderung wurde ihr Gehalt deutlich erhöht."
+  noun:
+    artikel: das
+    singular: Gehalt
+    plural: Gehälter
+
+- id: kuendigung
+  word_type: noun
+  topic: arbeit
+  persian: "اخراج / استعفا"
+  example: "Die Kündigung kam für ihn völlig überraschend."
+  noun:
+    artikel: die
+    singular: Kündigung
+    plural: Kündigungen
+
+- id: vorstellungsgespraech
+  word_type: noun
+  topic: arbeit
+  persian: "مصاحبه شغلی"
+  example: "Vor dem Vorstellungsgespräch war sie sehr nervös."
+  noun:
+    artikel: das
+    singular: Vorstellungsgespräch
+    plural: Vorstellungsgespräche
+
+- id: kollege
+  word_type: noun
+  topic: arbeit
+  persian: "همکار"
+  example: "Ein Kollege hat mir bei dem Problem sofort geholfen."
+  noun:
+    artikel: der
+    singular: Kollege
+    plural: Kollegen
+
+- id: teamarbeit
+  word_type: noun
+  topic: arbeit
+  persian: "کار گروهی"
+  example: "In diesem Projekt kommt es besonders auf gute Teamarbeit an."
+  noun:
+    artikel: die
+    singular: Teamarbeit
+    plural: null
+
+- id: ueberstunde
+  word_type: noun
+  topic: arbeit
+  persian: "اضافه‌کاری"
+  example: "Wegen des Projekts musste er diese Woche viele Überstunden machen."
+  noun:
+    artikel: die
+    singular: Überstunde
+    plural: Überstunden
+
+- id: karriere
+  word_type: noun
+  topic: arbeit
+  persian: "مسیر شغلی"
+  example: "Für ihre Karriere ist sie bereit, ins Ausland zu ziehen."
+  noun:
+    artikel: die
+    singular: Karriere
+    plural: Karrieren
+
+- id: ausbildung
+  word_type: noun
+  topic: bildung
+  persian: "آموزش حرفه‌ای"
+  example: "Nach dem Schulabschluss begann er eine Ausbildung zum Elektriker."
+  noun:
+    artikel: die
+    singular: Ausbildung
+    plural: Ausbildungen
+
+- id: pruefung
+  word_type: noun
+  topic: bildung
+  persian: "امتحان"
+  example: "Die mündliche Prüfung fand am letzten Tag des Semesters statt."
+  noun:
+    artikel: die
+    singular: Prüfung
+    plural: Prüfungen
+
+- id: zeugnis
+  word_type: noun
+  topic: bildung
+  persian: "کارنامه"
+  example: "Mit diesem Zeugnis kann sie sich an fast jeder Universität bewerben."
+  noun:
+    artikel: das
+    singular: Zeugnis
+    plural: Zeugnisse
+
+- id: studiengang
+  word_type: noun
+  topic: bildung
+  persian: "رشته تحصیلی"
+  example: "Der Studiengang wurde vor zwei Jahren komplett neu strukturiert."
+  noun:
+    artikel: der
+    singular: Studiengang
+    plural: Studiengänge
+
+- id: vorlesung
+  word_type: noun
+  topic: bildung
+  persian: "کلاس دانشگاهی"
+  example: "Die Vorlesung über Wirtschaftspolitik war überraschend gut besucht."
+  noun:
+    artikel: die
+    singular: Vorlesung
+    plural: Vorlesungen
+
+- id: hausaufgabe
+  word_type: noun
+  topic: bildung
+  persian: "تکلیف"
+  example: "Die Kinder machen ihre Hausaufgaben normalerweise direkt nach der Schule."
+  noun:
+    artikel: die
+    singular: Hausaufgabe
+    plural: Hausaufgaben
+
+- id: stipendium
+  word_type: noun
+  topic: bildung
+  persian: "بورس تحصیلی"
+  example: "Ohne das Stipendium hätte sie sich das Auslandssemester nicht leisten können."
+  noun:
+    artikel: das
+    singular: Stipendium
+    plural: Stipendien
+
+- id: lehrplan
+  word_type: noun
+  topic: bildung
+  persian: "برنامه درسی"
+  example: "Der neue Lehrplan legt mehr Wert auf digitale Kompetenzen."
+  noun:
+    artikel: der
+    singular: Lehrplan
+    plural: Lehrpläne
+
+- id: fortbildung
+  word_type: noun
+  topic: bildung
+  persian: "آموزش تکمیلی"
+  example: "Die Firma bietet ihren Angestellten regelmäßig kostenlose Fortbildungen an."
+  noun:
+    artikel: die
+    singular: Fortbildung
+    plural: Fortbildungen
+
+- id: abschluss
+  word_type: noun
+  topic: bildung
+  persian: "مدرک تحصیلی"
+  example: "Mit ihrem Abschluss in Biologie fand sie schnell eine Stelle."
+  noun:
+    artikel: der
+    singular: Abschluss
+    plural: Abschlüsse
+
+- id: krankenkasse
+  word_type: noun
+  topic: gesundheit
+  persian: "بیمه درمانی"
+  example: "Die Krankenkasse übernimmt die Kosten für die Behandlung nur teilweise."
+  noun:
+    artikel: die
+    singular: Krankenkasse
+    plural: Krankenkassen
+
+- id: behandlung
+  word_type: noun
+  topic: gesundheit
+  persian: "درمان"
+  example: "Die Behandlung dauerte mehrere Wochen, war aber am Ende erfolgreich."
+  noun:
+    artikel: die
+    singular: Behandlung
+    plural: Behandlungen
+
+- id: impfung
+  word_type: noun
+  topic: gesundheit
+  persian: "واکسیناسیون"
+  example: "Vor der Reise ließ sie sich noch eine Impfung geben."
+  noun:
+    artikel: die
+    singular: Impfung
+    plural: Impfungen
+
+- id: facharzt
+  word_type: noun
+  topic: gesundheit
+  persian: "پزشک متخصص"
+  example: "Der Hausarzt überwies ihn zu einem Facharzt für Orthopädie."
+  noun:
+    artikel: der
+    singular: Facharzt
+    plural: Fachärzte
+
+- id: erkaeltung
+  word_type: noun
+  topic: gesundheit
+  persian: "سرماخوردگی"
+  example: "Wegen einer schweren Erkältung konnte er drei Tage nicht arbeiten."
+  noun:
+    artikel: die
+    singular: Erkältung
+    plural: Erkältungen
+
+- id: ernaehrung
+  word_type: noun
+  topic: gesundheit
+  persian: "تغذیه"
+  example: "Eine ausgewogene Ernährung ist wichtig für die Gesundheit."
+  noun:
+    artikel: die
+    singular: Ernährung
+    plural: null
+
+- id: rezept
+  word_type: noun
+  topic: gesundheit
+  persian: "نسخه پزشکی"
+  example: "Ohne Rezept bekommt man dieses Medikament nicht in der Apotheke."
+  noun:
+    artikel: das
+    singular: Rezept
+    plural: Rezepte
+
+- id: krankenversicherung
+  word_type: noun
+  topic: gesundheit
+  persian: "بیمه سلامت"
+  example: "In Österreich ist eine Krankenversicherung gesetzlich verpflichtend."
+  noun:
+    artikel: die
+    singular: Krankenversicherung
+    plural: Krankenversicherungen
+
+- id: beschwerde
+  word_type: noun
+  topic: gesundheit
+  persian: "شکایت جسمی"
+  example: "Er ging wegen anhaltender Beschwerden im Rücken zum Arzt."
+  noun:
+    artikel: die
+    singular: Beschwerde
+    plural: Beschwerden
+
+- id: genesung
+  word_type: noun
+  topic: gesundheit
+  persian: "بهبودی"
+  example: "Wir wünschen dir eine gute und schnelle Genesung."
+  noun:
+    artikel: die
+    singular: Genesung
+    plural: null
+
+- id: umweltschutz
+  word_type: noun
+  topic: umwelt
+  persian: "حفاظت از محیط‌زیست"
+  example: "Der Umweltschutz spielt in der Politik der Stadt eine immer größere Rolle."
+  noun:
+    artikel: der
+    singular: Umweltschutz
+    plural: null
+
+- id: klimawandel
+  word_type: noun
+  topic: umwelt
+  persian: "تغییرات اقلیمی"
+  example: "Der Klimawandel verändert die Landwirtschaft in vielen Regionen der Welt."
+  noun:
+    artikel: der
+    singular: Klimawandel
+    plural: null
+
+- id: muelltrennung
+  word_type: noun
+  topic: umwelt
+  persian: "تفکیک زباله"
+  example: "In Deutschland wird die Mülltrennung sehr genau genommen."
+  noun:
+    artikel: die
+    singular: Mülltrennung
+    plural: null
+
+- id: nachhaltigkeit
+  word_type: noun
+  topic: umwelt
+  persian: "پایداری زیست‌محیطی"
+  example: "Das Unternehmen wirbt inzwischen stark mit dem Thema Nachhaltigkeit."
+  noun:
+    artikel: die
+    singular: Nachhaltigkeit
+    plural: null
+
+- id: abgas
+  word_type: noun
+  topic: umwelt
+  persian: "گاز آلاینده خروجی"
+  example: "Die Abgase der alten Fabrik belasten die Luft in der Umgebung."
+  noun:
+    artikel: das
+    singular: Abgas
+    plural: Abgase
+
+- id: ressource
+  word_type: noun
+  topic: umwelt
+  persian: "منبع طبیعی"
+  example: "Wir müssen sorgfältiger mit den natürlichen Ressourcen der Erde umgehen."
+  noun:
+    artikel: die
+    singular: Ressource
+    plural: Ressourcen
+
+- id: treibhauseffekt
+  word_type: noun
+  topic: umwelt
+  persian: "اثر گلخانه‌ای"
+  example: "Der Treibhauseffekt wird durch den steigenden CO2-Ausstoß verstärkt."
+  noun:
+    artikel: der
+    singular: Treibhauseffekt
+    plural: null
+
+- id: artenvielfalt
+  word_type: noun
+  topic: umwelt
+  persian: "تنوع زیستی"
+  example: "Die Abholzung der Wälder bedroht die Artenvielfalt in der Region."
+  noun:
+    artikel: die
+    singular: Artenvielfalt
+    plural: null
+
+- id: recycling
+  word_type: noun
+  topic: umwelt
+  persian: "بازیافت"
+  example: "Recycling allein reicht nicht aus, um das Müllproblem zu lösen."
+  noun:
+    artikel: das
+    singular: Recycling
+    plural: null
+
+- id: umweltverschmutzung
+  word_type: noun
+  topic: umwelt
+  persian: "آلودگی محیط‌زیست"
+  example: "Die Umweltverschmutzung in Großstädten nimmt trotz aller Maßnahmen weiter zu."
+  noun:
+    artikel: die
+    singular: Umweltverschmutzung
+    plural: null
+
+- id: geraet
+  word_type: noun
+  topic: technik
+  persian: "دستگاه"
+  example: "Das neue Gerät ist deutlich leiser als das alte Modell."
+  noun:
+    artikel: das
+    singular: Gerät
+    plural: Geräte
+
+- id: anwendung
+  word_type: noun
+  topic: technik
+  persian: "کاربرد / برنامه"
+  example: "Diese Anwendung wird inzwischen von Millionen Menschen täglich genutzt."
+  noun:
+    artikel: die
+    singular: Anwendung
+    plural: Anwendungen
+
+- id: datenschutz
+  word_type: noun
+  topic: technik
+  persian: "حفاظت از داده‌ها"
+  example: "Beim Datenschutz gelten in Europa besonders strenge Regeln."
+  noun:
+    artikel: der
+    singular: Datenschutz
+    plural: null
+
+- id: software
+  word_type: noun
+  topic: technik
+  persian: "نرم‌افزار"
+  example: "Die Firma entwickelt Software für kleine und mittlere Unternehmen."
+  noun:
+    artikel: die
+    singular: Software
+    plural: null
+
+- id: netzwerk
+  word_type: noun
+  topic: technik
+  persian: "شبکه"
+  example: "Das gesamte Netzwerk fiel wegen eines technischen Fehlers für zwei Stunden aus."
+  noun:
+    artikel: das
+    singular: Netzwerk
+    plural: Netzwerke
+
+- id: speicher
+  word_type: noun
+  topic: technik
+  persian: "حافظه"
+  example: "Der Speicher des Geräts war schon nach kurzer Zeit voll."
+  noun:
+    artikel: der
+    singular: Speicher
+    plural: Speicher
+
+- id: entwicklung
+  word_type: noun
+  topic: technik
+  persian: "توسعه"
+  example: "Die Entwicklung der neuen App hat fast ein ganzes Jahr gedauert."
+  noun:
+    artikel: die
+    singular: Entwicklung
+    plural: Entwicklungen
+
+- id: sicherheitsluecke
+  word_type: noun
+  topic: technik
+  persian: "نقطه‌ضعف امنیتی"
+  example: "Die Sicherheitslücke wurde entdeckt, bevor sie ausgenutzt werden konnte."
+  noun:
+    artikel: die
+    singular: Sicherheitslücke
+    plural: Sicherheitslücken
+
+- id: bildschirm
+  word_type: noun
+  topic: technik
+  persian: "صفحه نمایش"
+  example: "Der Bildschirm ihres Laptops ging plötzlich schwarz."
+  noun:
+    artikel: der
+    singular: Bildschirm
+    plural: Bildschirme
+
+- id: verschluesselung
+  word_type: noun
+  topic: technik
+  persian: "رمزگذاری"
+  example: "Ohne Verschlüsselung wären die übertragenen Daten leicht abzufangen."
+  noun:
+    artikel: die
+    singular: Verschlüsselung
+    plural: Verschlüsselungen
+
+- id: reiseziel
+  word_type: noun
+  topic: reisen
+  persian: "مقصد سفر"
+  example: "Ihr nächstes Reiseziel steht schon seit Monaten fest."
+  noun:
+    artikel: das
+    singular: Reiseziel
+    plural: Reiseziele
+
+- id: gepaeck
+  word_type: noun
+  topic: reisen
+  persian: "بار سفر / چمدان"
+  example: "Am Flughafen ging leider ein Teil des Gepäcks verloren."
+  noun:
+    artikel: das
+    singular: Gepäck
+    plural: null
+
+- id: unterkunft
+  word_type: noun
+  topic: reisen
+  persian: "محل اقامت"
+  example: "Eine günstige Unterkunft in der Innenstadt zu finden war schwieriger als gedacht."
+  noun:
+    artikel: die
+    singular: Unterkunft
+    plural: Unterkünfte
+
+- id: sehenswuerdigkeit
+  word_type: noun
+  topic: reisen
+  persian: "جاذبه گردشگری"
+  example: "Diese Sehenswürdigkeit zieht jedes Jahr Millionen Touristen an."
+  noun:
+    artikel: die
+    singular: Sehenswürdigkeit
+    plural: Sehenswürdigkeiten
+
+- id: anschlussflug
+  word_type: noun
+  topic: reisen
+  persian: "پرواز ارتباطی"
+  example: "Wegen der Verspätung verpasste sie ihren Anschlussflug nach Wien."
+  noun:
+    artikel: der
+    singular: Anschlussflug
+    plural: Anschlussflüge
+
+- id: reisepass
+  word_type: noun
+  topic: reisen
+  persian: "گذرنامه"
+  example: "Vergiss nicht, deinen Reisepass rechtzeitig zu verlängern."
+  noun:
+    artikel: der
+    singular: Reisepass
+    plural: Reisepässe
+
+- id: verspaetung
+  word_type: noun
+  topic: reisen
+  persian: "تأخیر"
+  example: "Der Zug hatte wegen eines technischen Defekts fast eine Stunde Verspätung."
+  noun:
+    artikel: die
+    singular: Verspätung
+    plural: Verspätungen
+
+- id: grenzkontrolle
+  word_type: noun
+  topic: reisen
+  persian: "کنترل مرزی"
+  example: "An der Grenzkontrolle mussten alle Passagiere ihre Papiere vorzeigen."
+  noun:
+    artikel: die
+    singular: Grenzkontrolle
+    plural: Grenzkontrollen
+
+- id: reiseveranstalter
+  word_type: noun
+  topic: reisen
+  persian: "تور اپراتور"
+  example: "Der Reiseveranstalter bot als Entschädigung einen Gutschein an."
+  noun:
+    artikel: der
+    singular: Reiseveranstalter
+    plural: Reiseveranstalter
+
+- id: fahrplan
+  word_type: noun
+  topic: reisen
+  persian: "برنامه حرکت"
+  example: "Wegen der Bauarbeiten gilt am Wochenende ein geänderter Fahrplan."
+  noun:
+    artikel: der
+    singular: Fahrplan
+    plural: Fahrpläne
+
+- id: vorurteil
+  word_type: noun
+  topic: gesellschaft
+  persian: "پیش‌داوری"
+  example: "Viele Vorurteile gegenüber Zuwanderern beruhen auf mangelndem Kontakt."
+  noun:
+    artikel: das
+    singular: Vorurteil
+    plural: Vorurteile
+
+- id: gleichberechtigung
+  word_type: noun
+  topic: gesellschaft
+  persian: "برابری حقوق"
+  example: "Für echte Gleichberechtigung braucht es mehr als nur Gesetze."
+  noun:
+    artikel: die
+    singular: Gleichberechtigung
+    plural: null
+
+- id: integration
+  word_type: noun
+  topic: gesellschaft
+  persian: "ادغام اجتماعی"
+  example: "Sprachkurse spielen bei der Integration eine entscheidende Rolle."
+  noun:
+    artikel: die
+    singular: Integration
+    plural: null
+
+- id: generation
+  word_type: noun
+  topic: gesellschaft
+  persian: "نسل"
+  example: "Die jüngere Generation nutzt soziale Medien ganz anders als ihre Eltern."
+  noun:
+    artikel: die
+    singular: Generation
+    plural: Generationen
+
+- id: mitbestimmung
+  word_type: noun
+  topic: gesellschaft
+  persian: "مشارکت در تصمیم‌گیری"
+  example: "Die Mitbestimmung der Angestellten wurde im neuen Betriebsrat gestärkt."
+  noun:
+    artikel: die
+    singular: Mitbestimmung
+    plural: null
+
+- id: minderheit
+  word_type: noun
+  topic: gesellschaft
+  persian: "اقلیت"
+  example: "Die Rechte von Minderheiten sind in der Verfassung ausdrücklich geschützt."
+  noun:
+    artikel: die
+    singular: Minderheit
+    plural: Minderheiten
+
+- id: ehrenamt
+  word_type: noun
+  topic: gesellschaft
+  persian: "کار داوطلبانه"
+  example: "Sie kümmert sich neben ihrem Beruf ehrenamtlich um geflüchtete Kinder."
+  noun:
+    artikel: das
+    singular: Ehrenamt
+    plural: Ehrenämter
+
+- id: toleranz
+  word_type: noun
+  topic: gesellschaft
+  persian: "بردباری / تحمل"
+  example: "Toleranz gegenüber anderen Meinungen ist eine Grundlage der Demokratie."
+  noun:
+    artikel: die
+    singular: Toleranz
+    plural: null
+
+- id: diskriminierung
+  word_type: noun
+  topic: gesellschaft
+  persian: "تبعیض"
+  example: "Diskriminierung am Arbeitsplatz ist in vielen Ländern gesetzlich verboten."
+  noun:
+    artikel: die
+    singular: Diskriminierung
+    plural: null
+
+- id: zusammenhalt
+  word_type: noun
+  topic: gesellschaft
+  persian: "همبستگی"
+  example: "In der Krise zeigte sich ein bemerkenswerter Zusammenhalt in der Nachbarschaft."
+  noun:
+    artikel: der
+    singular: Zusammenhalt
+    plural: null
+
+- id: konjunktur
+  word_type: noun
+  topic: wirtschaft
+  persian: "وضعیت اقتصادی"
+  example: "Die Konjunktur hat sich im letzten Quartal deutlich abgeschwächt."
+  noun:
+    artikel: die
+    singular: Konjunktur
+    plural: null
+
+- id: inflation
+  word_type: noun
+  topic: wirtschaft
+  persian: "تورم"
+  example: "Die hohe Inflation macht vielen Haushalten das Leben derzeit schwer."
+  noun:
+    artikel: die
+    singular: Inflation
+    plural: null
+
+- id: arbeitsmarkt
+  word_type: noun
+  topic: wirtschaft
+  persian: "بازار کار"
+  example: "Der Arbeitsmarkt in dieser Branche erholt sich nur langsam."
+  noun:
+    artikel: der
+    singular: Arbeitsmarkt
+    plural: Arbeitsmärkte
+
+- id: unternehmen
+  word_type: noun
+  topic: wirtschaft
+  persian: "شرکت"
+  example: "Das Unternehmen plant, im nächsten Jahr zwanzig neue Mitarbeiter einzustellen."
+  noun:
+    artikel: das
+    singular: Unternehmen
+    plural: Unternehmen
+
+- id: wettbewerb
+  word_type: noun
+  topic: wirtschaft
+  persian: "رقابت"
+  example: "Der Wettbewerb zwischen den beiden Firmen wurde in den letzten Jahren härter."
+  noun:
+    artikel: der
+    singular: Wettbewerb
+    plural: Wettbewerbe
+
+- id: investition
+  word_type: noun
+  topic: wirtschaft
+  persian: "سرمایه‌گذاری"
+  example: "Die Investition in neue Maschinen hat sich schon nach zwei Jahren gelohnt."
+  noun:
+    artikel: die
+    singular: Investition
+    plural: Investitionen
+
+- id: haushalt
+  word_type: noun
+  topic: wirtschaft
+  persian: "بودجه"
+  example: "Der städtische Haushalt sieht für nächstes Jahr weniger Ausgaben vor."
+  noun:
+    artikel: der
+    singular: Haushalt
+    plural: Haushalte
+
+- id: steuer
+  word_type: noun
+  topic: wirtschaft
+  persian: "مالیات"
+  example: "Nach der Reform zahlen kleine Unternehmen weniger Steuern."
+  noun:
+    artikel: die
+    singular: Steuer
+    plural: Steuern
+
+- id: konsument
+  word_type: noun
+  topic: wirtschaft
+  persian: "مصرف‌کننده"
+  example: "Immer mehr Konsumenten achten beim Einkauf auf Nachhaltigkeit."
+  noun:
+    artikel: der
+    singular: Konsument
+    plural: Konsumenten
+
+- id: lieferkette
+  word_type: noun
+  topic: wirtschaft
+  persian: "زنجیره تأمین"
+  example: "Die globale Lieferkette wurde durch die Krise stark gestört."
+  noun:
+    artikel: die
+    singular: Lieferkette
+    plural: Lieferketten
+
+- id: termin
+  word_type: noun
+  topic: alltag
+  persian: "قرار ملاقات"
+  example: "Ich habe morgen einen Termin beim Zahnarzt."
+  noun:
+    artikel: der
+    singular: Termin
+    plural: Termine
+
+- id: besorgung
+  word_type: noun
+  topic: alltag
+  persian: "کار روزمره"
+  example: "Nach der Arbeit muss ich noch ein paar Besorgungen erledigen."
+  noun:
+    artikel: die
+    singular: Besorgung
+    plural: Besorgungen
+
+- id: gewohnheit
+  word_type: noun
+  topic: alltag
+  persian: "عادت"
+  example: "Sich eine neue Gewohnheit anzutrainieren dauert oft länger als gedacht."
+  noun:
+    artikel: die
+    singular: Gewohnheit
+    plural: Gewohnheiten
+
+- id: verabredung
+  word_type: noun
+  topic: alltag
+  persian: "قرار ملاقات"
+  example: "Sie musste die Verabredung kurzfristig absagen."
+  noun:
+    artikel: die
+    singular: Verabredung
+    plural: Verabredungen
+
+- id: erledigung
+  word_type: noun
+  topic: alltag
+  persian: "انجام کار"
+  example: "Am Samstag bleibt meistens Zeit für alle offenen Erledigungen."
+  noun:
+    artikel: die
+    singular: Erledigung
+    plural: Erledigungen
+
+- id: alltagsroutine
+  word_type: noun
+  topic: alltag
+  persian: "روتین روزانه"
+  example: "Der Umzug hat ihre gesamte Alltagsroutine durcheinandergebracht."
+  noun:
+    artikel: die
+    singular: Alltagsroutine
+    plural: Alltagsroutinen
+
+- id: einkaufsliste
+  word_type: noun
+  topic: alltag
+  persian: "لیست خرید"
+  example: "Er hatte die Einkaufsliste zu Hause vergessen und kaufte nur die Hälfte."
+  noun:
+    artikel: die
+    singular: Einkaufsliste
+    plural: Einkaufslisten
+
+- id: verkehrsmittel
+  word_type: noun
+  topic: alltag
+  persian: "وسیله نقلیه"
+  example: "In der Stadt nutzt sie fast ausschließlich öffentliche Verkehrsmittel."
+  noun:
+    artikel: das
+    singular: Verkehrsmittel
+    plural: Verkehrsmittel
+
+- id: nachbar
+  word_type: noun
+  topic: alltag
+  persian: "همسایه"
+  example: "Unser Nachbar gießt im Urlaub immer unsere Pflanzen."
+  noun:
+    artikel: der
+    singular: Nachbar
+    plural: Nachbarn
+
+- id: freizeit
+  word_type: noun
+  topic: alltag
+  persian: "اوقات فراغت"
+  example: "In ihrer Freizeit geht sie am liebsten klettern."
+  noun:
+    artikel: die
+    singular: Freizeit
+    plural: null

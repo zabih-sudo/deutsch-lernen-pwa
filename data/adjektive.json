@@ -292,5 +292,8705 @@
    "komparativ": "zweckmäßiger",
    "superlativ": "am zweckmäßigsten"
   }
+ },
+ {
+  "id": "k0",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wer schläft und ist von Sorgen freier?\nDer Tod belauscht die stille Nacht\nSo wie des Nilstroms Ungeheuer",
+  "adjective": {
+   "grundform": "frei",
+   "komparativ": "freier",
+   "superlativ": "am freiesten"
+  },
+  "synonyms": [
+   "freiheitlich",
+   "gratis",
+   "kostenlos",
+   "liberal",
+   "ungebunden",
+   "ungezwungen"
+  ]
+ },
+ {
+  "id": "k6",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "synonym",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "synonymisch"
+  ]
+ },
+ {
+  "id": "k8",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Der Arm ist ab.",
+  "adjective": {
+   "grundform": "ab",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k9",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abaxial",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k10",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abdominal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k11",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abdominales",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k12",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "aberrant",
+   "komparativ": "aberranter",
+   "superlativ": "am aberrantesten"
+  }
+ },
+ {
+  "id": "k13",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abnormal",
+   "komparativ": "abnormaler",
+   "superlativ": "am abnormalsten"
+  }
+ },
+ {
+  "id": "k14",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "aboral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k15",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abortive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k16",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abrasive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k17",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abrupt",
+   "komparativ": "abrupter",
+   "superlativ": "am abruptesten"
+  },
+  "synonyms": [
+   "jäh",
+   "plötzlich",
+   "schlagartig"
+  ]
+ },
+ {
+  "id": "k18",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "hab lust auf ne runde zocken, kommst du on?",
+  "adjective": {
+   "grundform": "on",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k19",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "absent",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k20",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "absenter",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k21",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abstinent",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k22",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abstruse",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k23",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "plural",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "pluralistisch"
+  ]
+ },
+ {
+  "id": "k26",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "in",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k28",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "orange",
+   "komparativ": "oranger",
+   "superlativ": "am orangesten"
+  }
+ },
+ {
+  "id": "k34",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "qualitative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k35",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dick",
+   "komparativ": "dicker",
+   "superlativ": "am dicksten"
+  }
+ },
+ {
+  "id": "k36",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "flatulent",
+   "komparativ": "flatulenter",
+   "superlativ": "am flatulentesten"
+  }
+ },
+ {
+  "id": "k37",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "transfinite",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k40",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "transitive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k41",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Und das Lichterspiel auf dem Fluß, das sanfte Schwanken der langen Angelrute, die Aufregung beim Anbeißen und Ziehen und die eigentümliche Freude, wenn man einen kühlen, feisten, schwänzelnden Fisch in der Hand hielt!",
+  "adjective": {
+   "grundform": "feist",
+   "komparativ": "feister",
+   "superlativ": "am feistesten"
+  }
+ },
+ {
+  "id": "k43",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "So dunkel und schauerlich die Gruft aussah, wenn man durch die blinden, bestaubten Scheibchen der kleinen Fenster hineinblickte, so hell und freundlich war oben die Kirche.",
+  "adjective": {
+   "grundform": "hell",
+   "komparativ": "heller",
+   "superlativ": "am hellsten"
+  }
+ },
+ {
+  "id": "k50",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "urban",
+   "komparativ": "urbaner",
+   "superlativ": "am urbansten"
+  },
+  "synonyms": [
+   "städtisch"
+  ]
+ },
+ {
+  "id": "k56",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "global",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "weltweit"
+  ]
+ },
+ {
+  "id": "k58",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "mobile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k60",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "digital",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k61",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Werden dich in kurzem binden/ Erdgeist, deine Zeit ist um",
+  "adjective": {
+   "grundform": "um",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k62",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pseudonym",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k64",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "1552, Hans Gerle, Ein Newes sehr künstlichs Lautenbuch (printed in Nürnberg)",
+  "adjective": {
+   "grundform": "new",
+   "komparativ": "newer",
+   "superlativ": "am newesten"
+  }
+ },
+ {
+  "id": "k65",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "absolute",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k66",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "absurd",
+   "komparativ": "absurder",
+   "superlativ": "am absurdesten"
+  },
+  "synonyms": [
+   "widersinnig"
+  ]
+ },
+ {
+  "id": "k67",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abundant",
+   "komparativ": "abundanter",
+   "superlativ": "am abundantesten"
+  }
+ },
+ {
+  "id": "k71",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "derivative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k76",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "mental",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k78",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "beige",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k79",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "2009, Mark Billingham (English text) and Isabella Bruckmaier (translated from English into German), Das Blut der Opfer. Ein Inspector-Thorne-Roman, Goldmann",
+  "adjective": {
+   "grundform": "pink",
+   "komparativ": "pinker",
+   "superlativ": "am pinksten"
+  }
+ },
+ {
+  "id": "k83",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dual",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k84",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Linien meines Schreibpapiers laufen exakt parallel.",
+  "adjective": {
+   "grundform": "parallel",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k85",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "polygonal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k86",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rational",
+   "komparativ": "rationaler",
+   "superlativ": "am rationalsten"
+  }
+ },
+ {
+  "id": "k87",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "irrational",
+   "komparativ": "irrationaler",
+   "superlativ": "am irrationalsten"
+  }
+ },
+ {
+  "id": "k91",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ist der Schalter an oder aus? [= Ist der Schalter an- oder ausgeschaltet?]",
+  "adjective": {
+   "grundform": "an",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "angeschaltet",
+   "ein",
+   "eingeschaltet"
+  ]
+ },
+ {
+  "id": "k95",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "affirmative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k97",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "arm dran sein",
+  "adjective": {
+   "grundform": "arm",
+   "komparativ": "ärmer",
+   "superlativ": "am ärmsten"
+  }
+ },
+ {
+  "id": "k98",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "attributive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k100",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich zahle 800 € warm für meine Wohnung.",
+  "adjective": {
+   "grundform": "warm",
+   "komparativ": "wärmer",
+   "superlativ": "am wärmsten"
+  },
+  "synonyms": [
+   "schwul"
+  ]
+ },
+ {
+  "id": "k101",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Musik war echt cool.",
+  "adjective": {
+   "grundform": "cool",
+   "komparativ": "cooler",
+   "superlativ": "am coolsten"
+  },
+  "synonyms": [
+   "brilliant",
+   "geil",
+   "genial",
+   "lässig",
+   "ruhig"
+  ]
+ },
+ {
+  "id": "k107",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "anterior",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k108",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "aquamarine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k109",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "finale",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k110",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "khaki",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k112",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "ultramarine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k137",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Dass man Corona bisher nicht hatte, heißt nicht, dass man für alle Zeit safe ist.",
+  "adjective": {
+   "grundform": "safe",
+   "komparativ": "safer",
+   "superlativ": "am safesten"
+  },
+  "synonyms": [
+   "sicher"
+  ]
+ },
+ {
+  "id": "k138",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "oral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k139",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pedant",
+   "komparativ": "pedanter",
+   "superlativ": "am pedantesten"
+  },
+  "synonyms": [
+   "engstirnig",
+   "kleinkariert",
+   "kleinlich",
+   "peinlich genau",
+   "penibel",
+   "pingelig",
+   "schulmeisterlich",
+   "übergenau",
+   "überpeinlich"
+  ]
+ },
+ {
+  "id": "k143",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "molar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k144",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Schraube muss nachgezogen werden; sie ist etwas lose.",
+  "adjective": {
+   "grundform": "lose",
+   "komparativ": "loser",
+   "superlativ": "am losesten"
+  }
+ },
+ {
+  "id": "k148",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Auf Youtube, Instagram und Twitter schreibt und spricht die Redaktion etwa über vergessene trans Personen aus der Geschichte, trans Rechte und Transphobie. In der Redaktion von XY Média in Paris sind alle 18 Mitarbeitenden transgender.",
+  "adjective": {
+   "grundform": "transgender",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k149",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "wilde",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k150",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Seine Eltern waren streng katholische Kirchgänger, aber liberal gegenüber ihren Kindern.",
+  "adjective": {
+   "grundform": "liberal",
+   "komparativ": "liberaler",
+   "superlativ": "am liberalsten"
+  }
+ },
+ {
+  "id": "k151",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "down",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k152",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "human",
+   "komparativ": "humaner",
+   "superlativ": "am humansten"
+  },
+  "synonyms": [
+   "menschlich"
+  ]
+ },
+ {
+  "id": "k159",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Es waren einmal ein Holzfäller und seine Frau, die zwar derbe am Hustlen waren, aber trotzdem so broke, dass jeder Hartzer dagegen der übelste Gönnjamin gewesen wäre. Die Frau wusste irgendwann nicht mehr weiter mit ihrem Life, und sie so: »Habibi, setz mal die Kinder im Wald aus, wir können die echt nicht auch noch mit durchfüttern.«",
+  "adjective": {
+   "grundform": "broke",
+   "komparativ": "broker",
+   "superlativ": "am broksten"
+  },
+  "synonyms": [
+   "pleite"
+  ]
+ },
+ {
+  "id": "k162",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Blonde Haare sind vor allem bei den Völkern germanischer und slawischer Abstammung verbreitet.",
+  "adjective": {
+   "grundform": "blond",
+   "komparativ": "blonder",
+   "superlativ": "am blondesten"
+  },
+  "synonyms": [
+   "fahl",
+   "gelb",
+   "hell"
+  ]
+ },
+ {
+  "id": "k163",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "blonde",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k164",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich war die letzte Woche krank, aber inzwischen bin ich wieder fit.",
+  "adjective": {
+   "grundform": "fit",
+   "komparativ": "fitter",
+   "superlativ": "am fittesten"
+  }
+ },
+ {
+  "id": "k165",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er blieb ihr immer hold.",
+  "adjective": {
+   "grundform": "hold",
+   "komparativ": "holder",
+   "superlativ": "am holdesten"
+  },
+  "synonyms": [
+   "ergeben",
+   "treu",
+   "zugetan"
+  ]
+ },
+ {
+  "id": "k171",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "deutscher",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k172",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "legal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k173",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "ideal",
+   "komparativ": "idealer",
+   "superlativ": "am idealsten"
+  }
+ },
+ {
+  "id": "k174",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Keine Ahnung, kann nur sie beantworten. Aber Gegenfrage: Ist man automatisch straight, nur weil man gerade einen Boyfriend hat?",
+  "adjective": {
+   "grundform": "straight",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "direkt",
+   "sofort"
+  ]
+ },
+ {
+  "id": "k175",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "verbal",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "mündlich"
+  ]
+ },
+ {
+  "id": "k176",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pronominal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k177",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "separate",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k180",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "simple",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k181",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Hiedurch nun, daß das Einfache in der Abſtraction vom Einfachen im Obiect ganz unterſchieden iſt und daß das Ich, welches im erſteren Verſtande gar keine Mannigfaltigkeit in ſich faßt, im zweiten, da es die Seele ſelbſt bedeutet, ein ſehr complexer Begriff ſeyn kan, nemlich ſehr vieles unter ſich zu enthalten und zu bezeichnen, entdecke ich einen Paralogism.",
+  "adjective": {
+   "grundform": "complex",
+   "komparativ": "complexer",
+   "superlativ": "am complexesten"
+  }
+ },
+ {
+  "id": "k186",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Seine Gefühle ihr gegenüber sind ambivalent, sowohl positiv als auch negativ.",
+  "adjective": {
+   "grundform": "ambivalent",
+   "komparativ": "ambivalenter",
+   "superlativ": "am ambivalentesten"
+  }
+ },
+ {
+  "id": "k187",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "arid",
+   "komparativ": "arider",
+   "superlativ": "am aridesten"
+  }
+ },
+ {
+  "id": "k188",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "„Wie soll das denn gehen?“ ― „Was’n das für ’ne scheiß bourgeoise Fragestellung, hm? Wir machen das! Und wenn wir dabei draufgehen!“",
+  "adjective": {
+   "grundform": "bourgeois",
+   "komparativ": "bourgeoiser",
+   "superlativ": "am bourgeoisesten"
+  },
+  "synonyms": [
+   "bürgerlich",
+   "spießig"
+  ]
+ },
+ {
+  "id": "k190",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "diminutive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k191",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "volatile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k197",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Von der Formulierung, „Sozialdemokratinnen und Sozialdemokraten sind nicht bei denen, die sich für was Besseres halten“, ist der Weg nicht weit zu einer Erzählung von der elitären neuen Mittelklasse, die sich auf Kosten der arbeitenden Bevölkerung bereichert und den Mainstream diktiert, einen woken, natürlich.",
+  "adjective": {
+   "grundform": "woke",
+   "komparativ": "woker",
+   "superlativ": "am wokesten"
+  }
+ },
+ {
+  "id": "k198",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "woken",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k200",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bi",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k201",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich mag kein Bier, das ist mir zu bitter.",
+  "adjective": {
+   "grundform": "bitter",
+   "komparativ": "bitterer",
+   "superlativ": "am bittersten"
+  }
+ },
+ {
+  "id": "k204",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Nenas Image ist so clean, daß ein paar Zeitschriften nun nach dunklen Punkten suchen und sie erfinden, weil nichts zu finden ist.",
+  "adjective": {
+   "grundform": "clean",
+   "komparativ": "cleaner",
+   "superlativ": "am cleansten"
+  }
+ },
+ {
+  "id": "k208",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vif",
+   "komparativ": "vifer",
+   "superlativ": "am vifsten"
+  }
+ },
+ {
+  "id": "k210",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "different",
+   "komparativ": "differenter",
+   "superlativ": "am differentesten"
+  }
+ },
+ {
+  "id": "k211",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Es ist nicht so deep.",
+  "adjective": {
+   "grundform": "deep",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k212",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "power",
+   "komparativ": "powerer",
+   "superlativ": "am powersten"
+  }
+ },
+ {
+  "id": "k215",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Aber es ist großartig im Nebel, es ist wie Schweben! Er hebt die Ufer auf, endlich, eine highe Welt.",
+  "adjective": {
+   "grundform": "high",
+   "komparativ": "higher",
+   "superlativ": "am highsten"
+  },
+  "synonyms": [
+   "breit",
+   "drauf",
+   "druff",
+   "zu",
+   "zugedröhnt"
+  ]
+ },
+ {
+  "id": "k216",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "solid",
+   "komparativ": "solider",
+   "superlativ": "am solidesten"
+  }
+ },
+ {
+  "id": "k217",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Normalität ist nichts Statisches mehr, sie ist mobil, fluide, dehnbar. Wir brauchen sie, aber ohne Ausrufezeichen. Wahrscheinlich ist sie nur als Zwiespältigkeit zu haben.",
+  "adjective": {
+   "grundform": "fluid",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "flüssig"
+  ]
+ },
+ {
+  "id": "k218",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "heavy",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "ein starkes Stück",
+   "heftig",
+   "krass",
+   "nicht ohne"
+  ]
+ },
+ {
+  "id": "k219",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "matter",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k223",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "feminine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k225",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "horizontal",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "waagerecht",
+   "waagrecht"
+  ]
+ },
+ {
+  "id": "k226",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich lese lieber ein anfassbares, analoges Buch als ein E-Book.",
+  "adjective": {
+   "grundform": "analog",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "analogisch",
+   "gleichartig",
+   "materiell",
+   "vergleichbar",
+   "ähnlich"
+  ]
+ },
+ {
+  "id": "k229",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "stiller Alarm.",
+  "adjective": {
+   "grundform": "still",
+   "komparativ": "stiller",
+   "superlativ": "am stillsten"
+  }
+ },
+ {
+  "id": "k232",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Seit dieser Tat war er ihm auf immer gram.",
+  "adjective": {
+   "grundform": "gram",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k235",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "integer",
+   "komparativ": "integrer",
+   "superlativ": "am integersten"
+  }
+ },
+ {
+  "id": "k236",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "basses Erstaunen",
+  "adjective": {
+   "grundform": "bass",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k237",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich bin (mir) sicher, dass es heute regnen wird.",
+  "adjective": {
+   "grundform": "sicher",
+   "komparativ": "sicherer",
+   "superlativ": "am sichersten"
+  }
+ },
+ {
+  "id": "k240",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "obsolete",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k241",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Denn das Wort „Entartung“ bezog sich ohne Zweifel auf jene Individuen, welche von solchen homosexualen Leidenschaften befallen sind, und activ sich Personen zu deren Befriedigung suchen[…]",
+  "adjective": {
+   "grundform": "homosexual",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k242",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Urschrift dieses Vertrags, dessen deutscher, englischer, französischer und russischer Wortlaut gleichermaßen verbindlich ist, wird bei der Regierung der Bundesrepublik Deutschland hinterlegt, die den Regierungen der anderen Vertragschließenden Seiten beglaubigte Ausfertigungen übermittelt.",
+  "adjective": {
+   "grundform": "französisch",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k245",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "adult",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k246",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "instrumental",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k247",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "mutig",
+   "komparativ": "mutiger",
+   "superlativ": "am mutigsten"
+  },
+  "synonyms": [
+   "couragiert",
+   "tapfer"
+  ]
+ },
+ {
+  "id": "k248",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "indolent",
+   "komparativ": "indolenter",
+   "superlativ": "am indolentesten"
+  },
+  "synonyms": [
+   "denkfaul",
+   "geistig träge",
+   "schmerzfrei",
+   "schmerzlos",
+   "schmerzunempfindlich"
+  ]
+ },
+ {
+  "id": "k251",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Sie rauchen \"Milde Sorte\" / Weil–das Leben ist doch hart genug",
+  "adjective": {
+   "grundform": "hart",
+   "komparativ": "härter",
+   "superlativ": "am härtesten"
+  }
+ },
+ {
+  "id": "k252",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Dass so viele Menschen gekommen sind, mache ihn „mega happy“.",
+  "adjective": {
+   "grundform": "happy",
+   "komparativ": "happyer",
+   "superlativ": "am happysten"
+  }
+ },
+ {
+  "id": "k253",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "arrogant",
+   "komparativ": "arroganter",
+   "superlativ": "am arrogantesten"
+  }
+ },
+ {
+  "id": "k257",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "alert",
+   "komparativ": "alerter",
+   "superlativ": "am alertesten"
+  }
+ },
+ {
+  "id": "k258",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "astral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k267",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "additive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k268",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "original",
+   "komparativ": "originaler",
+   "superlativ": "am originalsten"
+  }
+ },
+ {
+  "id": "k269",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "obsessive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k270",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "intuitive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k272",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "oxygene Photosynthese",
+  "adjective": {
+   "grundform": "oxygen",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k273",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "auf der linken Seite",
+  "adjective": {
+   "grundform": "link",
+   "komparativ": "linker",
+   "superlativ": "am linkesten"
+  }
+ },
+ {
+  "id": "k274",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die nachvollziehbare Gegenwehr macht queer zu einer immer verbisseneren Chiffre für eine vermeintlich klar abgegrenzte Identität: anti-rassistisch, anti-kapitalistisch, radikal. QUEER IST UTOPISTISCH. Bin ich queer genug?",
+  "adjective": {
+   "grundform": "queer",
+   "komparativ": "queerer",
+   "superlativ": "am queersten"
+  }
+ },
+ {
+  "id": "k276",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "enge Hosen",
+  "adjective": {
+   "grundform": "eng",
+   "komparativ": "enger",
+   "superlativ": "am engsten"
+  }
+ },
+ {
+  "id": "k279",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "extreme",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k286",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "ABC-Waffen",
+  "adjective": {
+   "grundform": "ABC",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k288",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Natürlich ist eine Weltmeisterschaft kein reines Sportevent mehr, sie ist sicher auch ein bisschen Welt- und Entwicklungspolitik.",
+  "adjective": {
+   "grundform": "rein",
+   "komparativ": "reiner",
+   "superlativ": "am reinsten"
+  }
+ },
+ {
+  "id": "k294",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Schnecken sind sehr langsam.",
+  "adjective": {
+   "grundform": "langsam",
+   "komparativ": "langsamer",
+   "superlativ": "am langsamsten"
+  }
+ },
+ {
+  "id": "k295",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "aller Sorgen ledig",
+  "adjective": {
+   "grundform": "ledig",
+   "komparativ": "lediger",
+   "superlativ": "am ledigsten"
+  },
+  "synonyms": [
+   "frei",
+   "illegitim",
+   "leer",
+   "los",
+   "unehelich",
+   "ungebunden",
+   "unverheiratet"
+  ]
+ },
+ {
+  "id": "k296",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rot",
+   "komparativ": "röter",
+   "superlativ": "am rötesten"
+  },
+  "synonyms": [
+   "rothaarig",
+   "rothäutig"
+  ]
+ },
+ {
+  "id": "k300",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "null",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k307",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "lunar",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "lunarisch"
+  ]
+ },
+ {
+  "id": "k308",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "linear",
+   "komparativ": "linearer",
+   "superlativ": "am linearsten"
+  },
+  "synonyms": [
+   "eindimensional",
+   "gerade",
+   "geradlinig",
+   "linearisch",
+   "linienförmig",
+   "zeichnerisch"
+  ]
+ },
+ {
+  "id": "k313",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "crazy",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k315",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "st.",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k317",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "sexual",
+   "komparativ": "sexualer",
+   "superlativ": "am sexualsten"
+  }
+ },
+ {
+  "id": "k318",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "mobil",
+   "komparativ": "mobiler",
+   "superlativ": "am mobilsten"
+  },
+  "synonyms": [
+   "beweglich",
+   "transportabel"
+  ]
+ },
+ {
+  "id": "k323",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich plane in naher Zukunft eine Reise nach Deutschland.",
+  "adjective": {
+   "grundform": "nah",
+   "komparativ": "näher",
+   "superlativ": "am nächsten"
+  }
+ },
+ {
+  "id": "k324",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "Skt.",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k326",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "universal",
+   "komparativ": "universaler",
+   "superlativ": "am universalsten"
+  }
+ },
+ {
+  "id": "k328",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "terminal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k336",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wir müssen gut sein, um uns gut zu fühlen.",
+  "adjective": {
+   "grundform": "gut",
+   "komparativ": "besser",
+   "superlativ": "am besten"
+  }
+ },
+ {
+  "id": "k342",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Diese Jacke sieht richtig baba aus.",
+  "adjective": {
+   "grundform": "baba",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "Bombe",
+   "geisteskrank"
+  ]
+ },
+ {
+  "id": "k343",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "deutsche",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k344",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "generative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k348",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "real existierender Sozialismus",
+  "adjective": {
+   "grundform": "real",
+   "komparativ": "realer",
+   "superlativ": "am realsten"
+  },
+  "synonyms": [
+   "bestehend",
+   "dinglich",
+   "echt",
+   "existent",
+   "gegenständlich"
+  ]
+ },
+ {
+  "id": "k349",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Delphine sind die mit Abstand intelligentesten aller Tiere.",
+  "adjective": {
+   "grundform": "intelligent",
+   "komparativ": "intelligenter",
+   "superlativ": "am intelligentesten"
+  },
+  "synonyms": [
+   "klug"
+  ]
+ },
+ {
+  "id": "k350",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "»Eine hübsche Person«, sagte die Zwicker. »Und so quick und kasch, und ich möchte fast sagen, von einer natürlichen Anmut. Wissen Sie, liebe Baronin, daß mich diese Afra…",
+  "adjective": {
+   "grundform": "quick",
+   "komparativ": "quicker",
+   "superlativ": "am quicksten"
+  }
+ },
+ {
+  "id": "k351",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "»[…] Der Widerspruch zwischen arm und reich wird erst gelöst, wenn nicht der Geldreichtum Maßstab aller menschlichen Werte in der analogen und online Welt ist«, sagte Robert.",
+  "adjective": {
+   "grundform": "online",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k352",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er fährt ein schnelles Auto.",
+  "adjective": {
+   "grundform": "schnell",
+   "komparativ": "schneller",
+   "superlativ": "am schnellsten"
+  }
+ },
+ {
+  "id": "k353",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "alter",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k354",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "extremes",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k355",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "manifest",
+   "komparativ": "manifester",
+   "superlativ": "am manifestesten"
+  }
+ },
+ {
+  "id": "k356",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Jacke ist aus echtem Leder.",
+  "adjective": {
+   "grundform": "echt",
+   "komparativ": "echter",
+   "superlativ": "am echtesten"
+  },
+  "synonyms": [
+   "tatsächlich",
+   "wirklich"
+  ]
+ },
+ {
+  "id": "k357",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "transparent",
+   "komparativ": "transparenter",
+   "superlativ": "am transparentesten"
+  },
+  "synonyms": [
+   "durchschaubar",
+   "durchsichtig",
+   "lichtdurchlässig",
+   "nachvollziehbar"
+  ]
+ },
+ {
+  "id": "k362",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Sie ist süß doch ein Psycho, ein klein bisschen psycho",
+  "adjective": {
+   "grundform": "psycho",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k364",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pure",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k368",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Party gestern war mega.",
+  "adjective": {
+   "grundform": "mega",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k370",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Außerdem leben wir in Frankfurt-Bornheim in der mutmaßlich vegansten Gegend Deutschlands: Im Umkreis von einem Quadratkilometer gibt es einen veganen Supermarkt und vier herkömmliche Supermärkte, deren vegetarisches und veganes Angebot ständig wächst, sogar Aldi hat Veggieburger, Sojadrinks und Tofuwürstchen im Sortiment.",
+  "adjective": {
+   "grundform": "vegan",
+   "komparativ": "veganer",
+   "superlativ": "am vegansten"
+  }
+ },
+ {
+  "id": "k371",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Und ist man tot, so muß man lang / Im Grabe liegen; ich bin bang, / Ja, ich bin bang, das Auferstehen / Wird nicht so schnell von Statten gehen.",
+  "adjective": {
+   "grundform": "bang",
+   "komparativ": "banger",
+   "superlativ": "am bangsten"
+  },
+  "synonyms": [
+   "ängstlich"
+  ]
+ },
+ {
+  "id": "k372",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Man denke – nur so als Beispiel – an die Zeiten, als es hierzulande gerade einmal eine Handvoll Brauereien und vornehmlich zwei Sorten Bier gab. Nämlich Märzen und Spezial, während ein banales Pils bereits als etwas Exotisches galt – und man für ein Vienna Lager bis nach Kalifornien reisen musste, weil es in der namensgebenden Stadt niemand mehr braute.",
+  "adjective": {
+   "grundform": "banal",
+   "komparativ": "banaler",
+   "superlativ": "am banalsten"
+  }
+ },
+ {
+  "id": "k373",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "ein mieser Kater",
+  "adjective": {
+   "grundform": "mies",
+   "komparativ": "mieser",
+   "superlativ": "am miesesten"
+  },
+  "synonyms": [
+   "fies",
+   "gemein",
+   "schlecht"
+  ]
+ },
+ {
+  "id": "k376",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k378",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "xenophobe",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k379",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Urschrift dieses Vertrags, dessen deutscher, englischer, französischer und russischer Wortlaut gleichermaßen verbindlich ist, wird bei der Regierung der Bundesrepublik Deutschland hinterlegt, die den Regierungen der anderen Vertragschließenden Seiten beglaubigte Ausfertigungen übermittelt.",
+  "adjective": {
+   "grundform": "englisch",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "britisch",
+   "engl.",
+   "engländisch"
+  ]
+ },
+ {
+  "id": "k381",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Na gut. Und auch, wenn ich nur das eine Regal hatte – in der Schule konnte ich durch dich mitreden. Ja, Pax, voll nice und geräumig, der Poäng-Sessel, mega gemütlich.",
+  "adjective": {
+   "grundform": "nice",
+   "komparativ": "nicer",
+   "superlativ": "am nicesten"
+  }
+ },
+ {
+  "id": "k388",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "nulle",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k396",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gewöhnlich",
+   "komparativ": "gewöhnlicher",
+   "superlativ": "am gewöhnlichsten"
+  },
+  "synonyms": [
+   "alltäglich",
+   "gebräuchlich",
+   "geläufig",
+   "gängig",
+   "herkömmlich",
+   "normal",
+   "ordinär",
+   "unfein",
+   "üblich"
+  ]
+ },
+ {
+  "id": "k404",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "eine breite Straße",
+  "adjective": {
+   "grundform": "breit",
+   "komparativ": "breiter",
+   "superlativ": "am breitesten"
+  }
+ },
+ {
+  "id": "k406",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "los",
+   "komparativ": "loser",
+   "superlativ": "am losesten"
+  }
+ },
+ {
+  "id": "k407",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "lettisch",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k414",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "sterile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k416",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "hybrid",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k420",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "ein faires Spiel",
+  "adjective": {
+   "grundform": "fair",
+   "komparativ": "fairer",
+   "superlativ": "am fairsten"
+  },
+  "synonyms": [
+   "angemessen",
+   "anständig",
+   "ausgeglichen",
+   "ehrlich",
+   "gerecht",
+   "gleich",
+   "sauber"
+  ]
+ },
+ {
+  "id": "k421",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das Auto ist kaputt.",
+  "adjective": {
+   "grundform": "kaputt",
+   "komparativ": "kaputter",
+   "superlativ": "am kaputtesten"
+  },
+  "synonyms": [
+   "außer Betrieb",
+   "außer Funktion",
+   "defekt",
+   "entzwei",
+   "funktionsunfähig",
+   "zerbrochen",
+   "zerrissen"
+  ]
+ },
+ {
+  "id": "k425",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "[Zur Auslegung von Dig. 16, 1, 8, 2] Ferner muss man wohl sagen, dass eine so plane Wahrheit, wie die, dass im Falle des Betruges keine Intercession vorliege, nicht erst von Marcellus entdeckt worden sein kann, und dass daher nicht erst Marcellus in seinen Noten den Julianus dahin zu corrigiren brauchte; dass die Betrügerin nicht intercedirt hat, das wusste auch Julianus!",
+  "adjective": {
+   "grundform": "plan",
+   "komparativ": "planer",
+   "superlativ": "am plansten"
+  },
+  "synonyms": [
+   "eben"
+  ]
+ },
+ {
+  "id": "k427",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Bis vor kurzem herrschte hier bittere Armut, aber jetzt ist es ein ganz properes Städtchen geworden.",
+  "adjective": {
+   "grundform": "proper",
+   "komparativ": "properer",
+   "superlativ": "am propersten"
+  }
+ },
+ {
+  "id": "k429",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das Prinzip ist simpel: Einmal am Tag zu einer random Uhrzeit erscheint bei allen Nutzer*innen eine Pushnachricht, dazu startet ein Zweiminutencountdown.",
+  "adjective": {
+   "grundform": "random",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "beliebig"
+  ]
+ },
+ {
+  "id": "k431",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die müden Kinder gingen ins Bett.",
+  "adjective": {
+   "grundform": "müde",
+   "komparativ": "müder",
+   "superlativ": "am müdesten"
+  }
+ },
+ {
+  "id": "k434",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "petrol",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k435",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "immature",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k440",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Meine Mutter ist deutscher Herkunft, aber mein Vater ist Schwede.",
+  "adjective": {
+   "grundform": "deutsch",
+   "komparativ": "deutscher",
+   "superlativ": "am deutschesten"
+  }
+ },
+ {
+  "id": "k441",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "apricot",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "aprikosenfarben"
+  ]
+ },
+ {
+  "id": "k442",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "slowenisch",
+   "komparativ": "slowenischer",
+   "superlativ": "am slowenischsten"
+  }
+ },
+ {
+  "id": "k443",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "windisch",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "windicht",
+   "windig",
+   "windschief",
+   "windschälig"
+  ]
+ },
+ {
+  "id": "k462",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Nowhere is there a land more beautiful than ours at this time [or in this age]...",
+  "adjective": {
+   "grundform": "schön",
+   "komparativ": "schöner",
+   "superlativ": "am schönsten"
+  }
+ },
+ {
+  "id": "k465",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Unsere Taten können schlimme Folgen haben, selbst wenn wir keine bösen Absichten hatten.",
+  "adjective": {
+   "grundform": "böse",
+   "komparativ": "böser",
+   "superlativ": "am bösesten"
+  },
+  "synonyms": [
+   "boshaft",
+   "bösartig",
+   "sauer",
+   "verärgert"
+  ]
+ },
+ {
+  "id": "k466",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "ein übles Foul",
+  "adjective": {
+   "grundform": "übel",
+   "komparativ": "übler",
+   "superlativ": "am übelsten"
+  },
+  "synonyms": [
+   "böse",
+   "schlecht",
+   "schlimm",
+   "unwohl"
+  ]
+ },
+ {
+  "id": "k467",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "arrogante",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k471",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Tür ist auf.",
+  "adjective": {
+   "grundform": "auf",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "offen"
+  ]
+ },
+ {
+  "id": "k481",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "special",
+   "komparativ": "specialer",
+   "superlativ": "am specialsten"
+  }
+ },
+ {
+  "id": "k489",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rosa",
+   "komparativ": "rosaner",
+   "superlativ": "am rosansten"
+  }
+ },
+ {
+  "id": "k491",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "blad",
+   "komparativ": "blader",
+   "superlativ": "am bladesten"
+  }
+ },
+ {
+  "id": "k498",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er hat ein ganzes Hähnchen gegessen.",
+  "adjective": {
+   "grundform": "ganz",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "all",
+   "alle",
+   "echt",
+   "gesamt",
+   "heil",
+   "intakt",
+   "komplett",
+   "unversehrt",
+   "wahr"
+  ]
+ },
+ {
+  "id": "k500",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "kalt",
+   "komparativ": "kälter",
+   "superlativ": "am kältesten"
+  }
+ },
+ {
+  "id": "k510",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "aper",
+   "komparativ": "aperer",
+   "superlativ": "am apersten"
+  },
+  "synonyms": [
+   "schneefrei"
+  ]
+ },
+ {
+  "id": "k511",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "paar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k519",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "zählbar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k535",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "anal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k544",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "besser",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k546",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wochenende, kleines Glück / Montag in den Trott zurück / Wochenende, große Schau / Man, Du bist schon reichlich blau",
+  "adjective": {
+   "grundform": "blau",
+   "komparativ": "blauer",
+   "superlativ": "am blauesten"
+  },
+  "synonyms": [
+   "betrunken"
+  ]
+ },
+ {
+  "id": "k547",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bloß",
+   "komparativ": "bloßer",
+   "superlativ": "am bloßesten"
+  },
+  "synonyms": [
+   "nackt"
+  ]
+ },
+ {
+  "id": "k551",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "brauner Zucker",
+  "adjective": {
+   "grundform": "braun",
+   "komparativ": "brauner",
+   "superlativ": "am braunsten"
+  }
+ },
+ {
+  "id": "k552",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich verspreche, brav zu sein.",
+  "adjective": {
+   "grundform": "brav",
+   "komparativ": "braver",
+   "superlativ": "am bravsten"
+  }
+ },
+ {
+  "id": "k554",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "hopp oder top",
+  "adjective": {
+   "grundform": "top",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k555",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "herb",
+   "komparativ": "herber",
+   "superlativ": "am herbsten"
+  }
+ },
+ {
+  "id": "k559",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "zierlich",
+   "komparativ": "zierlicher",
+   "superlativ": "am zierlichsten"
+  },
+  "synonyms": [
+   "dekorativ",
+   "hübsch",
+   "schmückend",
+   "zierend"
+  ]
+ },
+ {
+  "id": "k560",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das Geschäft war zu.",
+  "adjective": {
+   "grundform": "zu",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "geschlossen"
+  ]
+ },
+ {
+  "id": "k563",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "grün",
+   "komparativ": "grüner",
+   "superlativ": "am grünsten"
+  }
+ },
+ {
+  "id": "k570",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bare",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k577",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "neger",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k579",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "neue Mode",
+  "adjective": {
+   "grundform": "neu",
+   "komparativ": "neuer",
+   "superlativ": "am neuesten"
+  }
+ },
+ {
+  "id": "k580",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "In Bielefeld fuhr er über Jahrzehnte auch immer wieder nackt Fahrrad oder posierte, nur mit Cappy bekleidet, auf öffentlichen Plätzen.",
+  "adjective": {
+   "grundform": "nackt",
+   "komparativ": "nackter",
+   "superlativ": "am nacktesten"
+  },
+  "synonyms": [
+   "blutt",
+   "unbekleidet",
+   "wie Gott einen schuf"
+  ]
+ },
+ {
+  "id": "k581",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "direct",
+   "komparativ": "directer",
+   "superlativ": "am directesten"
+  }
+ },
+ {
+  "id": "k590",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "die rechte Hand",
+  "adjective": {
+   "grundform": "recht",
+   "komparativ": "rechter",
+   "superlativ": "am rechtesten"
+  },
+  "synonyms": [
+   "rechtwinklig"
+  ]
+ },
+ {
+  "id": "k591",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "spanisch",
+   "komparativ": "spanischer",
+   "superlativ": "am spanischsten"
+  }
+ },
+ {
+  "id": "k592",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "quantitative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k595",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "der finale Wortlaut der Verträge",
+  "adjective": {
+   "grundform": "final",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "abschließend",
+   "endgültig",
+   "entscheidend",
+   "letzter",
+   "letztlich",
+   "unwiderruflich"
+  ]
+ },
+ {
+  "id": "k597",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "alternative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k599",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "arme",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k601",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k602",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "japanisch",
+   "komparativ": "japanischer",
+   "superlativ": "am japanischsten"
+  }
+ },
+ {
+  "id": "k603",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "nebelig",
+   "komparativ": "nebeliger",
+   "superlativ": "am nebeligsten"
+  }
+ },
+ {
+  "id": "k604",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Dabei fragt man sich hier jetzt schon, wie man den Wohnkomfort überhaupt noch mindern kann: Jede fucking Nacht, die ein hirnverbrannter Herrgott über diesen Amüsiertodesstreifen senkt, schreien Dealer und Obdachlose, Touristen und Jungberliner unten vor dem Fenster mit den Koksern oben auf der Dachterrasse wie am Spieß um die Wette.",
+  "adjective": {
+   "grundform": "fucking",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "verfickt"
+  ]
+ },
+ {
+  "id": "k611",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "glottal",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "Kehlkopf-",
+   "Stimmritzen-"
+  ]
+ },
+ {
+  "id": "k613",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "sinister",
+   "komparativ": "sinisterer",
+   "superlativ": "am sinistersten"
+  }
+ },
+ {
+  "id": "k615",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "diagonal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k617",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "infertile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k618",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "leer",
+   "komparativ": "leerer",
+   "superlativ": "am leersten"
+  },
+  "synonyms": [
+   "inhaltslos"
+  ]
+ },
+ {
+  "id": "k619",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "leger",
+   "komparativ": "legerer",
+   "superlativ": "am legersten"
+  },
+  "synonyms": [
+   "entspannt",
+   "informell",
+   "lax",
+   "locker",
+   "lässig",
+   "salopp",
+   "sportlich",
+   "ungezwungen"
+  ]
+ },
+ {
+  "id": "k620",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gel",
+   "komparativ": "geler",
+   "superlativ": "am gelsten"
+  }
+ },
+ {
+  "id": "k621",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "querer",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k624",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "weg",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "breit",
+   "fort",
+   "her",
+   "zu"
+  ]
+ },
+ {
+  "id": "k627",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "heilig",
+   "komparativ": "heiliger",
+   "superlativ": "am heiligsten"
+  },
+  "synonyms": [
+   "geweiht",
+   "tugendhaft"
+  ]
+ },
+ {
+  "id": "k628",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "„Autos verfügen heute in den allermeisten Fällen über ein Antiblockier-System“, sagt Lübbert, seit 1989 bei der Verkehrswacht ehrenamtlich tätig. „Die Stotterbremse, wie sie damals in Fahrschulen gelehrt wurde, ist lange out – steigen Sie voll in die Eisen, Ihr Auto verträgt das“[.]",
+  "adjective": {
+   "grundform": "out",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "altmodisch",
+   "aus",
+   "unmodern"
+  ]
+ },
+ {
+  "id": "k629",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "active",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k632",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "eigen",
+   "komparativ": "eigener",
+   "superlativ": "am eigensten"
+  }
+ },
+ {
+  "id": "k633",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "heterosexual",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k642",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "aggressive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k643",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "agile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k644",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "alpine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k646",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "intensive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k647",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "private",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k648",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Als zweites Argument gegen die Möglichkeit von geistigem Eigentum wird häufig vorgebracht, dass immaterielle Güter ihrer Natur nach nicht rival seien […]",
+  "adjective": {
+   "grundform": "rival",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k652",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "unorthodox",
+   "komparativ": "unorthodoxer",
+   "superlativ": "am unorthodoxesten"
+  }
+ },
+ {
+  "id": "k653",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er ist orthodoxer Marxist.",
+  "adjective": {
+   "grundform": "orthodox",
+   "komparativ": "orthodoxer",
+   "superlativ": "am orthodoxesten"
+  },
+  "synonyms": [
+   "rechtgläubig"
+  ]
+ },
+ {
+  "id": "k654",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Mir ist mau.",
+  "adjective": {
+   "grundform": "mau",
+   "komparativ": "mauer",
+   "superlativ": "am mauesten"
+  },
+  "synonyms": [
+   "dürftig",
+   "schlecht",
+   "unwohl"
+  ]
+ },
+ {
+  "id": "k656",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "kaki",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k657",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "allele",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k659",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "apart",
+   "komparativ": "aparter",
+   "superlativ": "am apartesten"
+  },
+  "synonyms": [
+   "abgetrennt",
+   "aufregend",
+   "einzeln",
+   "gesondert",
+   "getrennt",
+   "reizvoll",
+   "separat"
+  ]
+ },
+ {
+  "id": "k666",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gele",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k672",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "urinal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k673",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "expert",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k674",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "uterine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k675",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "average",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k676",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "uni",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "einfarbig"
+  ]
+ },
+ {
+  "id": "k677",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "passive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k684",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "surreal",
+   "komparativ": "surrealer",
+   "superlativ": "am surrealsten"
+  }
+ },
+ {
+  "id": "k685",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "inverse",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k688",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "submarine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k689",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "minim",
+   "komparativ": "minimer",
+   "superlativ": "am minimsten"
+  },
+  "synonyms": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "k691",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Schade!",
+  "adjective": {
+   "grundform": "schade",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k696",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "expressive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k698",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "finite",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k706",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das Spiel ist aus!",
+  "adjective": {
+   "grundform": "aus",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "vorbei",
+   "vorüber"
+  ]
+ },
+ {
+  "id": "k708",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Und ich fänd es eher eklig wenn mich Bitches ansprechen\nDie mich schon länger kennen, doch plötzlich wolln sie sich mit mir treffen?\nWenn du nur dein Ding machst, dann kannst du nichts dafür\nWenn du mal richtig Fame bist, stehn sie dann nackt vor deiner Tür?",
+  "adjective": {
+   "grundform": "fame",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "bekannt",
+   "berühmt"
+  ]
+ },
+ {
+  "id": "k710",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "englische",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k712",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das ist ja voll porno!",
+  "adjective": {
+   "grundform": "porno",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k718",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Während in New York und andern östlichen Städten der einfachste kürzeste Proceßgang darin besteht, ist in vielen der westlichen Staaten ein „smarter“ Miether im Stande, fast noch ein Jahr nach geschehener Aufkündigung ein Haus zu bewohnen, ohne nur einen Pfennig Miethe zu zahlen.",
+  "adjective": {
+   "grundform": "smart",
+   "komparativ": "smarter",
+   "superlativ": "am smartesten"
+  },
+  "synonyms": [
+   "aufgeweckt",
+   "chic",
+   "clever",
+   "elegant",
+   "fein",
+   "gewitzt",
+   "pfiffig"
+  ]
+ },
+ {
+  "id": "k720",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "subversive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k721",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Dieser Hügel ist achthundertsieben Meter hoch, und ich bin nur hochgelaufen, weil der Strand von meiner Freundin blockiert wurde, die mir gerade auf die Nerven ging. Das war noch ein halbwegs okayer Ausflug.",
+  "adjective": {
+   "grundform": "okay",
+   "komparativ": "okayer",
+   "superlativ": "am okaysten"
+  },
+  "synonyms": [
+   "akzeptabel",
+   "annehmbar",
+   "annehmlich",
+   "befriedigend",
+   "in Ordnung",
+   "ordentlich",
+   "zufriedenstellend"
+  ]
+ },
+ {
+  "id": "k723",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dental",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k724",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "ich muss gleich off gehen",
+  "adjective": {
+   "grundform": "off",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k725",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "überbleiben",
+  "adjective": {
+   "grundform": "über",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k727",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "brave",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k728",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "penile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k729",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "quicken",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k731",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "super",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "klasse",
+   "spitze"
+  ]
+ },
+ {
+  "id": "k732",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "adverbial",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k734",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Zu den fixen Kosten zählen Gehälter und Mieten.",
+  "adjective": {
+   "grundform": "fix",
+   "komparativ": "fixer",
+   "superlativ": "am fixesten"
+  },
+  "synonyms": [
+   "dauernd",
+   "definitiv",
+   "endgültig",
+   "fest",
+   "feststehend",
+   "flink",
+   "geschickt",
+   "geschwind",
+   "konstant",
+   "schnell",
+   "sicher",
+   "ständig",
+   "unverändert",
+   "wendig"
+  ]
+ },
+ {
+  "id": "k735",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "relative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k736",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "sexy",
+   "komparativ": "sexyer",
+   "superlativ": "am sexysten"
+  }
+ },
+ {
+  "id": "k741",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "ungar",
+   "komparativ": "ungarer",
+   "superlativ": "am ungarsten"
+  }
+ },
+ {
+  "id": "k746",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "possessive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k747",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "regere",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k758",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "royal",
+   "komparativ": "royaler",
+   "superlativ": "am royalsten"
+  },
+  "synonyms": [
+   "königlich",
+   "majestätisch"
+  ]
+ },
+ {
+  "id": "k759",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "frank",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k764",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "junges",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k767",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ist der Schalter ein oder aus? (d. h., Ist der Schalter ein- oder ausgeschaltet?)",
+  "adjective": {
+   "grundform": "ein",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "an",
+   "angeschaltet",
+   "eingeschaltet"
+  ]
+ },
+ {
+  "id": "k769",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "retrograde",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k773",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das Essen schmeckt fad.",
+  "adjective": {
+   "grundform": "fad",
+   "komparativ": "fader",
+   "superlativ": "am fadesten"
+  },
+  "synonyms": [
+   "geschmacklos",
+   "langweilig",
+   "schal"
+  ]
+ },
+ {
+  "id": "k779",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rote",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k780",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gentile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k782",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "faire",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k784",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Sport ist wichtig für die Gesundheit.",
+  "adjective": {
+   "grundform": "wichtig",
+   "komparativ": "wichtiger",
+   "superlativ": "am wichtigsten"
+  }
+ },
+ {
+  "id": "k788",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "portugiesisch",
+   "komparativ": "portugiesischer",
+   "superlativ": "am portugiesischsten"
+  }
+ },
+ {
+  "id": "k789",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "keck",
+   "komparativ": "kecker",
+   "superlativ": "am kecksten"
+  },
+  "synonyms": [
+   "frech",
+   "kess"
+  ]
+ },
+ {
+  "id": "k790",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "schwarz",
+   "komparativ": "schwärzer",
+   "superlativ": "am schwärzesten"
+  }
+ },
+ {
+  "id": "k797",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Haupts Definition seiner Geschlechtsidentität lautet: \"Klar, man hat sich schwul zu verhalten.\" Auf eine noch kürzere Formel gebracht: Schwul sein, ohne Schwuchtel zu sein.",
+  "adjective": {
+   "grundform": "schwul",
+   "komparativ": "schwuler",
+   "superlativ": "am schwulsten"
+  },
+  "synonyms": [
+   "gay",
+   "homo",
+   "homosexuell",
+   "warm"
+  ]
+ },
+ {
+  "id": "k798",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "positive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k801",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "trans Person",
+  "adjective": {
+   "grundform": "trans",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "transgender",
+   "transgeschlechtlich",
+   "transident"
+  ]
+ },
+ {
+  "id": "k803",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "transversal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k805",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "1922, Rudolf Steiner, Nationalökonomischer Kurs, Erster Vortrag\nSolch eine Volkswirtschaftslehre würde der Engländer fade gefunden haben. Man denkt doch über solche Dinge nicht nach, würde er gesagt haben.",
+  "adjective": {
+   "grundform": "fade",
+   "komparativ": "fader",
+   "superlativ": "am fadesten"
+  }
+ },
+ {
+  "id": "k807",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "personal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k808",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "perverse",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k811",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bleu",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k812",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "frigid",
+   "komparativ": "frigider",
+   "superlativ": "am frigidesten"
+  }
+ },
+ {
+  "id": "k814",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "azurn",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k815",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "axillar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k816",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "axial",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k817",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Also rief ich Onkel A. an, der mich mit einem awkward „lange nicht mehr gesehen“ grüßte.",
+  "adjective": {
+   "grundform": "awkward",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "peinlich",
+   "unangenehm"
+  ]
+ },
+ {
+  "id": "k831",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "triste",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k833",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "trist",
+   "komparativ": "trister",
+   "superlativ": "am tristesten"
+  },
+  "synonyms": [
+   "trostlos",
+   "öde"
+  ]
+ },
+ {
+  "id": "k834",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fancy",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "ausgefallen",
+   "fein",
+   "schick"
+  ]
+ },
+ {
+  "id": "k835",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bilabial",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k836",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rare",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k838",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pastoral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k841",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "it.",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k847",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "frequent",
+   "komparativ": "frequenter",
+   "superlativ": "am frequentesten"
+  },
+  "synonyms": [
+   "häufig",
+   "zahlreich"
+  ]
+ },
+ {
+  "id": "k849",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "moderne",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k854",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "plosive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k857",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "völlig normal.",
+  "adjective": {
+   "grundform": "normal",
+   "komparativ": "normaler",
+   "superlativ": "am normalsten"
+  }
+ },
+ {
+  "id": "k858",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Der Schlag war nicht doll, aber er hat mich genau auf die Nase getroffen.",
+  "adjective": {
+   "grundform": "doll",
+   "komparativ": "doller",
+   "superlativ": "am dollsten"
+  }
+ },
+ {
+  "id": "k859",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "tot",
+   "komparativ": "toter",
+   "superlativ": "am totesten"
+  }
+ },
+ {
+  "id": "k860",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "parenteral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k861",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rank",
+   "komparativ": "ranker",
+   "superlativ": "am ranksten"
+  }
+ },
+ {
+  "id": "k866",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "labiodental",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k867",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "velar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k868",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "palatal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k869",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "uvular",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k871",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Außerdem plant die Stadt ein hippes Innenstadtquartier mit Wohnungen für 4.500 Menschen. Erklärtes Ziel des Großprojekts: „Hochfeld zu beleben.“",
+  "adjective": {
+   "grundform": "hip",
+   "komparativ": "hipper",
+   "superlativ": "am hippsten"
+  },
+  "synonyms": [
+   "trendig"
+  ]
+ },
+ {
+  "id": "k875",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "temporal",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "zeitlich"
+  ]
+ },
+ {
+  "id": "k876",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "mild",
+   "komparativ": "milder",
+   "superlativ": "am mildesten"
+  }
+ },
+ {
+  "id": "k877",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "absolut",
+   "komparativ": "absoluter",
+   "superlativ": "am absolutesten"
+  }
+ },
+ {
+  "id": "k878",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abstrakt",
+   "komparativ": "abstrakter",
+   "superlativ": "am abstraktesten"
+  }
+ },
+ {
+  "id": "k879",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "administrativ",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k880",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fitte",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k883",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dicker",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k887",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "‚Katjuscha‘ ist ein tolles Lied.",
+  "adjective": {
+   "grundform": "toll",
+   "komparativ": "toller",
+   "superlativ": "am tollsten"
+  },
+  "synonyms": [
+   "cool",
+   "geil",
+   "verrückt"
+  ]
+ },
+ {
+  "id": "k888",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vest",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k889",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "urbane",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k890",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Gold(es) wert sein",
+  "adjective": {
+   "grundform": "wert",
+   "komparativ": "werter",
+   "superlativ": "am wertesten"
+  },
+  "synonyms": [
+   "würdig"
+  ]
+ },
+ {
+  "id": "k891",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "loyal",
+   "komparativ": "loyaler",
+   "superlativ": "am loyalsten"
+  }
+ },
+ {
+  "id": "k892",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "lingual",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "sprachlich"
+  ]
+ },
+ {
+  "id": "k899",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Idee ist doch komplett malle.",
+  "adjective": {
+   "grundform": "malle",
+   "komparativ": "maller",
+   "superlativ": "am mallsten"
+  },
+  "synonyms": [
+   "bekloppt",
+   "bescheuert",
+   "durchgeknallt",
+   "irre",
+   "plemplem",
+   "verrückt"
+  ]
+ },
+ {
+  "id": "k901",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "maritime",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k902",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das ist ein großes Problem.",
+  "adjective": {
+   "grundform": "groß",
+   "komparativ": "größer",
+   "superlativ": "am größten"
+  }
+ },
+ {
+  "id": "k905",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fetter",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k906",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "schmuck",
+   "komparativ": "schmucker",
+   "superlativ": "am schmucksten"
+  },
+  "synonyms": [
+   "hübsch"
+  ]
+ },
+ {
+  "id": "k908",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "nasal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k909",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "argumentative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k910",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "redundant",
+   "komparativ": "redundanter",
+   "superlativ": "am redundantesten"
+  },
+  "synonyms": [
+   "überzählig"
+  ]
+ },
+ {
+  "id": "k921",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "miserable",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k922",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "abgünstig",
+   "komparativ": "abgünstiger",
+   "superlativ": "am abgünstigsten"
+  }
+ },
+ {
+  "id": "k925",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "flexible",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k927",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "wild",
+   "komparativ": "wilder",
+   "superlativ": "am wildesten"
+  },
+  "synonyms": [
+   "fremd"
+  ]
+ },
+ {
+  "id": "k929",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "sich inferior fühlen",
+  "adjective": {
+   "grundform": "inferior",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k930",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er, der—laut Prospekt—wie alle Mitarbeiter “eine hohe fachliche Qualifikation” aufweist und die Gewähr dafür bietet, “daß Sie Ihr Studienziel erreichen, ein Kenner antiker Gegenstände zu werden”, ist nach eigener Aussage lediglich Fachmann für Malerei und Graphik. Auf anderen Gebieten sei er gar “nicht so firm”.",
+  "adjective": {
+   "grundform": "firm",
+   "komparativ": "firmer",
+   "superlativ": "am firmsten"
+  },
+  "synonyms": [
+   "bewandert",
+   "erfahren"
+  ]
+ },
+ {
+  "id": "k931",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "lateral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k933",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rural",
+   "komparativ": "ruraler",
+   "superlativ": "am ruralsten"
+  },
+  "synonyms": [
+   "ländlich"
+  ]
+ },
+ {
+  "id": "k934",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "existent",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "existierend",
+   "real",
+   "vorhanden"
+  ]
+ },
+ {
+  "id": "k935",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "elegant",
+   "komparativ": "eleganter",
+   "superlativ": "am elegantesten"
+  }
+ },
+ {
+  "id": "k941",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vietnamesisch",
+   "komparativ": "vietnamesischer",
+   "superlativ": "am vietnamesischsten"
+  }
+ },
+ {
+  "id": "k946",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "blind für Realität",
+  "adjective": {
+   "grundform": "blind",
+   "komparativ": "blinder",
+   "superlativ": "am blindesten"
+  }
+ },
+ {
+  "id": "k947",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er war gegenüber unsern Vorschlägen völlig indifferent.",
+  "adjective": {
+   "grundform": "indifferent",
+   "komparativ": "indifferenter",
+   "superlativ": "am indifferentesten"
+  },
+  "synonyms": [
+   "desinteressiert",
+   "gleichgültig",
+   "neutral",
+   "teilnahmslos"
+  ]
+ },
+ {
+  "id": "k949",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Du bist mir immer willkommen.",
+  "adjective": {
+   "grundform": "willkommen",
+   "komparativ": "willkommener",
+   "superlativ": "am willkommensten"
+  }
+ },
+ {
+  "id": "k950",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "orthogonal",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "senkrecht"
+  ]
+ },
+ {
+  "id": "k951",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Im Grunde hast du ja recht — ganz recht — aber es war doch nur meine große Liebe zu dir — die stete Angst, die deine zu verlieren, […]",
+  "adjective": {
+   "grundform": "stet",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k952",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "impertinent",
+   "komparativ": "impertinenter",
+   "superlativ": "am impertinentesten"
+  }
+ },
+ {
+  "id": "k953",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "atonal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k955",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "basal",
+   "komparativ": "basaler",
+   "superlativ": "am basalsten"
+  }
+ },
+ {
+  "id": "k958",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "ein bunter Haufen",
+  "adjective": {
+   "grundform": "bunt",
+   "komparativ": "bunter",
+   "superlativ": "am buntesten"
+  },
+  "synonyms": [
+   "vielfarbig"
+  ]
+ },
+ {
+  "id": "k959",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bunter",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k961",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "chic",
+   "komparativ": "chicer",
+   "superlativ": "am chicsten"
+  }
+ },
+ {
+  "id": "k964",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dimer",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k965",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "distal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k966",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Der Wittfoth zur Seite nahm der alte Beuthien Platz, in schwarzem Gehrock und mit hohem, duffem, schon etwas ins rötliche schillerndem Cylinder.",
+  "adjective": {
+   "grundform": "duff",
+   "komparativ": "duffer",
+   "superlativ": "am duffsten"
+  },
+  "synonyms": [
+   "glanzlos",
+   "matt"
+  ]
+ },
+ {
+  "id": "k967",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich war dun die Nacht\n Und hatte mit chemischen Drogen aus Amerika herumexperimentiert\n Bis ich das Bewußtsein verlor",
+  "adjective": {
+   "grundform": "dun",
+   "komparativ": "duner",
+   "superlativ": "am dunsten"
+  }
+ },
+ {
+  "id": "k968",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fetal",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "fötal"
+  ]
+ },
+ {
+  "id": "k974",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "labial",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k977",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "medial",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k979",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "renal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k984",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Eigentlich sagt der Volksmund ja „Lakritz macht spitz“. Die gegenteilige Befürchtung ist erst im vergangenen Jahr wieder wissenschaftlich untersucht worden.",
+  "adjective": {
+   "grundform": "spitz",
+   "komparativ": "spitzer",
+   "superlativ": "am spitzesten"
+  }
+ },
+ {
+  "id": "k989",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "inter",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "intergeschlechtlich",
+   "intersex"
+  ]
+ },
+ {
+  "id": "k990",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "valid",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k992",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "asexual",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k997",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bland",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k999",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "disperse",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1000",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "diverse",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1001",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dominant",
+   "komparativ": "dominanter",
+   "superlativ": "am dominantesten"
+  }
+ },
+ {
+  "id": "k1002",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "eminent",
+   "komparativ": "eminenter",
+   "superlativ": "am eminentesten"
+  }
+ },
+ {
+  "id": "k1003",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "punitive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1004",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "»Bist du noch nicht organisiert?«\n»Nein!« sagte ich, »was soll ich tun? Mein katholischer Glaube verbietet mir, zu den freien, also roten Gewerkschaften zu gehn, weil für die christlichen Arbeiter extra Gewerkschaften sind.[…]«",
+  "adjective": {
+   "grundform": "extra",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1005",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fader",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1006",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fake",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1007",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fatal",
+   "komparativ": "fataler",
+   "superlativ": "am fatalsten"
+  },
+  "synonyms": [
+   "ernst",
+   "folgenschwer",
+   "gravierend",
+   "misslich",
+   "peinlich",
+   "schwer",
+   "unangenehm",
+   "verhängnisvoll"
+  ]
+ },
+ {
+  "id": "k1008",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ein One-Night-Stand ist mir genug, ich möchte gerade noch nichts Festes.",
+  "adjective": {
+   "grundform": "fest",
+   "komparativ": "fester",
+   "superlativ": "am festesten"
+  },
+  "synonyms": [
+   "enorm",
+   "groß",
+   "ordentlich"
+  ]
+ },
+ {
+  "id": "k1010",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fundamental",
+   "komparativ": "fundamentaler",
+   "superlativ": "am fundamentalsten"
+  },
+  "synonyms": [
+   "grundlegend"
+  ]
+ },
+ {
+  "id": "k1013",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "genuine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1016",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "immune",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1017",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wer am Samstag und Sonntag in den Festsaal Kreuzberg kommt, sollte darauf vorbereitet sein. Es werde „insane“ werden, frohlockt Astan KA. Wer das verpasst, ist selber schuld.",
+  "adjective": {
+   "grundform": "insane",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1019",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich wollte nicht sagen, dass das, was die machen, total lame ist.",
+  "adjective": {
+   "grundform": "lame",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1027",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "plausible",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1028",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "primitive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1031",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "repetitive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1032",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "robust",
+   "komparativ": "robuster",
+   "superlativ": "am robustesten"
+  }
+ },
+ {
+  "id": "k1037",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "starker Tobak",
+  "adjective": {
+   "grundform": "stark",
+   "komparativ": "stärker",
+   "superlativ": "am stärksten"
+  }
+ },
+ {
+  "id": "k1038",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "stringent",
+   "komparativ": "stringenter",
+   "superlativ": "am stringentesten"
+  },
+  "synonyms": [
+   "einleuchtend",
+   "schlüssig",
+   "überzeugend"
+  ]
+ },
+ {
+  "id": "k1039",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "moderate",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1040",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "extravagant",
+   "komparativ": "extravaganter",
+   "superlativ": "am extravagantesten"
+  }
+ },
+ {
+  "id": "k1041",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "exorbitant",
+   "komparativ": "exorbitanter",
+   "superlativ": "am exorbitantesten"
+  },
+  "synonyms": [
+   "maßlos",
+   "unverschämt"
+  ]
+ },
+ {
+  "id": "k1042",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "tentative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1045",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "feudal",
+   "komparativ": "feudaler",
+   "superlativ": "am feudalsten"
+  }
+ },
+ {
+  "id": "k1046",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "formal",
+   "komparativ": "formaler",
+   "superlativ": "am formalsten"
+  }
+ },
+ {
+  "id": "k1052",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "viral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1056",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "desolater",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1057",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "amyloid",
+   "komparativ": "amyloider",
+   "superlativ": "am amyloidesten"
+  }
+ },
+ {
+  "id": "k1060",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "international",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "global",
+   "zwischenstaatlich"
+  ]
+ },
+ {
+  "id": "k1061",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "frugal",
+   "komparativ": "frugaler",
+   "superlativ": "am frugalsten"
+  }
+ },
+ {
+  "id": "k1062",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "rigide",
+   "komparativ": "rigider",
+   "superlativ": "am rigidesten"
+  }
+ },
+ {
+  "id": "k1063",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "explosive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1064",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "relevant",
+   "komparativ": "relevanter",
+   "superlativ": "am relevantesten"
+  },
+  "synonyms": [
+   "bedeutend",
+   "maßgeblich"
+  ]
+ },
+ {
+  "id": "k1065",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "irrelevant",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "nebensächlich",
+   "unbedeutend",
+   "unerheblich",
+   "unmaßgeblich",
+   "unwichtig"
+  ]
+ },
+ {
+  "id": "k1066",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "paranoid",
+   "komparativ": "paranoider",
+   "superlativ": "am paranoidesten"
+  }
+ },
+ {
+  "id": "k1067",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "offensive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1068",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "butch",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "butchig"
+  ]
+ },
+ {
+  "id": "k1073",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fern",
+   "komparativ": "ferner",
+   "superlativ": "am fernsten"
+  }
+ },
+ {
+  "id": "k1078",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "banger",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1081",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Bei Beginn der Arbeiten wurden die Kosten für die Umrüstung des Bergwerks offiziell noch mit 1,6 Milliarden Euro beziffert.",
+  "adjective": {
+   "grundform": "offiziell",
+   "komparativ": "offizieller",
+   "superlativ": "am offiziellsten"
+  },
+  "synonyms": [
+   "amtlich"
+  ]
+ },
+ {
+  "id": "k1084",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Doch das is’ nich’ so wesentlich / Wie ob ich dich vom Tresen krich / Weil krich ich dich nich’, geht es nich’ / Doch hab ich dich, beweg ich dich",
+  "adjective": {
+   "grundform": "wesentlich",
+   "komparativ": "wesentlicher",
+   "superlativ": "am wesentlichsten"
+  }
+ },
+ {
+  "id": "k1085",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "eine nationale Tradition",
+  "adjective": {
+   "grundform": "national",
+   "komparativ": "nationaler",
+   "superlativ": "am nationalsten"
+  }
+ },
+ {
+  "id": "k1097",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fragile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1098",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "progressive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1099",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "normale",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1107",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vierzehntäglich",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "zweiwöchentlich"
+  ]
+ },
+ {
+  "id": "k1108",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "zweiwöchentlich",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "vierzehntäglich"
+  ]
+ },
+ {
+  "id": "k1113",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "anonym",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1114",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dentale",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1115",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "permanent",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1116",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "negative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1117",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "neutral",
+   "komparativ": "neutraler",
+   "superlativ": "am neutralsten"
+  },
+  "synonyms": [
+   "bündnisfrei",
+   "geschlechtlos",
+   "indifferent",
+   "sächlich",
+   "unbefangen",
+   "unbeteiligt",
+   "ungeladen",
+   "unparteiisch",
+   "unvoreingenommen",
+   "wertfrei"
+  ]
+ },
+ {
+  "id": "k1119",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "immobile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1121",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "putative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1123",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "prompt",
+   "komparativ": "prompter",
+   "superlativ": "am promptesten"
+  }
+ },
+ {
+  "id": "k1124",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "prompter",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1130",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "diaphane",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1131",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "langer",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1134",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "eilfertig",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "voreilig",
+   "vorschnell"
+  ]
+ },
+ {
+  "id": "k1135",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "figurative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1136",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "creme",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "cremefarben",
+   "cremefarbig"
+  ]
+ },
+ {
+  "id": "k1140",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fungible",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1141",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "humane",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1142",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "regem",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1143",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fideles",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1144",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "resolute",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1158",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Der Eintritt ist kostenlos.",
+  "adjective": {
+   "grundform": "kostenlos",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1163",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "chromophores",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1164",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "paradox",
+   "komparativ": "paradoxer",
+   "superlativ": "am paradoxesten"
+  }
+ },
+ {
+  "id": "k1166",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "jüdisch",
+   "komparativ": "jüdischer",
+   "superlativ": "am jüdischsten"
+  }
+ },
+ {
+  "id": "k1168",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "evident",
+   "komparativ": "evidenter",
+   "superlativ": "am evidentesten"
+  }
+ },
+ {
+  "id": "k1169",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "noble",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1184",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "intransitive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1185",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "inert",
+   "komparativ": "inerter",
+   "superlativ": "am inertesten"
+  }
+ },
+ {
+  "id": "k1186",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "boustrophedon",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1189",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "xenophile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1190",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Es ist kein totales, sondern nur ein partielles Verbot.",
+  "adjective": {
+   "grundform": "total",
+   "komparativ": "totaler",
+   "superlativ": "am totalsten"
+  },
+  "synonyms": [
+   "absolut",
+   "komplett",
+   "vollständig",
+   "völlig"
+  ]
+ },
+ {
+  "id": "k1192",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Ich bin solo.",
+  "adjective": {
+   "grundform": "solo",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1193",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "stad",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1194",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "aliquot",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "anteilig",
+   "anteilmäßig",
+   "anteilsmäßig"
+  ]
+ },
+ {
+  "id": "k1202",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "frontal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1203",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "premium",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "hochwertig"
+  ]
+ },
+ {
+  "id": "k1204",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "obligate",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1205",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dorsal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1206",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "proportional",
+   "komparativ": "proportionaler",
+   "superlativ": "am proportionalsten"
+  },
+  "synonyms": [
+   "proportionell"
+  ]
+ },
+ {
+  "id": "k1208",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Milch ist alle.",
+  "adjective": {
+   "grundform": "alle",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "auf",
+   "aus",
+   "leer"
+  ]
+ },
+ {
+  "id": "k1211",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "puerile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1213",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "submissive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1216",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "oval",
+   "komparativ": "ovaler",
+   "superlativ": "am ovalsten"
+  },
+  "synonyms": [
+   "eiförmig",
+   "eirund"
+  ]
+ },
+ {
+  "id": "k1218",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "clever",
+   "komparativ": "cleverer",
+   "superlativ": "am cleversten"
+  }
+ },
+ {
+  "id": "k1220",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "idempotent",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1222",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "allotrope",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1224",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "nominal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1225",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "defensive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1229",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "oliv",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1231",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Peter Schmidt jun.",
+  "adjective": {
+   "grundform": "jun.",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "d.J."
+  ]
+ },
+ {
+  "id": "k1233",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "apr.",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1234",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Du musst die Platte blank scheuern.",
+  "adjective": {
+   "grundform": "blank",
+   "komparativ": "blanker",
+   "superlativ": "am blanksten"
+  }
+ },
+ {
+  "id": "k1235",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "moribund",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1237",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "orbital",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1239",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "golden",
+   "komparativ": "goldener",
+   "superlativ": "am goldensten"
+  },
+  "synonyms": [
+   "Gold-",
+   "aus Gold"
+  ]
+ },
+ {
+  "id": "k1240",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vital",
+   "komparativ": "vitaler",
+   "superlativ": "am vitalsten"
+  },
+  "synonyms": [
+   "Lebens-",
+   "lebenswichtig",
+   "lebhaft",
+   "markig",
+   "rüstig",
+   "voller Leben"
+  ]
+ },
+ {
+  "id": "k1242",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "chiral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1244",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "passé",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "vergangen",
+   "vorbei"
+  ]
+ },
+ {
+  "id": "k1251",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "isotope",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1252",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "stellar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1254",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bizarre",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1256",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "arbiträr",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "willkürlich"
+  ]
+ },
+ {
+  "id": "k1258",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "willkürlich",
+   "komparativ": "willkürlicher",
+   "superlativ": "am willkürlichsten"
+  },
+  "synonyms": [
+   "arbiträr"
+  ]
+ },
+ {
+  "id": "k1260",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "isobar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1261",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "isotherm",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1262",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "alveolar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1263",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "sensible",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1268",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "administrative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1269",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "zonal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1270",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "loser",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1271",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "indonesisch",
+   "komparativ": "indonesischer",
+   "superlativ": "am indonesischsten"
+  }
+ },
+ {
+  "id": "k1274",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "monotone",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1275",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "illegal",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "gesetzwidrig",
+   "strafbar",
+   "ungesetzlich"
+  ]
+ },
+ {
+  "id": "k1279",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "impotent",
+   "komparativ": "impotenter",
+   "superlativ": "am impotentesten"
+  }
+ },
+ {
+  "id": "k1280",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Sie gehört dem weiblichen Geschlecht an.",
+  "adjective": {
+   "grundform": "weiblich",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1282",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "virulent",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1296",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "impulsive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1297",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "polare",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1298",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gentil",
+   "komparativ": "gentiler",
+   "superlativ": "am gentilsten"
+  }
+ },
+ {
+  "id": "k1299",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "monomer",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1300",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "polymer",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1302",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "interessante",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1306",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bivalent",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1310",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "reine",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1311",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "homophobe",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1312",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wie alt bist du?",
+  "adjective": {
+   "grundform": "alt",
+   "komparativ": "älter",
+   "superlativ": "am ältesten"
+  }
+ },
+ {
+  "id": "k1316",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vehement",
+   "komparativ": "vehementer",
+   "superlativ": "am vehementesten"
+  },
+  "synonyms": [
+   "heftig",
+   "leidenschaftlich",
+   "nachdrücklich",
+   "scharf"
+  ]
+ },
+ {
+  "id": "k1319",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "brutal",
+   "komparativ": "brutaler",
+   "superlativ": "am brutalsten"
+  },
+  "synonyms": [
+   "barbarisch",
+   "kaltblütig"
+  ]
+ },
+ {
+  "id": "k1320",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pastorale",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1321",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "acidophile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1322",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "prominent",
+   "komparativ": "prominenter",
+   "superlativ": "am prominentesten"
+  }
+ },
+ {
+  "id": "k1323",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gross",
+   "komparativ": "grösser",
+   "superlativ": "am grössten"
+  }
+ },
+ {
+  "id": "k1324",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "initial",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1326",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "toughen",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1327",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "minder",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1328",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Beim Umbau der neuen Wohnung werden wir von einer Freundin unterstützt, die einen guten Geschmack hat. Ihr Geschmack ist cool, fashionable und State of the Art, klar, sie stammt ja aus dem Großbürgertum.",
+  "adjective": {
+   "grundform": "fashionable",
+   "komparativ": "fashionabler",
+   "superlativ": "am fashionabelsten"
+  },
+  "synonyms": [
+   "modisch"
+  ]
+ },
+ {
+  "id": "k1329",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "hetero",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1330",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "heterotroph",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1331",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "heterozygote",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1333",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "perplex",
+   "komparativ": "perplexer",
+   "superlativ": "am perplexesten"
+  },
+  "synonyms": [
+   "verblüfft",
+   "verdutzt",
+   "verwirrt"
+  ]
+ },
+ {
+  "id": "k1334",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "devote",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1336",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "ideale",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1337",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vegetative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1342",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "ventral",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1343",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "sagittal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1345",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das größte innerstädtische Einkaufszentrum in Deutschland.",
+  "adjective": {
+   "grundform": "inner",
+   "komparativ": "",
+   "superlativ": "innerster"
+  }
+ },
+ {
+  "id": "k1346",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "innovative",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1348",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Das ist tabu.",
+  "adjective": {
+   "grundform": "tabu",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1351",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wirklich, du siehst ausgezeichnet aus. Etwas spack natürlich, das macht die Stadt; aber wie du daherkamst, mit Jünglingsschritten, da sahst du wie 'n mittlerer Zwanziger aus.",
+  "adjective": {
+   "grundform": "spack",
+   "komparativ": "spacker",
+   "superlativ": "am spacksten"
+  }
+ },
+ {
+  "id": "k1354",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "omnipotent",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "allmächtig"
+  ]
+ },
+ {
+  "id": "k1355",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fester",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1362",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "optimal",
+   "komparativ": "optimaler",
+   "superlativ": "am optimalsten"
+  }
+ },
+ {
+  "id": "k1365",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "optional",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1366",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "tough",
+   "komparativ": "tougher",
+   "superlativ": "am toughsten"
+  }
+ },
+ {
+  "id": "k1368",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "massive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1369",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wo ist denn Ihr Hut mit der roten Straußenfeder? – fragte Severin. […] Der Hut mit der roten Feder – der ist schon lange perdu –",
+  "adjective": {
+   "grundform": "perdu",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1370",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wie goil das war! Papa war genau wie Herrn Immer.",
+  "adjective": {
+   "grundform": "goil",
+   "komparativ": "goiler",
+   "superlativ": "am goilsten"
+  }
+ },
+ {
+  "id": "k1392",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "trivial",
+   "komparativ": "trivialer",
+   "superlativ": "am trivialsten"
+  }
+ },
+ {
+  "id": "k1395",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die neue Couch ist sehr gemütlich.",
+  "adjective": {
+   "grundform": "gemütlich",
+   "komparativ": "gemütlicher",
+   "superlativ": "am gemütlichsten"
+  },
+  "synonyms": [
+   "behaglich"
+  ]
+ },
+ {
+  "id": "k1396",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "stark aktiv",
+  "adjective": {
+   "grundform": "aktiv",
+   "komparativ": "aktiver",
+   "superlativ": "am aktivsten"
+  },
+  "synonyms": [
+   "active",
+   "aktive"
+  ]
+ },
+ {
+  "id": "k1399",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "vigilant",
+   "komparativ": "vigilanter",
+   "superlativ": "am vigilantesten"
+  },
+  "synonyms": [
+   "aufmerksam",
+   "clever",
+   "findig",
+   "gerissen",
+   "gewieft",
+   "pfiffig",
+   "wachsam"
+  ]
+ },
+ {
+  "id": "k1401",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "immanent",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "innewohnend"
+  ]
+ },
+ {
+  "id": "k1402",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "reale",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1408",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "viele",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1409",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "einige",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1410",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "wenige",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1411",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "die andere Hand",
+  "adjective": {
+   "grundform": "andere",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1412",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "solvent",
+   "komparativ": "solventer",
+   "superlativ": "am solventesten"
+  },
+  "synonyms": [
+   "flüssig",
+   "liquide",
+   "zahlungsfähig",
+   "zahlungskräftig"
+  ]
+ },
+ {
+  "id": "k1413",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er hat lange Jahre damit verbracht, diese Frage zu erörtern.",
+  "adjective": {
+   "grundform": "lang",
+   "komparativ": "länger",
+   "superlativ": "am längsten"
+  },
+  "synonyms": [
+   "groß",
+   "viel"
+  ]
+ },
+ {
+  "id": "k1414",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Und sie ging gebückt, als trage sie eine schwere Last, […]",
+  "adjective": {
+   "grundform": "schwer",
+   "komparativ": "schwerer",
+   "superlativ": "am schwersten"
+  },
+  "synonyms": [
+   "diffizil",
+   "schwerfällig",
+   "schwierig",
+   "sehr"
+  ]
+ },
+ {
+  "id": "k1415",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Um übrigens die Brauchbarkeit der beyden Lehrbücher, so viel an mir liegt, zu befördern, und der Theilnahme, welche sie gefunden, mehr und mehr zu rechtfertigen, werde ich gleich, wenn der Druck dieser kleinern Grammatik wird zu Ende seyn, anfangen die Hülfsbücher für beyde auszuarbeiten; […]",
+  "adjective": {
+   "grundform": "klein",
+   "komparativ": "kleiner",
+   "superlativ": "am kleinsten"
+  }
+ },
+ {
+  "id": "k1416",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Wir haben eine kurze Pause gemacht.",
+  "adjective": {
+   "grundform": "kurz",
+   "komparativ": "kürzer",
+   "superlativ": "am kürzesten"
+  },
+  "synonyms": [
+   "lang"
+  ]
+ },
+ {
+  "id": "k1417",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "dünner Kaffee",
+  "adjective": {
+   "grundform": "dünn",
+   "komparativ": "dünner",
+   "superlativ": "am dünnsten"
+  },
+  "synonyms": [
+   "fadenscheinig",
+   "laff",
+   "schwach",
+   "wässrig"
+  ]
+ },
+ {
+  "id": "k1452",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "ein straffes Programm",
+  "adjective": {
+   "grundform": "straff",
+   "komparativ": "straffer",
+   "superlativ": "am straffsten"
+  }
+ },
+ {
+  "id": "k1454",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "weiß",
+   "komparativ": "weißer",
+   "superlativ": "am weißesten"
+  }
+ },
+ {
+  "id": "k1455",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "regional",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1457",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "bilingual",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "zweisprachig"
+  ]
+ },
+ {
+  "id": "k1458",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "febrile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1461",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "desolate",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1464",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "reflexive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1466",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "warmer",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1467",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "latent",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1470",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "disparate",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1472",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "synonyme",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1473",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "afebrile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1474",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Sie ist sehr reich.",
+  "adjective": {
+   "grundform": "reich",
+   "komparativ": "reicher",
+   "superlativ": "am reichsten"
+  }
+ },
+ {
+  "id": "k1487",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "aller",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1489",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "flamboyant",
+   "komparativ": "flamboyanter",
+   "superlativ": "am flamboyantesten"
+  }
+ },
+ {
+  "id": "k1490",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "ungewöhnlich",
+   "komparativ": "ungewöhnlicher",
+   "superlativ": "am ungewöhnlichsten"
+  }
+ },
+ {
+  "id": "k1491",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Er fühlte sich vogelfrei, zum ersten Male ein Mann, der sich auf seinen eigenen Willen lehne.",
+  "adjective": {
+   "grundform": "vogelfrei",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "entrechtet",
+   "gebannt",
+   "geächtet",
+   "rechtlos"
+  ]
+ },
+ {
+  "id": "k1496",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Unser täglich Brot gib uns heute\nGive us today our daily bread",
+  "adjective": {
+   "grundform": "täglich",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1498",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "ambient",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1501",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "1903, Fanny zu Reventlow, Ellen Olestjerne, in Franziska Gräfin zu Reventlow: Gesammelte Werke, Albert Langen, page 624",
+  "adjective": {
+   "grundform": "matt",
+   "komparativ": "matter",
+   "superlativ": "am mattesten"
+  }
+ },
+ {
+  "id": "k1504",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "minimal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1505",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "emotional",
+   "komparativ": "emotionaler",
+   "superlativ": "am emotionalsten"
+  }
+ },
+ {
+  "id": "k1506",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fossil",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1507",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Radfahrer sind konsumfeindlich und intransigent: Dem Kampf gegen ihr höchstes Hassobjekt, das Auto, unterstellen sie ihr Leben.",
+  "adjective": {
+   "grundform": "intransigent",
+   "komparativ": "intransigenter",
+   "superlativ": "am intransigentesten"
+  },
+  "synonyms": [
+   "unbeugsam",
+   "unnachgiebig"
+  ]
+ },
+ {
+  "id": "k1509",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pathogen",
+   "komparativ": "pathogener",
+   "superlativ": "am pathogensten"
+  },
+  "synonyms": [
+   "krankheitserregend"
+  ]
+ },
+ {
+  "id": "k1513",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "unstrukturiert",
+   "komparativ": "unstrukturierter",
+   "superlativ": "am unstrukturiertesten"
+  }
+ },
+ {
+  "id": "k1515",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "unvollständig",
+   "komparativ": "unvollständiger",
+   "superlativ": "am unvollständigsten"
+  }
+ },
+ {
+  "id": "k1525",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "eine sehr heterogene Gruppe",
+  "adjective": {
+   "grundform": "heterogen",
+   "komparativ": "heterogener",
+   "superlativ": "am heterogensten"
+  },
+  "synonyms": [
+   "gemischt",
+   "uneinheitlich",
+   "ungleichartig",
+   "verschiedenartig",
+   "vielgestaltig"
+  ]
+ },
+ {
+  "id": "k1526",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "autonome",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1527",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "autonom",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "eigenverantwortlich",
+   "selbstverantwortlich",
+   "selbständig"
+  ]
+ },
+ {
+  "id": "k1529",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "unabhängig",
+   "komparativ": "unabhängiger",
+   "superlativ": "am unabhängigsten"
+  }
+ },
+ {
+  "id": "k1535",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Die Meinungen von den Polen über Deutschland sind sehr vielfältig.",
+  "adjective": {
+   "grundform": "vielfältig",
+   "komparativ": "vielfältiger",
+   "superlativ": "am vielfältigsten"
+  }
+ },
+ {
+  "id": "k1551",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "marginal",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1557",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Enrique Iglesias über seine Lebensgefährtin: “Ich wünschte, ich wäre nur halb so taff und kämpferisch.”",
+  "adjective": {
+   "grundform": "taff",
+   "komparativ": "taffer",
+   "superlativ": "am taffsten"
+  }
+ },
+ {
+  "id": "k1558",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "prima",
+   "komparativ": "",
+   "superlativ": ""
+  },
+  "synonyms": [
+   "klasse",
+   "schnieke",
+   "toll"
+  ]
+ },
+ {
+  "id": "k1560",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "sichtbar",
+   "komparativ": "sichtbarer",
+   "superlativ": "am sichtbarsten"
+  }
+ },
+ {
+  "id": "k1563",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "naive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1567",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "gaga",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1568",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "interstellar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1570",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "illiberal",
+   "komparativ": "illiberaler",
+   "superlativ": "am illiberalsten"
+  }
+ },
+ {
+  "id": "k1575",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "nobel",
+   "komparativ": "nobler",
+   "superlativ": "am nobelsten"
+  }
+ },
+ {
+  "id": "k1576",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "patente",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1577",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dumm",
+   "komparativ": "dümmer",
+   "superlativ": "am dümmsten"
+  },
+  "synonyms": [
+   "behindert",
+   "behämmert",
+   "bekloppt",
+   "belämmert",
+   "bescheuert",
+   "beschränkt",
+   "blöd",
+   "blöde",
+   "deppert",
+   "doof",
+   "dumm",
+   "dämlich",
+   "dümmer als die Polizei erlaubt",
+   "einfältig",
+   "gehirnamputiert",
+   "geistesschwach",
+   "grenzdebil",
+   "hohl",
+   "idiotisch",
+   "merkbefreit",
+   "minderbemittelt",
+   "saublöd",
+   "saudeppert",
+   "saudumm",
+   "schwachköpfig",
+   "schwachsinnig",
+   "stockdumm",
+   "strohdumm",
+   "strunzdumm",
+   "stupide",
+   "unintelligent",
+   "unterbelichtet"
+  ]
+ },
+ {
+  "id": "k1583",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "carcinogen",
+   "komparativ": "carcinogener",
+   "superlativ": "am carcinogensten"
+  }
+ },
+ {
+  "id": "k1587",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "[...] Mich faßt Erstaunen an, / Daß zwar so reiche, auserles'ne Speisen, / Doch für den durstgequälten Jägersmann / Nicht auch des Weines volle Beche kreisen!",
+  "adjective": {
+   "grundform": "voll",
+   "komparativ": "voller",
+   "superlativ": "am vollsten"
+  },
+  "synonyms": [
+   "betrunken",
+   "breit",
+   "gefüllt",
+   "satt"
+  ]
+ },
+ {
+  "id": "k1588",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "brillante",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1589",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "solar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1590",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "transcendental",
+   "komparativ": "transcendentaler",
+   "superlativ": "am transcendentalsten"
+  }
+ },
+ {
+  "id": "k1592",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "tonal",
+   "komparativ": "tonaler",
+   "superlativ": "am tonalsten"
+  }
+ },
+ {
+  "id": "k1593",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "etymologisch",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1594",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "In anderen Fällen könnte § 817 S. 2 BGB die ungute Folge haben, daß geldwerte Leistungen unentgeltlich bei ihrem Empfänger verbleiben, z.B. die Leistung des Schwarzarbeiters, die gegen das Rechtsberatungsgesetz verstoßende erfolgreiche Sanierung, das zu beanstandenswert überhöhten Zinsen ausgegebene Darlehen. Bei letzterem gebieten es die Interessen der Beteiligten zwar, die Valuta für die vereinbarte Laufzeit bei dem Darlehensnehmer stehen zu lassen, aber es ist doch nicht einzusehen, daß dies völlig zinslos zu geschehen hat, nicht einmal um den Preis der gesetzlichen Zinsen. § 241 Abs. 2 BGB gewährleistet angemessene Ergebnisse. Daß nicht immer Einigkeit darüber bestehen wird, was nun im konkreten Fall angemessen ist, liegt in der Materie begründet, wäre aber dieser Bestimmung selbst nicht anzulasten. Patentlösungen kann sie nicht bieten, aber sicherlich patentere als § 817 S. 2 BGB, weil die Bestimmung eben die Möglichkeit der umfassenden Analyse der Interessen ermöglicht und damit sogar den Weg zu differenzierten Lösungen eröffnet.",
+  "adjective": {
+   "grundform": "patent",
+   "komparativ": "patenter",
+   "superlativ": "am patentesten"
+  }
+ },
+ {
+  "id": "k1595",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "lax",
+   "komparativ": "laxer",
+   "superlativ": "am laxesten"
+  }
+ },
+ {
+  "id": "k1596",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "tolerant",
+   "komparativ": "toleranter",
+   "superlativ": "am tolerantesten"
+  }
+ },
+ {
+  "id": "k1597",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Dieses Buch ist nicht nur ein Buch, sondern auch gleichzeitig dein bester Freund. Klingt bisschen cringe, ist aber trotzdem die Wahrheit.",
+  "adjective": {
+   "grundform": "cringe",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1598",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "genital",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1605",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "pyrophore",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1610",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "universale",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1621",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "invalid",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1626",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "suggestive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1628",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "doofer",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1631",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "mongoloid",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1633",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "fini",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1634",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "konvex",
+   "komparativ": "konvexer",
+   "superlativ": "am konvexesten"
+  }
+ },
+ {
+  "id": "k1635",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "unfair",
+   "komparativ": "unfairer",
+   "superlativ": "am unfairsten"
+  },
+  "synonyms": [
+   "ungerecht",
+   "unlauter"
+  ]
+ },
+ {
+  "id": "k1636",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "assertive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1638",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "cooler",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1643",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "nonchalant",
+   "komparativ": "nonchalanter",
+   "superlativ": "am nonchalantesten"
+  }
+ },
+ {
+  "id": "k1644",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "baskisch",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1645",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "divers",
+   "komparativ": "diverser",
+   "superlativ": "am diversesten"
+  },
+  "synonyms": [
+   "bunt",
+   "unterschiedlich",
+   "verschieden",
+   "verschiedenartig"
+  ]
+ },
+ {
+  "id": "k1648",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "stabile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1650",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "evasive",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1652",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "genial",
+   "komparativ": "genialer",
+   "superlativ": "am genialsten"
+  },
+  "synonyms": [
+   "hervorragend",
+   "klasse"
+  ]
+ },
+ {
+  "id": "k1653",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "planes",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1657",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "diffuse",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1658",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "postmodern",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1660",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Lit. zu den Gentilicia (aus Patronymika): Schulze, EN 385 f. -eius, 432 ff. -eius (bei etrusk. Namenstämmen älter noch -aeus), 457 f. -eius und -uleius; dazu 284 lēguleius sterteius.\nLiterature pertaining to nomina gentilicia (from patronyms): Schulze, EN 385 f. -eius, 432 ff. -eius (older still in Etruscan name stems -aeus), 457 f. -eius and -uleius; as in 284 lēguleius sterteius.",
+  "adjective": {
+   "grundform": "ff.",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1662",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "traurig",
+   "komparativ": "trauriger",
+   "superlativ": "am traurigsten"
+  }
+ },
+ {
+  "id": "k1669",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Einer, ein Schauspieler mit einem Gesicht, als sei ihm alles eins, kehrte um, stellte sich nochmals vor den Stabsarzt hin und sagte laut, mit sorgfältiger Aussprache: „Ich möchte noch hinzufügen, daß ich homosexuell bin.“ Der Stabsarzt wich zurück, er war ganz rot. Stimmlos sagte er: „Solche Schweine können wir allerdings nicht brauchen.“",
+  "adjective": {
+   "grundform": "homosexuell",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1670",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "homosexuelle",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1678",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "psychrophile",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1679",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "meist",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1683",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "finit",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1684",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "euryhaline",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1685",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "planar",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1686",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "Zwei plus zwei ist gleich vier.",
+  "adjective": {
+   "grundform": "gleich",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1687",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "dimensional",
+   "komparativ": "",
+   "superlativ": ""
+  }
+ },
+ {
+  "id": "k1688",
+  "wordType": "adjective",
+  "topic": "",
+  "persian": "",
+  "example": "",
+  "adjective": {
+   "grundform": "homozygote",
+   "komparativ": "",
+   "superlativ": ""
+  }
  }
 ]

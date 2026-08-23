@@ -1,0 +1,296 @@
+[
+ {
+  "id": "absichtlich",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "عمدی / از روی قصد",
+  "definition": "Bewusst und mit Absicht gemacht, nicht aus Versehen.",
+  "example": "Ich habe diesen Fehler nicht absichtlich gemacht.",
+  "adjective": {
+   "grundform": "absichtlich",
+   "komparativ": "absichtlicher",
+   "superlativ": "am absichtlichsten"
+  },
+  "synonyms": [
+   "beabsichtigt",
+   "extra",
+   "mit Absicht"
+  ]
+ },
+ {
+  "id": "angemessen",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "مناسب / متناسب",
+  "definition": "Genau passend für eine bestimmte Situation. Nicht zu viel und nicht zu wenig.",
+  "example": "Seine Reaktion war der ernsten Situation absolut angemessen.",
+  "adjective": {
+   "grundform": "angemessen",
+   "komparativ": "angemessener",
+   "superlativ": "am angemessensten"
+  }
+ },
+ {
+  "id": "anspruchsvoll",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "سخت‌گیرانه / پرتوقع",
+  "definition": "Es verlangt viel Können oder große Anstrengung.",
+  "example": "Das Programmieren dieser Software ist eine sehr anspruchsvolle Aufgabe.",
+  "adjective": {
+   "grundform": "anspruchsvoll",
+   "komparativ": "anspruchsvoller",
+   "superlativ": "am anspruchsvollsten"
+  }
+ },
+ {
+  "id": "ausdruecklich",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "صریح / آشکار",
+  "definition": "Ganz klar und deutlich gesagt, ohne jeden Zweifel.",
+  "example": "Das Betreten des Geländes wurde ausdrücklich untersagt.",
+  "adjective": {
+   "grundform": "ausdrücklich",
+   "komparativ": "ausdrücklicher",
+   "superlativ": "am ausdrücklichsten"
+  }
+ },
+ {
+  "id": "eindeutig",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "واضح / بدون ابهام",
+  "definition": "So klar, dass man es nur auf eine Weise verstehen kann.",
+  "example": "Das Ergebnis der Messung ist absolut eindeutig.",
+  "adjective": {
+   "grundform": "eindeutig",
+   "komparativ": "eindeutiger",
+   "superlativ": "am eindeutigsten"
+  },
+  "synonyms": [
+   "augenfällig",
+   "augenscheinlich",
+   "bestimmt",
+   "deutlich",
+   "direkt",
+   "eineindeutig",
+   "einfach",
+   "einwandfrei",
+   "entschieden",
+   "erwiesen",
+   "evident",
+   "exakt",
+   "flagrant",
+   "genau",
+   "geradeheraus",
+   "glatt",
+   "greifbar",
+   "handfest",
+   "klar",
+   "klipp und klar",
+   "luzid",
+   "manifest",
+   "offen",
+   "offenbar",
+   "offenkundig",
+   "offensichtlich",
+   "prononciert",
+   "präzise",
+   "rein",
+   "rundheraus",
+   "schlagend",
+   "sonnenklar",
+   "unbestreitbar",
+   "unbezweifelbar",
+   "univok",
+   "unleugbar",
+   "unmissverständlich",
+   "unstreitig",
+   "unumwunden",
+   "unverblümt",
+   "unverhohlen",
+   "unverkennbar",
+   "unverwechselbar",
+   "unzweideutig",
+   "unzweifelhaft",
+   "zweifellos",
+   "zweifelsfrei"
+  ]
+ },
+ {
+  "id": "erheblich",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "قابل توجه / چشمگیر",
+  "definition": "Sehr groß oder deutlich spürbar.",
+  "example": "Das Bauvorhaben erfordert einen erheblichen finanziellen Aufwand.",
+  "adjective": {
+   "grundform": "erheblich",
+   "komparativ": "erheblicher",
+   "superlativ": "am erheblichsten"
+  }
+ },
+ {
+  "id": "erstattungsfaehig",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "قابل بازپرداخت",
+  "definition": "So bezeichnet man Kosten, die man zurückbekommen kann.",
+  "example": "Reisekosten sind unter bestimmten Bedingungen voll erstattungsfähig.",
+  "adjective": {
+   "grundform": "erstattungsfähig",
+   "komparativ": "erstattungsfähiger",
+   "superlativ": "am erstattungsfähigsten"
+  }
+ },
+ {
+  "id": "haltbar",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "بادوام / قابل دفاع",
+  "definition": "Ein Argument, das logisch stimmt. Oder eine Ware, die lange hält.",
+  "example": "Seine Theorie erwies sich im Experiment als wissenschaftlich nicht haltbar.",
+  "adjective": {
+   "grundform": "haltbar",
+   "komparativ": "haltbarer",
+   "superlativ": "am haltbarsten"
+  }
+ },
+ {
+  "id": "nachvollziehbar",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "قابل درک / قابل پیگیری",
+  "definition": "So klar erklärt, dass andere den Gedanken leicht verstehen.",
+  "example": "Deine Schritte zur Problemlösung sind für alle voll nachvollziehbar.",
+  "adjective": {
+   "grundform": "nachvollziehbar",
+   "komparativ": "nachvollziehbarer",
+   "superlativ": "am nachvollziehbarsten"
+  }
+ },
+ {
+  "id": "sinnvoll",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "معنادار / منطقی",
+  "definition": "Es hat einen Nutzen und einen klaren Zweck.",
+  "example": "Es ist zweifellos sinnvoll, den Code vor dem Release zu testen.",
+  "adjective": {
+   "grundform": "sinnvoll",
+   "komparativ": "sinnvoller",
+   "superlativ": "am sinnvollsten"
+  }
+ },
+ {
+  "id": "ueberzeugend",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "قانع‌کننده",
+  "definition": "Mit starken Argumenten, die andere voll und ganz einnehmen.",
+  "example": "Sie hat eine sehr überzeugende Präsentation vor dem Vorstand gehalten.",
+  "adjective": {
+   "grundform": "überzeugend",
+   "komparativ": "überzeugender",
+   "superlativ": "am überzeugendsten"
+  }
+ },
+ {
+  "id": "umfangreich",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "گسترده / جامع",
+  "definition": "Mit sehr viel Inhalt oder großer Vielfalt.",
+  "example": "Das Handbuch bietet ein sehr umfangreiches Wissen zum System.",
+  "adjective": {
+   "grundform": "umfangreich",
+   "komparativ": "umfangreicher",
+   "superlativ": "am umfangreichsten"
+  }
+ },
+ {
+  "id": "unabdingbar",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "ضروری / اجتناب‌ناپذیر",
+  "definition": "So notwendig, dass man nicht darauf verzichten kann.",
+  "example": "Präzision ist bei der Arbeit im Labor absolut unabdingbar.",
+  "adjective": {
+   "grundform": "unabdingbar",
+   "komparativ": "unabdingbarer",
+   "superlativ": "am unabdingbarsten"
+  },
+  "synonyms": [
+   "unabdinglich"
+  ]
+ },
+ {
+  "id": "verantwortlich",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "مسئول",
+  "definition": "Zuständig für eine Aufgabe und ihre Folgen.",
+  "example": "Wer ist im Team für die Qualitätssicherung verantwortlich?",
+  "adjective": {
+   "grundform": "verantwortlich",
+   "komparativ": "verantwortlicher",
+   "superlativ": "am verantwortlichsten"
+  },
+  "synonyms": [
+   "zuständig"
+  ]
+ },
+ {
+  "id": "vermeintlich",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "ظاهری / به‌ظاهر",
+  "definition": "Nur scheinbar wahr. Bei genauerem Hinsehen stimmt es oft nicht.",
+  "example": "Der vermeintliche Systemfehler war nur eine falsche Benutzereingabe.",
+  "adjective": {
+   "grundform": "vermeintlich",
+   "komparativ": "vermeintlicher",
+   "superlativ": "am vermeintlichsten"
+  }
+ },
+ {
+  "id": "voruebergehend",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "موقت",
+  "definition": "Nur für kurze Zeit gültig, nicht für immer.",
+  "example": "Die Straße ist wegen einer Baustelle vorübergehend gesperrt.",
+  "adjective": {
+   "grundform": "vorübergehend",
+   "komparativ": "vorübergehender",
+   "superlativ": "am vorübergehendsten"
+  }
+ },
+ {
+  "id": "widerspruechlich",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "متناقض",
+  "definition": "Zwei Aussagen, die nicht beide gleichzeitig wahr sein können.",
+  "example": "Die vorliegenden Testergebnisse sind leider sehr widersprüchlich.",
+  "adjective": {
+   "grundform": "widersprüchlich",
+   "komparativ": "widersprüchlicher",
+   "superlativ": "am widersprüchlichsten"
+  }
+ },
+ {
+  "id": "zweckmaessig",
+  "wordType": "adjective",
+  "topic": null,
+  "persian": "کاربردی / مناسب هدف",
+  "definition": "So gemacht, dass es seinen Zweck gut erfüllt.",
+  "example": "Für die Arbeit in der Werkstatt ist diese Kleidung sehr zweckmäßig.",
+  "adjective": {
+   "grundform": "zweckmäßig",
+   "komparativ": "zweckmäßiger",
+   "superlativ": "am zweckmäßigsten"
+  }
+ }
+]

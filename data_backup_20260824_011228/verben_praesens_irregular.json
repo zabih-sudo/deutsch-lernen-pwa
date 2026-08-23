@@ -1,0 +1,362 @@
+{
+  "anfangen": {
+    "du": "fängst an",
+    "er": "fängt an"
+  },
+  "backen": {
+    "du": "bäckst",
+    "er": "bäckt"
+  },
+  "empfehlen": {
+    "du": "empfiehlst",
+    "er": "empfiehlt"
+  },
+  "essen": {
+    "du": "isst",
+    "er": "isst"
+  },
+  "fahren": {
+    "du": "fährst",
+    "er": "fährt"
+  },
+  "fallen": {
+    "du": "fällst",
+    "er": "fällt"
+  },
+  "geben": {
+    "du": "gibst",
+    "er": "gibt"
+  },
+  "gelten": {
+    "du": "giltst",
+    "er": "gilt"
+  },
+  "haben": {
+    "ich": "habe",
+    "du": "hast",
+    "er": "hat",
+    "wir": "haben",
+    "ihr": "habt",
+    "sie": "haben"
+  },
+  "halten": {
+    "du": "hältst",
+    "er": "hält"
+  },
+  "helfen": {
+    "du": "hilfst",
+    "er": "hilft"
+  },
+  "hinterlassen": {
+    "du": "hinterlässt",
+    "er": "hinterlässt"
+  },
+  "können": {
+    "ich": "kann",
+    "du": "kannst",
+    "er": "kann",
+    "wir": "können",
+    "ihr": "könnt",
+    "sie": "können"
+  },
+  "laden": {
+    "du": "lädst",
+    "er": "lädt"
+  },
+  "lassen": {
+    "du": "lässt",
+    "er": "lässt"
+  },
+  "laufen": {
+    "du": "läufst",
+    "er": "läuft"
+  },
+  "lesen": {
+    "du": "liest",
+    "er": "liest"
+  },
+  "mögen": {
+    "ich": "mag",
+    "du": "magst",
+    "er": "mag",
+    "wir": "mögen",
+    "ihr": "mögt",
+    "sie": "mögen"
+  },
+  "müssen": {
+    "ich": "muss",
+    "du": "musst",
+    "er": "muss",
+    "wir": "müssen",
+    "ihr": "müsst",
+    "sie": "müssen"
+  },
+  "nehmen": {
+    "du": "nimmst",
+    "er": "nimmt"
+  },
+  "raten": {
+    "du": "rätst",
+    "er": "rät"
+  },
+  "schlafen": {
+    "du": "schläfst",
+    "er": "schläft"
+  },
+  "schlagen": {
+    "du": "schlägst",
+    "er": "schlägt"
+  },
+  "sehen": {
+    "du": "siehst",
+    "er": "sieht"
+  },
+  "sollen": {
+    "ich": "soll",
+    "du": "sollst",
+    "er": "soll",
+    "wir": "sollen",
+    "ihr": "sollt",
+    "sie": "sollen"
+  },
+  "sprechen": {
+    "du": "sprichst",
+    "er": "spricht"
+  },
+  "stehlen": {
+    "du": "stiehlst",
+    "er": "stiehlt"
+  },
+  "sterben": {
+    "du": "stirbst",
+    "er": "stirbt"
+  },
+  "stoßen": {
+    "du": "stößt",
+    "er": "stößt"
+  },
+  "tragen": {
+    "du": "trägst",
+    "er": "trägt"
+  },
+  "treffen": {
+    "du": "triffst",
+    "er": "trifft"
+  },
+  "tun": {
+    "ich": "tue",
+    "du": "tust",
+    "er": "tut",
+    "wir": "tun",
+    "ihr": "tut",
+    "sie": "tun"
+  },
+  "überfallen": {
+    "du": "überfällst",
+    "er": "überfällt"
+  },
+  "verlassen": {
+    "du": "verlässt",
+    "er": "verlässt"
+  },
+  "versprechen": {
+    "du": "versprichst",
+    "er": "verspricht"
+  },
+  "wachsen": {
+    "du": "wächst",
+    "er": "wächst"
+  },
+  "waschen": {
+    "du": "wäschst",
+    "er": "wäscht"
+  },
+  "werden": {
+    "ich": "werde",
+    "du": "wirst",
+    "er": "wird",
+    "wir": "werden",
+    "ihr": "werdet",
+    "sie": "werden"
+  },
+  "wissen": {
+    "ich": "weiß",
+    "du": "weißt",
+    "er": "weiß",
+    "wir": "wissen",
+    "ihr": "wisst",
+    "sie": "wissen"
+  },
+  "wollen": {
+    "ich": "will",
+    "du": "willst",
+    "er": "will",
+    "wir": "wollen",
+    "ihr": "wollt",
+    "sie": "wollen"
+  },
+  "abfahren": {
+    "du": "fährst ab",
+    "er": "fährt ab"
+  },
+  "ablaufen": {
+    "du": "läufst ab",
+    "er": "läuft ab"
+  },
+  "aufgeben": {
+    "du": "gibst auf",
+    "er": "gibt auf"
+  },
+  "aufladen": {
+    "du": "lädst auf",
+    "er": "lädt auf"
+  },
+  "ausgeben": {
+    "du": "gibst aus",
+    "er": "gibt aus"
+  },
+  "aussehen": {
+    "du": "siehst aus",
+    "er": "sieht aus"
+  },
+  "ansehen": {
+    "du": "siehst an",
+    "er": "sieht an"
+  },
+  "einladen": {
+    "du": "lädst ein",
+    "er": "lädt ein"
+  },
+  "eintreten": {
+    "du": "trittst ein",
+    "er": "tritt ein"
+  },
+  "einverstanden sein": {
+    "ich": "bin einverstanden",
+    "du": "bist einverstanden",
+    "er": "ist einverstanden",
+    "wir": "sind einverstanden",
+    "ihr": "seid einverstanden",
+    "sie": "sind einverstanden"
+  },
+  "empfangen": {
+    "du": "empfängst",
+    "er": "empfängt"
+  },
+  "enthalten": {
+    "du": "enthältst",
+    "er": "enthält"
+  },
+  "entsprechen": {
+    "du": "entsprichst",
+    "er": "entspricht"
+  },
+  "erfahren": {
+    "du": "erfährst",
+    "er": "erfährt"
+  },
+  "erhalten": {
+    "du": "erhältst",
+    "er": "erhält"
+  },
+  "erschrecken": {
+    "du": "erschrickst",
+    "er": "erschrickt"
+  },
+  "fangen": {
+    "du": "fängst",
+    "er": "fängt"
+  },
+  "fressen": {
+    "du": "frisst",
+    "er": "frisst"
+  },
+  "gefallen": {
+    "du": "gefällst",
+    "er": "gefällt"
+  },
+  "geraten": {
+    "du": "gerätst",
+    "er": "gerät"
+  },
+  "geschehen": {
+    "du": "geschiehst",
+    "er": "geschieht"
+  },
+  "graben": {
+    "du": "gräbst",
+    "er": "gräbt"
+  },
+  "herausgeben": {
+    "du": "gibst heraus",
+    "er": "gibt heraus"
+  },
+  "hinfahren": {
+    "du": "fährst hin",
+    "er": "fährt hin"
+  },
+  "in Kraft treten": {
+    "ich": "trete in Kraft",
+    "du": "trittst in Kraft",
+    "er": "tritt in Kraft",
+    "wir": "treten in Kraft",
+    "ihr": "tretet in Kraft",
+    "sie": "treten in Kraft"
+  },
+  "messen": {
+    "du": "misst",
+    "er": "misst"
+  },
+  "übernehmen": {
+    "du": "übernimmst",
+    "er": "übernimmt"
+  },
+  "umfahren": {
+    "du": "fährst um",
+    "er": "fährt um"
+  },
+  "unterbrechen": {
+    "du": "unterbrichst",
+    "er": "unterbricht"
+  },
+  "unternehmen": {
+    "du": "unternimmst",
+    "er": "unternimmt"
+  },
+  "unterwerfen": {
+    "du": "unterwirfst",
+    "er": "unterwirft"
+  },
+  "beraten": {
+    "du": "berätst",
+    "er": "berät"
+  },
+  "betreffen": {
+    "du": "betriffst",
+    "er": "betrifft"
+  },
+  "dürfen": {
+    "ich": "darf",
+    "du": "darfst",
+    "er": "darf",
+    "wir": "dürfen",
+    "ihr": "dürft",
+    "sie": "dürfen"
+  },
+  "beibehalten": {
+    "du": "behältst bei",
+    "er": "behält bei"
+  },
+  "erwerben": {
+    "du": "erwirbst",
+    "er": "erwirbt"
+  },
+  "wahrnehmen": {
+    "du": "nimmst wahr",
+    "er": "nimmt wahr"
+  },
+  "zutreffen": {
+    "du": "triffst zu",
+    "er": "trifft zu"
+  }
+}

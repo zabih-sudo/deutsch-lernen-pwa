@@ -283,12 +283,11 @@ function switchView(name, restoreScroll = false) {
   document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
   const tabBtn = document.querySelector(`.tab-btn[data-view="${name}"]`);
   if (tabBtn) tabBtn.classList.add("active");
-  // Header-Suchzeile: exakt dieselbe .search-row-Box, nur je nach View umschalten.
+  // Header-Suchzeile: Wörterbuch-Suche sichtbar nur bei dictionary/definitions.
   const dictRow = document.getElementById("search-row-dictionary");
-  const synRow = document.getElementById("search-row-synonyms");
-  const showSynSearch = name === "synonyms";
   if (dictRow) dictRow.style.display = (name === "dictionary" || name === "definitions") ? "" : "none";
-  if (synRow) synRow.style.display = showSynSearch ? "" : "none";
+  // Synonym-Suche liegt physisch in der Synonyme-Sektion (nicht im Header) -> kann nie
+  // auf der Wörterbuch-Seite erscheinen.
   document.getElementById("bottom-nav").style.display = name === "quiz" ? "none" : "";
   if (name !== "dictionary" && name !== "favorites" && name !== "definitions") hideSpine();
   positionSpine();
@@ -312,7 +311,7 @@ function renderEntryRow(entry) {
     <span>
       <span class="word">${displayWord(entry)}</span><br>
       <span class="secondary-form">${secondaryForm(entry)}</span><br>
-      <span class="persian">${entry.persian}</span>
+      <span class="persian">${entry.persian || ""}</span>
     </span>
     <span class="row-actions">
       <button class="listen-toggle" aria-label="Anhören" data-id="${entry.id}">${ICONS.volume2}</button>
@@ -369,7 +368,8 @@ function renderDictionary(filterText = "") {
   const filtered = state.entries.filter((e) => {
     if (!matchesArtikelFilter(e)) return false;
     if (!q) return true;
-    return displayWord(e).toLowerCase().includes(q) || e.persian.includes(filterText.trim());
+    const fa = e.persian || "";
+    return displayWord(e).toLowerCase().includes(q) || fa.toLowerCase().includes(filterText.trim().toLowerCase());
   });
   const container = document.getElementById("dictionary-list");
   renderGroupedList(container, filtered);
@@ -633,7 +633,7 @@ function openDetail(id) {
   document.getElementById("detail-content").innerHTML = `
     <div class="detail-card">
       <div class="detail-word">${word}</div>
-      <div class="detail-persian">${entry.persian}</div>
+      <div class="detail-persian">${entry.persian || ""}</div>
       <div class="detail-forms">${forms}</div>
       ${definitionHtml}
       <div class="detail-example">„${entry.example}"</div>
