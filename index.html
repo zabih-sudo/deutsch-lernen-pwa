@@ -23,7 +23,7 @@
     </div>
   </div>
   <div class="motif-divider" aria-hidden="true"></div>
-  <div class="search-row">
+  <div class="search-row" id="search-row-dictionary">
     <input id="search" type="search" placeholder="Wort suchen (Deutsch oder Farsi) …" autocomplete="off">
     <div class="artikel-filter-wrap">
       <button id="artikel-filter-btn" class="artikel-filter-btn" aria-label="Nach Artikel filtern"></button>
@@ -33,6 +33,12 @@
         <button data-artikel="die">die</button>
         <button data-artikel="das">das</button>
       </div>
+    </div>
+  </div>
+  <div class="search-row" id="search-row-synonyms" hidden>
+    <input id="synonym-search" type="search" placeholder="Synonyme suchen (Deutsch oder Farsi) …" autocomplete="off">
+    <div class="artikel-filter-wrap">
+      <button class="artikel-filter-btn artikel-filter-btn-static" aria-label="Filter (nicht verfügbar)"></button>
     </div>
   </div>
 </header>
@@ -59,6 +65,10 @@
     <div id="definitions-list" class="entry-list"></div>
   </section>
 
+  <section id="view-synonyms" class="view">
+    <div id="synonym-list" class="entry-list"></div>
+  </section>
+
   <section id="view-detail" class="view">
     <button id="back-btn" class="no-print" aria-label="Zurück">←</button>
     <div id="detail-content"></div>
@@ -80,6 +90,7 @@
   <button class="tab-btn" data-view="lessons"><span class="tab-icon"></span><span class="tab-label">Lektionen</span></button>
   <button class="tab-btn" data-view="favorites"><span class="tab-icon"></span><span class="tab-label">Favoriten</span></button>
   <button class="tab-btn" data-view="definitions"><span class="tab-icon"></span><span class="tab-label">Definitionen</span></button>
+  <button class="tab-btn" data-view="synonyms"><span class="tab-icon"></span><span class="tab-label">Synonyme</span></button>
   <button class="tab-btn" data-view="profile"><span class="tab-icon"></span><span class="tab-label">Profil</span></button>
 </nav>
 

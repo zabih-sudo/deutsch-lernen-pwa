@@ -92,7 +92,7 @@ body {
 .stat-pill .stat-icon { font-size: 13px; }
 
 .search-row { display: flex; gap: 8px; margin-top: 12px; }
-#search {
+#search, #synonym-search {
   flex: 1;
   min-width: 0;
   padding: 11px 14px;
@@ -103,8 +103,8 @@ body {
   background: rgba(255,255,255,0.92);
   color: var(--ink);
 }
-#search::placeholder { color: var(--ink-muted); }
-#search:focus { outline: 3px solid var(--saffron); outline-offset: 1px; }
+#search::placeholder, #synonym-search::placeholder { color: var(--ink-muted); }
+#search:focus, #synonym-search:focus { outline: 3px solid var(--saffron); outline-offset: 1px; }
 
 .artikel-filter-wrap { position: relative; flex-shrink: 0; }
 .artikel-filter-btn {
@@ -954,4 +954,26 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
   .no-print, #back-btn, .fav-toggle, .listen-toggle, .listen-btn, .print-btn { display: none !important; }
   .view.active { display: block !important; }
   body { background: #fff; color: #000; }
+}
+
+/* ---------- Lektionen: richtig/falsch-Statistik + 100%-Badge ---------- */
+.lesson-stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.stat-correct { color: var(--sage); }
+.stat-wrong { color: var(--brick); }
+.stat-pending { color: var(--ink-muted); font-style: italic; font-weight: 400; }
+.perfect-badge {
+  margin-top: 10px;
+  color: #fff;
+  background: var(--sage);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 700;
+  font-size: 14px;
 }

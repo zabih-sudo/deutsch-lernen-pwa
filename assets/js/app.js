@@ -1,12 +1,19 @@
 "use strict";
 
 const FAV_KEY = "deutsch-lernen:favorites";
-const LESSON_SIZE = 12;
+// LESSON_SIZE entfernt: Grundwortschatz lädt dynamisch ALLE passenden Wörter pro Lektion.
+
+const LESSON_SCORE_KEY = "deutsch-lernen:lessonScores";
+// Pro Lektion: { correctIds: [...], wrongIds: [...] } — distinkte Wörter, kumuliert über alle Durchläufe.
 
 const state = {
   entries: [],
   currentDetailId: null,
   currentLesson: null,
+  returnView: "dictionary", // View, zu der der Zurück-Pfeil zurückkehrt
+  searchFilter: "", // Aktueller Wörterbuch-Filter (für Scroll-Wiederherstellung)
+  synonymFilter: "", // Aktueller Synonym-Filter
+  scrollPositions: {}, // Gespeicherte Scroll-Position je View (A–Z)
 };
 
 function displayWord(entry) {
@@ -85,7 +92,33 @@ function recordAnswer(entryId, correct) {
     stats.mastery[entryId] = 0;
   }
   saveStats();
+  // Pro-Lektions-Statistik (richtig/falsch) — kumuliert über alle Durchläufe, pro Wort einmal.
+  const title = state.currentLesson && state.currentLesson.title;
+  if (title) {
+    try {
+      const ls = JSON.parse(localStorage.getItem(LESSON_SCORE_KEY) || "{}");
+      const s = ls[title] || { correctIds: [], wrongIds: [] };
+      if (correct) {
+        if (!s.correctIds.includes(entryId)) s.correctIds.push(entryId);
+      } else {
+        if (!s.wrongIds.includes(entryId)) s.wrongIds.push(entryId);
+      }
+      ls[title] = s;
+      localStorage.setItem(LESSON_SCORE_KEY, JSON.stringify(ls));
+    } catch {}
+  }
   renderProfile();
+}
+
+// Liefert richtig/falsch-Zähler einer Lektion (distinkte Wörter).
+function lessonScore(title) {
+  try {
+    const ls = JSON.parse(localStorage.getItem(LESSON_SCORE_KEY) || "{}");
+    const s = ls[title] || { correctIds: [], wrongIds: [] };
+    return { correct: s.correctIds.length, wrong: s.wrongIds.length };
+  } catch {
+    return { correct: 0, wrong: 0 };
+  }
 }
 
 let avatarPickerOpen = false;
@@ -239,16 +272,37 @@ function speak(text, lang) {
 
 // ---------- Views ----------
 
-function switchView(name) {
+function switchView(name, restoreScroll = false) {
+  const activeView = document.querySelector(".view.active");
+  if (activeView) {
+    const viewId = activeView.id.replace("view-", "");
+    state.scrollPositions[viewId] = window.scrollY;
+  }
   document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
   document.getElementById(`view-${name}`).classList.add("active");
   document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
   const tabBtn = document.querySelector(`.tab-btn[data-view="${name}"]`);
   if (tabBtn) tabBtn.classList.add("active");
-  document.querySelector(".search-row").style.display = name === "dictionary" || name === "definitions" ? "" : "none";
+  // Header-Suchzeile: exakt dieselbe .search-row-Box, nur je nach View umschalten.
+  const dictRow = document.getElementById("search-row-dictionary");
+  const synRow = document.getElementById("search-row-synonyms");
+  const showSynSearch = name === "synonyms";
+  if (dictRow) dictRow.style.display = (name === "dictionary" || name === "definitions") ? "" : "none";
+  if (synRow) synRow.style.display = showSynSearch ? "" : "none";
   document.getElementById("bottom-nav").style.display = name === "quiz" ? "none" : "";
   if (name !== "dictionary" && name !== "favorites" && name !== "definitions") hideSpine();
   positionSpine();
+
+  if (restoreScroll && state.scrollPositions[name] !== undefined) {
+    // Erst nach dem Render scrollen, damit die Liste im DOM steht (rAF + Timeout-Fallback).
+    const y = state.scrollPositions[name];
+    requestAnimationFrame(() => {
+      window.scrollTo(0, y);
+      setTimeout(() => window.scrollTo(0, y), 80);
+    });
+  } else {
+    window.scrollTo(0, 0);
+  }
 }
 
 function renderEntryRow(entry) {
@@ -562,6 +616,12 @@ function openDetail(id) {
   const entry = state.entries.find((e) => e.id === id);
   if (!entry) return;
   state.currentDetailId = id;
+  // Merken, von welcher Liste aus geöffnet wurde, samt aktuellem Filter + Scroll.
+  const active = document.querySelector(".view.active");
+  state.returnView = active ? active.id.replace("view-", "") : "dictionary";
+  if (state.returnView === "dictionary") state.searchFilter = document.getElementById("search").value;
+  else if (state.returnView === "definitions") state.searchFilter = document.getElementById("search").value;
+  else if (state.returnView === "synonyms") state.synonymFilter = document.getElementById("synonym-search").value;
   const word = displayWord(entry);
   const forms = formLabel(entry)
     .map(([label, value]) => `<div><span class="label">${label}:</span> ${value}</div>`)
@@ -594,7 +654,71 @@ function openDetail(id) {
   switchView("detail");
 }
 
-// ---------- Lessons & Quiz ----------
+// Zurück-Pfeil: kehrt zur ursprünglichen Liste (Wörterbuch/Suche/Definitionen/Favoriten/Synonyme)
+// zurück und stellt deren Inhalt + Scroll-Position exakt wieder her.
+function goBack() {
+  const view = state.returnView || "dictionary";
+  switchView(view, true);
+  if (view === "dictionary") renderDictionary(state.searchFilter);
+  else if (view === "favorites") renderFavorites();
+  else if (view === "definitions") renderDefinitionsList(state.searchFilter);
+  else if (view === "synonyms") renderSynonyms(state.synonymFilter);
+  else if (view === "lessons") renderLessons();
+}
+
+// ---------- Synonyms ----------
+
+function renderSynonyms(filterText = "") {
+  const q = filterText.trim().toLowerCase();
+  const list = document.getElementById("synonym-list");
+  list.innerHTML = "";
+
+  if (!q) {
+    list.innerHTML = '<p class="hint">Gib ein deutsches Wort ein, um Synonyme zu finden (z. B. „Auto”, „schön”, „gehen”).</p>';
+    return;
+  }
+
+  // Strikt: nur Wörterbuch-Daten. Treffer = Wort beginnt mit der Eingabe.
+  const matches = state.entries.filter(e =>
+    displayWord(e).toLowerCase().includes(q)
+  );
+
+  if (matches.length === 0) {
+    list.innerHTML = '<p class="hint">Kein Wort im Wörterbuch gefunden, das auf „' + filterText.trim() + '” passt.</p>';
+    return;
+  }
+
+  matches.forEach(entry => {
+    const word = displayWord(entry);
+    const syns = entry.synonyms || [];
+    const header = document.createElement("div");
+    header.className = "letter-header";
+    header.textContent = word;
+    list.appendChild(header);
+
+    // Wort selbst
+    list.appendChild(renderEntryRow(entry));
+
+    // Echte Synonyme aus dem Wörterbuch-Datensatz (keine externen/KI-Daten)
+    if (syns.length > 0) {
+      const note = document.createElement("p");
+      note.className = "hint";
+      note.style.marginTop = "2px";
+      note.textContent = "Synonyme: " + syns.join(", ");
+      list.appendChild(note);
+      syns.forEach(syn => {
+        const synEntries = state.entries.filter(e => displayWord(e).toLowerCase() === syn.toLowerCase());
+        synEntries.forEach(se => list.appendChild(renderEntryRow(se)));
+      });
+    } else {
+      const note = document.createElement("p");
+      note.className = "hint";
+      note.style.marginTop = "2px";
+      note.textContent = "Keine Synonyme im Wörterbuch hinterlegt.";
+      list.appendChild(note);
+    }
+  });
+}
 
 const ICONS = {
   leaf: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
@@ -707,6 +831,8 @@ function renderTopicPreview(topicKey) {
   const meta = TOPIC_META[topicKey];
   const entries = state.entries.filter((e) => e.topic === topicKey);
   const hasDefQuiz = definitionCount(entries) >= 4;
+  const sc = lessonScore(meta.label);
+  const isPerfect = entries.length > 0 && sc.correct === entries.length && sc.wrong === 0;
   const container = document.getElementById("lessons-overview");
   container.innerHTML = `
     <button class="lessons-back no-print" id="lessons-back">← Themen</button>
@@ -714,6 +840,13 @@ function renderTopicPreview(topicKey) {
       <span class="topic-icon topic-icon-lg" style="--tile-color:${meta.color}">${meta.icon}</span>
       <div class="topic-preview-label">${meta.label}</div>
       <div class="topic-preview-count">${entries.length} Wörter</div>
+      <div class="lesson-stat-row">
+        ${sc.correct > 0 || sc.wrong > 0 ? `
+          <span class="stat-correct">✓ ${sc.correct} richtig</span>
+          <span class="stat-wrong">✗ ${sc.wrong} falsch</span>
+        ` : `<span class="stat-pending">Noch nicht geübt</span>`}
+      </div>
+      ${isPerfect ? `<div class="perfect-badge">✅ 100% Perfekt</div>` : ""}
       <button class="quiz-start-btn" id="topic-quiz-start">Quiz starten</button>
       ${hasDefQuiz ? `<button class="quiz-start-btn quiz-start-btn-alt" id="topic-def-quiz-start"><span class="btn-icon">${ICONS.bookOpen}</span>Definitions-Quiz</button>` : ""}
     </div>`;
@@ -730,11 +863,12 @@ function renderTopicPreview(topicKey) {
 
 function renderGrundwortschatzList() {
   const untagged = state.entries.filter((e) => !e.topic);
+  // Dynamisch ALLE Wörter (kein starres LIMIT) — eine Lektion pro vollem Durchlauf.
   const lessons = [];
-  for (let i = 0; i < untagged.length; i += LESSON_SIZE) {
+  for (let i = 0; i < untagged.length; i += 100) {
     lessons.push({
-      title: `Grundwortschatz ${Math.floor(i / LESSON_SIZE) + 1}`,
-      entries: untagged.slice(i, i + LESSON_SIZE),
+      title: `Grundwortschatz ${Math.floor(i / 100) + 1}`,
+      entries: untagged.slice(i, i + 100),
     });
   }
   const container = document.getElementById("lessons-overview");
@@ -742,9 +876,15 @@ function renderGrundwortschatzList() {
   document.getElementById("lessons-back").addEventListener("click", renderLessons);
   const list = document.getElementById("grundwortschatz-list");
   lessons.forEach((lesson) => {
+    const sc = lessonScore(lesson.title);
+    const isPerfect = lesson.entries.length > 0 && sc.correct === lesson.entries.length && sc.wrong === 0;
     const card = document.createElement("div");
     card.className = "lesson-card";
-    card.innerHTML = `<span>${lesson.title} — ${lesson.entries.length} Wörter</span>`;
+    card.innerHTML = `<span>${lesson.title} — ${lesson.entries.length} Wörter</span>
+      <div class="lesson-stat-row">
+        ${sc.correct > 0 || sc.wrong > 0 ? `<span class="stat-correct">✓ ${sc.correct} richtig</span><span class="stat-wrong">✗ ${sc.wrong} falsch</span>` : `<span class="stat-pending">Noch nicht geübt</span>`}
+      </div>
+      ${isPerfect ? `<div class="perfect-badge">✅ 100% Perfekt</div>` : ""}`;
     const btnGroup = document.createElement("span");
     btnGroup.className = "lesson-card-actions";
     const btn = document.createElement("button");
@@ -910,16 +1050,21 @@ function initNav() {
       if (view === "lessons") renderLessons();
       if (view === "profile") renderProfile();
       if (view === "definitions") renderDefinitionsList(document.getElementById("search").value);
+      if (view === "synonyms") renderSynonyms(document.getElementById("synonym-search").value);
     });
   });
-  document.getElementById("back-btn").addEventListener("click", () => switchView("dictionary"));
+  document.getElementById("back-btn").addEventListener("click", () => goBack());
   document.getElementById("search").addEventListener("input", (e) => {
     const active = document.querySelector(".view.active")?.id;
     if (active === "view-definitions") renderDefinitionsList(e.target.value);
     else renderDictionary(e.target.value);
   });
+  document.getElementById("synonym-search").addEventListener("input", (e) => {
+    state.synonymFilter = e.target.value;
+    renderSynonyms(e.target.value);
+  });
 
-  const iconFor = { dictionary: ICONS.bookOpen, lessons: ICONS.crosshair, favorites: ICONS.heart, profile: ICONS.user, definitions: ICONS.bookMarked };
+  const iconFor = { dictionary: ICONS.bookOpen, lessons: ICONS.crosshair, favorites: ICONS.heart, profile: ICONS.user, definitions: ICONS.bookMarked, synonyms: ICONS.stack };
   document.querySelectorAll(".bottom-nav .tab-icon").forEach((span) => {
     const view = span.closest(".tab-btn").dataset.view;
     span.innerHTML = iconFor[view] || "";
