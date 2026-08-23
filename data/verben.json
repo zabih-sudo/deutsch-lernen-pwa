@@ -1,1313 +1,5 @@
 [
   {
-    "id": "anfangen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "شروع کردن",
-    "example": "Das internationale Kulturfestival fing pünktlich um 20 Uhr an und zog tausende Besucher in die Innenstadt.",
-    "verb": {
-      "infinitiv": "anfangen",
-      "praeteritum": "fing an",
-      "partizip2": "angefangen"
-    }
-  },
-  {
-    "id": "antworten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پاسخ دادن",
-    "example": "Die Kundin antwortete sofort auf die E-Mail und bedankte sich für die detaillierte Beratung.",
-    "verb": {
-      "infinitiv": "antworten",
-      "praeteritum": "antwortete",
-      "partizip2": "geantwortet"
-    }
-  },
-  {
-    "id": "arbeiten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "کار کردن",
-    "example": "Er arbeitete während des gesamten Sommers in einem kleinen Büro in der Wiener Innenstadt.",
-    "verb": {
-      "infinitiv": "arbeiten",
-      "praeteritum": "arbeitete",
-      "partizip2": "gearbeitet"
-    }
-  },
-  {
-    "id": "backen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پختن (نان و کیک)",
-    "example": "Oma backte jeden Sonntag einen traditionellen Apfelkuchen, der nach Zimt und Butter duftete.",
-    "verb": {
-      "infinitiv": "backen",
-      "praeteritum": "backte",
-      "partizip2": "gebacken"
-    }
-  },
-  {
-    "id": "baden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "حمام کردن",
-    "example": "Die Kinder badeten den ganzen Nachmittag im kalten Gebirgssee und suchten nach kleinen Steinen.",
-    "verb": {
-      "infinitiv": "baden",
-      "praeteritum": "badete",
-      "partizip2": "gebadet"
-    }
-  },
-  {
-    "id": "beschliessen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "تصمیم گرفتن",
-    "example": "Das Parlament beschloss nach langen Debatten ein neues Gesetz zum Schutz der Wälder.",
-    "verb": {
-      "infinitiv": "beschließen",
-      "praeteritum": "beschloss",
-      "partizip2": "beschlossen"
-    }
-  },
-  {
-    "id": "bestehen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "قبول شدن / وجود داشتن",
-    "example": "Die schwierige Sprachprüfung bestand aus drei Teilen, die alle sehr anspruchsvoll waren.",
-    "verb": {
-      "infinitiv": "bestehen",
-      "praeteritum": "bestand",
-      "partizip2": "bestanden"
-    }
-  },
-  {
-    "id": "betrachten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "تماشا کردن / ملاحظه کردن",
-    "example": "Der Kunsthistoriker betrachtete das Gemälde lange und notierte seine Beobachtungen.",
-    "verb": {
-      "infinitiv": "betrachten",
-      "praeteritum": "betrachtete",
-      "partizip2": "betrachtet"
-    }
-  },
-  {
-    "id": "bewegen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "حرکت دادن / تحت تاثیر قرار دادن",
-    "example": "Der starke Wind bewegte die Blätter der alten Bäume und erzeugte ein leises Rauschen.",
-    "verb": {
-      "infinitiv": "bewegen",
-      "praeteritum": "bewegte",
-      "partizip2": "bewegt"
-    }
-  },
-  {
-    "id": "bleiben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "ماندن",
-    "example": "Sie blieb den ganzen Sommer in dem kleinen Dorf und genoss die Ruhe und Natur.",
-    "verb": {
-      "infinitiv": "bleiben",
-      "praeteritum": "blieb",
-      "partizip2": "geblieben"
-    }
-  },
-  {
-    "id": "bringen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "آوردن",
-    "example": "Ich brachte ihm das vergessene Buch zurück und wir sprachen noch über alte Zeiten.",
-    "verb": {
-      "infinitiv": "bringen",
-      "praeteritum": "brachte",
-      "partizip2": "gebracht"
-    }
-  },
-  {
-    "id": "denken",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "فکر کردن",
-    "example": "Ich dachte oft an meine glückliche Kindheit und die vielen schönen Erinnerungen daran.",
-    "verb": {
-      "infinitiv": "denken",
-      "praeteritum": "dachte",
-      "partizip2": "gedacht"
-    }
-  },
-  {
-    "id": "empfehlen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "توصیه کردن",
-    "example": "Der Arzt empfahl mehr Bewegung, frische Luft und eine gesündere Ernährung für den Patienten.",
-    "verb": {
-      "infinitiv": "empfehlen",
-      "praeteritum": "empfahl",
-      "partizip2": "empfohlen"
-    }
-  },
-  {
-    "id": "enden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "تمام شدن",
-    "example": "Die lange und intensive Sitzung endete schließlich um 18 Uhr mit einem positiven Ergebnis.",
-    "verb": {
-      "infinitiv": "enden",
-      "praeteritum": "endete",
-      "partizip2": "geendet"
-    }
-  },
-  {
-    "id": "entscheiden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "تصمیم گرفتن",
-    "example": "Sie entschied sich nach reiflicher Überlegung für ein Medizinstudium in Graz.",
-    "verb": {
-      "infinitiv": "entscheiden",
-      "praeteritum": "entschied",
-      "partizip2": "entschieden"
-    }
-  },
-  {
-    "id": "erklaeren",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "توضیح دادن",
-    "example": "Der Lehrer erklärte die komplexe grammatische Regel anhand von vielen konkreten Beispielen.",
-    "verb": {
-      "infinitiv": "erklären",
-      "praeteritum": "erklärte",
-      "partizip2": "erklärt"
-    }
-  },
-  {
-    "id": "erlauben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "اجازه دادن",
-    "example": "Die Polizei erlaubte das Parken an diesem Wochenende wegen der Bauarbeiten grundsätzlich nicht.",
-    "verb": {
-      "infinitiv": "erlauben",
-      "praeteritum": "erlaubte",
-      "partizip2": "erlaubt"
-    }
-  },
-  {
-    "id": "erscheinen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "ظاهر شدن / منتشر شدن",
-    "example": "Das bekannte Buch erschien im Jahr 1998 und wurde sofort ein großer internationaler Erfolg.",
-    "verb": {
-      "infinitiv": "erscheinen",
-      "praeteritum": "erschien",
-      "partizip2": "erschienen"
-    }
-  },
-  {
-    "id": "essen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "خوردن",
-    "example": "Wir aßen in einem kleinen italienischen Restaurant, das von einer Familie geführt wurde.",
-    "verb": {
-      "infinitiv": "essen",
-      "praeteritum": "aß",
-      "partizip2": "gegessen"
-    }
-  },
-  {
-    "id": "fahren",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "راندن",
-    "example": "Der moderne Zug fuhr pünktlich um sieben Uhr ab und erreichte das Ziel ohne Verspätung.",
-    "verb": {
-      "infinitiv": "fahren",
-      "praeteritum": "fuhr",
-      "partizip2": "gefahren"
-    }
-  },
-  {
-    "id": "fallen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "افتادن",
-    "example": "Der rote Apfel fiel langsam vom hohen Baum und landete auf dem weichen Gras.",
-    "verb": {
-      "infinitiv": "fallen",
-      "praeteritum": "fiel",
-      "partizip2": "gefallen"
-    }
-  },
-  {
-    "id": "finden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پیدا کردن",
-    "example": "Ich fand den verlorenen Schlüssel unter dem alten Tisch und konnte die Wohnung betreten.",
-    "verb": {
-      "infinitiv": "finden",
-      "praeteritum": "fand",
-      "partizip2": "gefunden"
-    }
-  },
-  {
-    "id": "fliegen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پرواز کردن",
-    "example": "Der weiße Vogel flog elegant über den blauen Himmel und suchte nach Nahrung.",
-    "verb": {
-      "infinitiv": "fliegen",
-      "praeteritum": "flog",
-      "partizip2": "geflogen"
-    }
-  },
-  {
-    "id": "fliehen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "فرار کردن",
-    "example": "Die ganze Familie floh vor dem Krieg und suchte Schutz in einem sicheren Nachbarland.",
-    "verb": {
-      "infinitiv": "fliehen",
-      "praeteritum": "floh",
-      "partizip2": "geflohen"
-    }
-  },
-  {
-    "id": "fragen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پرسیدن",
-    "example": "Er fragte höflich nach dem Weg zum Bahnhof, weil er sich in der Stadt nicht auskannte.",
-    "verb": {
-      "infinitiv": "fragen",
-      "praeteritum": "fragte",
-      "partizip2": "gefragt"
-    }
-  },
-  {
-    "id": "geben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دادن",
-    "example": "Sie gab mir ein wunderschönes selbstgemachtes Geschenk zum Geburtstag und lächelte dabei.",
-    "verb": {
-      "infinitiv": "geben",
-      "praeteritum": "gab",
-      "partizip2": "gegeben"
-    }
-  },
-  {
-    "id": "gehen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "رفتن",
-    "example": "Wir gingen am späten Abend langsam spazieren und genossen die frische Herbstluft.",
-    "verb": {
-      "infinitiv": "gehen",
-      "praeteritum": "ging",
-      "partizip2": "gegangen"
-    }
-  },
-  {
-    "id": "gelten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "اعتبار داشتن",
-    "example": "Diese besondere Regel galt für alle Mitarbeiter, die in der Produktion arbeiteten.",
-    "verb": {
-      "infinitiv": "gelten",
-      "praeteritum": "galt",
-      "partizip2": "gegolten"
-    }
-  },
-  {
-    "id": "geniessen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "لذت بردن",
-    "example": "Sie genoss den wunderschönen Sonnenuntergang am Meer mit einer Tasse heißem Tee.",
-    "verb": {
-      "infinitiv": "genießen",
-      "praeteritum": "genoss",
-      "partizip2": "genossen"
-    }
-  },
-  {
-    "id": "gewinnen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "برنده شدن",
-    "example": "Die österreichische Mannschaft gewann das wichtige Spiel durch ein Tor in der letzten Minute.",
-    "verb": {
-      "infinitiv": "gewinnen",
-      "praeteritum": "gewann",
-      "partizip2": "gewonnen"
-    }
-  },
-  {
-    "id": "glauben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "اعتقاد داشتن",
-    "example": "Ich glaubte ihm die unglaubliche Geschichte, weil er sie sehr überzeugend erzählte.",
-    "verb": {
-      "infinitiv": "glauben",
-      "praeteritum": "glaubte",
-      "partizip2": "geglaubt"
-    }
-  },
-  {
-    "id": "greifen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "گرفتن",
-    "example": "Der Dieb griff plötzlich nach der teuren Tasche und rannte sofort weg.",
-    "verb": {
-      "infinitiv": "greifen",
-      "praeteritum": "griff",
-      "partizip2": "gegriffen"
-    }
-  },
-  {
-    "id": "haben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "داشتن",
-    "example": "Ich hatte damals kein eigenes Auto und fuhr deshalb jeden Tag mit dem Bus zur Arbeit.",
-    "verb": {
-      "infinitiv": "haben",
-      "praeteritum": "hatte",
-      "partizip2": "gehabt"
-    }
-  },
-  {
-    "id": "halten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "نگه داشتن",
-    "example": "Er hielt den wichtigen Brief fest in der Hand und las ihn noch einmal durch.",
-    "verb": {
-      "infinitiv": "halten",
-      "praeteritum": "hielt",
-      "partizip2": "gehalten"
-    }
-  },
-  {
-    "id": "haengen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "آویختن",
-    "example": "Das alte Gemälde hing schief an der Wand und wurde bei der Renovierung neu aufgehängt.",
-    "verb": {
-      "infinitiv": "hängen",
-      "praeteritum": "hing",
-      "partizip2": "gehangen"
-    }
-  },
-  {
-    "id": "heben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "بلند کردن",
-    "example": "Sie hob den schweren Karton vorsichtig hoch und trug ihn in den zweiten Stock.",
-    "verb": {
-      "infinitiv": "heben",
-      "praeteritum": "hob",
-      "partizip2": "gehoben"
-    }
-  },
-  {
-    "id": "heissen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "نام داشتن",
-    "example": "Der nette Mann hieß Johannes Müller und arbeitete als Lehrer an der Grundschule.",
-    "verb": {
-      "infinitiv": "heißen",
-      "praeteritum": "hieß",
-      "partizip2": "geheißen"
-    }
-  },
-  {
-    "id": "helfen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "کمک کردن",
-    "example": "Kannst du mir bitte beim Einkaufen helfen, weil ich heute nicht gut gehen kann?",
-    "verb": {
-      "infinitiv": "helfen",
-      "praeteritum": "half",
-      "partizip2": "geholfen"
-    }
-  },
-  {
-    "id": "hinterlassen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "به جا گذاشتن",
-    "example": "Er hinterließ eine kurze Nachricht auf dem Tisch, bevor er das Haus verließ.",
-    "verb": {
-      "infinitiv": "hinterlassen",
-      "praeteritum": "hinterließ",
-      "partizip2": "hinterlassen"
-    }
-  },
-  {
-    "id": "hoffen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "امید داشتن",
-    "example": "Wir hofften auf gutes Wetter für das große Fest am Wochenende im Freien.",
-    "verb": {
-      "infinitiv": "hoffen",
-      "praeteritum": "hoffte",
-      "partizip2": "gehofft"
-    }
-  },
-  {
-    "id": "kennen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "شناختن",
-    "example": "Ich kannte ihn schon seit vielen Jahren und schätzte seine freundliche Art sehr.",
-    "verb": {
-      "infinitiv": "kennen",
-      "praeteritum": "kannte",
-      "partizip2": "gekannt"
-    }
-  },
-  {
-    "id": "kommen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "آمدن",
-    "example": "Der überfüllte Bus kam leider fünf Minuten zu spät an der Haltestelle an.",
-    "verb": {
-      "infinitiv": "kommen",
-      "praeteritum": "kam",
-      "partizip2": "gekommen"
-    }
-  },
-  {
-    "id": "koennen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "توانستن",
-    "example": "Ich konnte wegen der starken Erkältung leider nicht zur wichtigen Besprechung kommen.",
-    "verb": {
-      "infinitiv": "können",
-      "praeteritum": "konnte",
-      "partizip2": "gekonnt"
-    }
-  },
-  {
-    "id": "kriegen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "گرفتن",
-    "example": "Er kriegte eine neue Stelle als Manager in einer großen Firma in der Stadt.",
-    "verb": {
-      "infinitiv": "kriegen",
-      "praeteritum": "kriegte",
-      "partizip2": "gekriegt"
-    }
-  },
-  {
-    "id": "lachen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "خندیدن",
-    "example": "Die Kinder lachten herzlich über den lustigen Witz, den der Clown erzählte.",
-    "verb": {
-      "infinitiv": "lachen",
-      "praeteritum": "lachte",
-      "partizip2": "gelacht"
-    }
-  },
-  {
-    "id": "laden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "شارژ کردن / بار زدن",
-    "example": "Er lud seine engsten Freunde zu einer großen Grillparty in seinen Garten ein.",
-    "verb": {
-      "infinitiv": "laden",
-      "praeteritum": "lud",
-      "partizip2": "geladen"
-    }
-  },
-  {
-    "id": "lassen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "اجازه دادن",
-    "example": "Sie ließ das Fenster absichtlich offen, damit die frische Luft hereinströmen konnte.",
-    "verb": {
-      "infinitiv": "lassen",
-      "praeteritum": "ließ",
-      "partizip2": "gelassen"
-    }
-  },
-  {
-    "id": "laufen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دویدن",
-    "example": "Der schnelle Hund lief durch den großen Park und jagte einem roten Ball hinterher.",
-    "verb": {
-      "infinitiv": "laufen",
-      "praeteritum": "lief",
-      "partizip2": "gelaufen"
-    }
-  },
-  {
-    "id": "leiden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "رنج کشیدن",
-    "example": "Er litt unter starken Kopfschmerzen und musste deshalb den ganzen Tag im Bett bleiben.",
-    "verb": {
-      "infinitiv": "leiden",
-      "praeteritum": "litt",
-      "partizip2": "gelitten"
-    }
-  },
-  {
-    "id": "leihen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "قرض دادن",
-    "example": "Ich lieh ihm mein Fahrrad für das Wochenende, weil er keines besaß.",
-    "verb": {
-      "infinitiv": "leihen",
-      "praeteritum": "lieh",
-      "partizip2": "geliehen"
-    }
-  },
-  {
-    "id": "lesen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "خواندن",
-    "example": "Sie las einen spannenden Kriminalroman bis spät in die Nacht hinein und konnte nicht aufhören.",
-    "verb": {
-      "infinitiv": "lesen",
-      "praeteritum": "las",
-      "partizip2": "gelesen"
-    }
-  },
-  {
-    "id": "liegen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "قرار داشتن",
-    "example": "Das alte Buch lag staubig auf dem dunklen Dachboden und wurde nie wieder gefunden.",
-    "verb": {
-      "infinitiv": "liegen",
-      "praeteritum": "lag",
-      "partizip2": "gelegen"
-    }
-  },
-  {
-    "id": "luegen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دروغ گفتن",
-    "example": "Er log über seine wirklichen Urlaubspläne, weil er niemanden enttäuschen wollte.",
-    "verb": {
-      "infinitiv": "lügen",
-      "praeteritum": "log",
-      "partizip2": "gelogen"
-    }
-  },
-  {
-    "id": "mahlen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "آسیاب کردن",
-    "example": "Die historische Mühle mahlte das ganze Getreide für das kleine Dorf in der Nähe.",
-    "verb": {
-      "infinitiv": "mahlen",
-      "praeteritum": "mahlte",
-      "partizip2": "gemahlen"
-    }
-  },
-  {
-    "id": "meinen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "نظر داشتن",
-    "example": "Sie meinte nach langer Überlegung, dass der Vorschlag zu riskant und ungeeignet sei.",
-    "verb": {
-      "infinitiv": "meinen",
-      "praeteritum": "meinte",
-      "partizip2": "gemeint"
-    }
-  },
-  {
-    "id": "moegen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دوست داشتن",
-    "example": "Ich mochte als Kind besonders gerne die warme Schokolade mit viel Schlagsahne.",
-    "verb": {
-      "infinitiv": "mögen",
-      "praeteritum": "mochte",
-      "partizip2": "gemocht"
-    }
-  },
-  {
-    "id": "muessen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "بایستن",
-    "example": "Wir mussten früher aufstehen, um den rechtzeitigen Zug noch zu erreichen.",
-    "verb": {
-      "infinitiv": "müssen",
-      "praeteritum": "musste",
-      "partizip2": "gemusst"
-    }
-  },
-  {
-    "id": "nehmen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "گرفتن",
-    "example": "Er nahm den frühen Bus zur Arbeit, weil er einen wichtigen Termin hatte.",
-    "verb": {
-      "infinitiv": "nehmen",
-      "praeteritum": "nahm",
-      "partizip2": "genommen"
-    }
-  },
-  {
-    "id": "nennen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "ذکر کردن",
-    "example": "Sie nannte ihn in ihrer Rede einen wahren Freund und großen Unterstützer des Projekts.",
-    "verb": {
-      "infinitiv": "nennen",
-      "praeteritum": "nannte",
-      "partizip2": "genannt"
-    }
-  },
-  {
-    "id": "raten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "حدس زدن",
-    "example": "Der erfahrene Experte riet dem jungen Unternehmer zur äußersten Vorsicht bei der Expansion.",
-    "verb": {
-      "infinitiv": "raten",
-      "praeteritum": "riet",
-      "partizip2": "geraten"
-    }
-  },
-  {
-    "id": "reiben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "مالیدن",
-    "example": "Er rieb sich nach dem langen Schlaf die verschlafenen Augen und gähnte herzlich.",
-    "verb": {
-      "infinitiv": "reiben",
-      "praeteritum": "rieb",
-      "partizip2": "gerieben"
-    }
-  },
-  {
-    "id": "reissen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پاره کردن",
-    "example": "Der starke Wind riss das alte Dach des Schuppens komplett weg und verteilte die Trümmer.",
-    "verb": {
-      "infinitiv": "reißen",
-      "praeteritum": "riss",
-      "partizip2": "gerissen"
-    }
-  },
-  {
-    "id": "reiten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "اسب سواری کردن",
-    "example": "Der kleine Junge ritt stolz auf dem großen Pferd durch den dichten Wald.",
-    "verb": {
-      "infinitiv": "reiten",
-      "praeteritum": "ritt",
-      "partizip2": "geritten"
-    }
-  },
-  {
-    "id": "rufen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "صدا زدن",
-    "example": "Sie rief laut nach Hilfe, als sie in der dunklen Gasse allein war.",
-    "verb": {
-      "infinitiv": "rufen",
-      "praeteritum": "rief",
-      "partizip2": "gerufen"
-    }
-  },
-  {
-    "id": "sagen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "گفتن",
-    "example": "Er sagte zuversichtlich, dass er pünktlich zum vereinbarten Treffen kommen würde.",
-    "verb": {
-      "infinitiv": "sagen",
-      "praeteritum": "sagte",
-      "partizip2": "gesagt"
-    }
-  },
-  {
-    "id": "scheinen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "تابیدن",
-    "example": "Die warme Sonne schien den ganzen Tag über den grünen Wiesen und Feldern.",
-    "verb": {
-      "infinitiv": "scheinen",
-      "praeteritum": "schien",
-      "partizip2": "geschienen"
-    }
-  },
-  {
-    "id": "schlafen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "خوابیدن",
-    "example": "Das kleine Baby schlief friedlich und tief in seinem weichen Bettchen.",
-    "verb": {
-      "infinitiv": "schlafen",
-      "praeteritum": "schlief",
-      "partizip2": "geschlafen"
-    }
-  },
-  {
-    "id": "schlagen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "زدن",
-    "example": "Der heftige Sturm schlug mit voller Wucht gegen das große Fenster des Hauses.",
-    "verb": {
-      "infinitiv": "schlagen",
-      "praeteritum": "schlug",
-      "partizip2": "geschlagen"
-    }
-  },
-  {
-    "id": "schmeissen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پرتاب کردن / انداختن",
-    "example": "Er schmiss den schweren Ball so weit er konnte in die weite Wiese.",
-    "verb": {
-      "infinitiv": "schmeißen",
-      "praeteritum": "schmiss",
-      "partizip2": "geschmissen"
-    }
-  },
-  {
-    "id": "schneiden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "بریدن",
-    "example": "Der erfahrene Chirurg schnitt mit größter Präzision und besonderer Sorgfalt.",
-    "verb": {
-      "infinitiv": "schneiden",
-      "praeteritum": "schnitt",
-      "partizip2": "geschnitten"
-    }
-  },
-  {
-    "id": "schreiben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "نوشتن",
-    "example": "Sie schrieb einen langen, detaillierten Brief an ihre beste Freundin in Wien.",
-    "verb": {
-      "infinitiv": "schreiben",
-      "praeteritum": "schrieb",
-      "partizip2": "geschrieben"
-    }
-  },
-  {
-    "id": "schweigen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "سکوت کردن",
-    "example": "Er schwieg während des ganzen Films und konzentrierte sich auf die Leinwand.",
-    "verb": {
-      "infinitiv": "schweigen",
-      "praeteritum": "schwieg",
-      "partizip2": "geschwiegen"
-    }
-  },
-  {
-    "id": "schwimmen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "شنا کردن",
-    "example": "Die weiße Ente schwamm langsam im dunklen Teich und suchte nach Futter.",
-    "verb": {
-      "infinitiv": "schwimmen",
-      "praeteritum": "schwamm",
-      "partizip2": "geschwommen"
-    }
-  },
-  {
-    "id": "sehen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دیدن",
-    "example": "Ich sah einen alten Freund auf der Straße und wir unterhielten uns lange.",
-    "verb": {
-      "infinitiv": "sehen",
-      "praeteritum": "sah",
-      "partizip2": "gesehen"
-    }
-  },
-  {
-    "id": "singen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "آواز خواندن",
-    "example": "Die talentierte Sängerin sang ein wunderschönes Lied auf der großen Bühne.",
-    "verb": {
-      "infinitiv": "singen",
-      "praeteritum": "sang",
-      "partizip2": "gesungen"
-    }
-  },
-  {
-    "id": "sitzen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "نشستن",
-    "example": "Er saß den ganzen Tag konzentriert vor dem Computer und arbeitete am Projekt.",
-    "verb": {
-      "infinitiv": "sitzen",
-      "praeteritum": "saß",
-      "partizip2": "gesessen"
-    }
-  },
-  {
-    "id": "sollen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "بایستن",
-    "example": "Ich sollte eigentlich früher kommen, aber der Zug hatte eine große Verspätung.",
-    "verb": {
-      "infinitiv": "sollen",
-      "praeteritum": "sollte",
-      "partizip2": "gesollt"
-    }
-  },
-  {
-    "id": "sprechen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "صحبت کردن",
-    "example": "Sie sprach fließend Französisch und verstand auch den spanischen Akzent sehr gut.",
-    "verb": {
-      "infinitiv": "sprechen",
-      "praeteritum": "sprach",
-      "partizip2": "gesprochen"
-    }
-  },
-  {
-    "id": "springen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پریدن",
-    "example": "Der schnelle Hund sprang elegant über den hohen Zaun und rannte weiter.",
-    "verb": {
-      "infinitiv": "springen",
-      "praeteritum": "sprang",
-      "partizip2": "gesprungen"
-    }
-  },
-  {
-    "id": "stecken",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "قرار دادن / چسباندن",
-    "example": "Er steckte den kalten Schlüssel vorsichtig ins rostige Schloss der alten Tür.",
-    "verb": {
-      "infinitiv": "stecken",
-      "praeteritum": "steckte",
-      "partizip2": "gesteckt"
-    }
-  },
-  {
-    "id": "stehen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "ایستادن",
-    "example": "Der große Baum stand schon seit hundert Jahren an dieser Stelle im Dorf.",
-    "verb": {
-      "infinitiv": "stehen",
-      "praeteritum": "stand",
-      "partizip2": "gestanden"
-    }
-  },
-  {
-    "id": "stehlen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دزدیدن",
-    "example": "Der Dieb stahl das teure Fahrrad aus dem verschlossenen Fahrradkeller in der Nacht.",
-    "verb": {
-      "infinitiv": "stehlen",
-      "praeteritum": "stahl",
-      "partizip2": "gestohlen"
-    }
-  },
-  {
-    "id": "steigen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "بالا رفتن",
-    "example": "Wir stiegen langsam und vorsichtig auf den hohen Berg mit den schweren Rucksäcken.",
-    "verb": {
-      "infinitiv": "steigen",
-      "praeteritum": "stieg",
-      "partizip2": "gestiegen"
-    }
-  },
-  {
-    "id": "sterben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "مردن",
-    "example": "Der alte Hund starb friedlich in seinem Körbchen im Garten des geliebten Herrchens.",
-    "verb": {
-      "infinitiv": "sterben",
-      "praeteritum": "starb",
-      "partizip2": "gestorben"
-    }
-  },
-  {
-    "id": "stinken",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "بو دادن",
-    "example": "Der volle Mülleimer stank fürchterlich nach alten Essensresten und faulen Eiern.",
-    "verb": {
-      "infinitiv": "stinken",
-      "praeteritum": "stank",
-      "partizip2": "gestunken"
-    }
-  },
-  {
-    "id": "stossen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "برخورد کردن",
-    "example": "Er stieß unabsichtlich gegen den Tisch und das Glas fiel herunter und zerbrach.",
-    "verb": {
-      "infinitiv": "stoßen",
-      "praeteritum": "stieß",
-      "partizip2": "gestoßen"
-    }
-  },
-  {
-    "id": "streiten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دعوا کردن",
-    "example": "Die beiden Brüder stritten sich lange über das große Erbe des verstorbenen Vaters.",
-    "verb": {
-      "infinitiv": "streiten",
-      "praeteritum": "stritt",
-      "partizip2": "gestritten"
-    }
-  },
-  {
-    "id": "tragen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "پوشیدن / حمل کردن",
-    "example": "Sie trug eine schwere schwarze Tasche voller Bücher den langen Weg zur Universität.",
-    "verb": {
-      "infinitiv": "tragen",
-      "praeteritum": "trug",
-      "partizip2": "getragen"
-    }
-  },
-  {
-    "id": "treffen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "ملاقات کردن",
-    "example": "Wir trafen uns am frühen Morgen am großen Bahnhof und umarmten uns herzlich.",
-    "verb": {
-      "infinitiv": "treffen",
-      "praeteritum": "traf",
-      "partizip2": "getroffen"
-    }
-  },
-  {
-    "id": "trinken",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "نوشیدن",
-    "example": "Er trank eine große Tasse heißen schwarzen Kaffee, um wach zu werden.",
-    "verb": {
-      "infinitiv": "trinken",
-      "praeteritum": "trank",
-      "partizip2": "getrunken"
-    }
-  },
-  {
-    "id": "tun",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "انجام دادن",
-    "example": "Sie tat ihm einen großen Gefallen und half ihm bei der schwierigen Prüfungsvorbereitung.",
-    "verb": {
-      "infinitiv": "tun",
-      "praeteritum": "tat",
-      "partizip2": "getan"
-    }
-  },
-  {
-    "id": "ueberfallen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "حمله کردن",
-    "example": "Ein hungriger Wolf überfiel plötzlich das wehrlose Schaf auf der dunklen Weide.",
-    "verb": {
-      "infinitiv": "überfallen",
-      "praeteritum": "überfiel",
-      "partizip2": "überfallen"
-    }
-  },
-  {
-    "id": "verbieten",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "ممنوع کردن",
-    "example": "Der strenge Lehrer verbot das Benutzen von Handys während der wichtigen Klassenarbeit.",
-    "verb": {
-      "infinitiv": "verbieten",
-      "praeteritum": "verbot",
-      "partizip2": "verboten"
-    }
-  },
-  {
-    "id": "vergleichen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "مقایسه کردن",
-    "example": "Er verglich die beiden teuren Angebote genau, bevor er eine Entscheidung traf.",
-    "verb": {
-      "infinitiv": "vergleichen",
-      "praeteritum": "verglich",
-      "partizip2": "verglichen"
-    }
-  },
-  {
-    "id": "verlassen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "ترک کردن",
-    "example": "Sie verließ das große Haus pünktlich um acht Uhr und fuhr zur Arbeit.",
-    "verb": {
-      "infinitiv": "verlassen",
-      "praeteritum": "verließ",
-      "partizip2": "verlassen"
-    }
-  },
-  {
-    "id": "verlieren",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "باختن",
-    "example": "Das Team verlor das wichtige Spiel durch ein unglückliches Eigentor in der letzten Minute.",
-    "verb": {
-      "infinitiv": "verlieren",
-      "praeteritum": "verlor",
-      "partizip2": "verloren"
-    }
-  },
-  {
-    "id": "vermeiden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "اجتناب کردن",
-    "example": "Er vermied den großen Konflikt mit seinem Kollegen, weil er den Frieden wollte.",
-    "verb": {
-      "infinitiv": "vermeiden",
-      "praeteritum": "vermied",
-      "partizip2": "vermieden"
-    }
-  },
-  {
-    "id": "versprechen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "قول دادن",
-    "example": "Sie versprach ihrem Vater, pünktlich zum Abendessen nach Hause zu kommen.",
-    "verb": {
-      "infinitiv": "versprechen",
-      "praeteritum": "versprach",
-      "partizip2": "versprochen"
-    }
-  },
-  {
-    "id": "verstehen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "فهمیدن",
-    "example": "Ich verstand die schwierige Frage leider nicht und bat um eine Wiederholung.",
-    "verb": {
-      "infinitiv": "verstehen",
-      "praeteritum": "verstand",
-      "partizip2": "verstanden"
-    }
-  },
-  {
-    "id": "wachsen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "رشد کردن",
-    "example": "Der junge Baum wuchs im Laufe der Jahre zu einem großen, mächtigen Baum heran.",
-    "verb": {
-      "infinitiv": "wachsen",
-      "praeteritum": "wuchs",
-      "partizip2": "gewachsen"
-    }
-  },
-  {
-    "id": "waschen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "شستن",
-    "example": "Sie wusch das dreckige Geschirr nach dem großen Fest und räumte die Küche auf.",
-    "verb": {
-      "infinitiv": "waschen",
-      "praeteritum": "wusch",
-      "partizip2": "gewaschen"
-    }
-  },
-  {
-    "id": "werden",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "شدن",
-    "example": "Aus dem kleinen Ei wurde ein gesundes Küken, das langsam heranwuchs.",
-    "verb": {
-      "infinitiv": "werden",
-      "praeteritum": "wurde",
-      "partizip2": "geworden"
-    }
-  },
-  {
-    "id": "wissen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "دانستن",
-    "example": "Ich wusste die Antwort auf die schwierige Frage leider nicht und schwieg.",
-    "verb": {
-      "infinitiv": "wissen",
-      "praeteritum": "wusste",
-      "partizip2": "gewusst"
-    }
-  },
-  {
-    "id": "wollen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "خواستن",
-    "example": "Er wollte nach einem langen Arbeitstag endlich nach Hause gehen und ausruhen.",
-    "verb": {
-      "infinitiv": "wollen",
-      "praeteritum": "wollte",
-      "partizip2": "gewollt"
-    }
-  },
-  {
-    "id": "zeichnen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "طراحی کردن / نقاشی کردن",
-    "example": "Das kleine Kind zeichnete einen großen, roten Apfel mit vielen Farben.",
-    "verb": {
-      "infinitiv": "zeichnen",
-      "praeteritum": "zeichnete",
-      "partizip2": "gezeichnet"
-    }
-  },
-  {
-    "id": "zeigen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "نشان دادن",
-    "example": "Er zeigte mir die alten Fotos von seiner Reise durch die beeindruckenden Berge.",
-    "verb": {
-      "infinitiv": "zeigen",
-      "praeteritum": "zeigte",
-      "partizip2": "gezeigt"
-    }
-  },
-  {
-    "id": "ziehen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "کشیدن",
-    "example": "Sie zog im Herbst in eine neue Wohnung in der Nähe des schönen Parks um.",
-    "verb": {
-      "infinitiv": "ziehen",
-      "praeteritum": "zog",
-      "partizip2": "gezogen"
-    }
-  },
-  {
-    "id": "zittern",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "لرزیدن",
-    "example": "Er zitterte vor lauter Kälte, weil er ohne Mantel in der Nacht stand.",
-    "verb": {
-      "infinitiv": "zittern",
-      "praeteritum": "zitterte",
-      "partizip2": "gezittert"
-    }
-  },
-  {
-    "id": "zwingen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "مجبور کردن",
-    "example": "Man zwang ihn gegen seinen Willen zur Unterschrift unter den neuen Vertrag.",
-    "verb": {
-      "infinitiv": "zwingen",
-      "praeteritum": "zwang",
-      "partizip2": "gezwungen"
-    }
-  },
-  {
     "id": "abdanken",
     "wordType": "verb",
     "topic": null,
@@ -1416,6 +108,18 @@
     }
   },
   {
+    "id": "anfangen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "شروع کردن",
+    "example": "Das internationale Kulturfestival fing pünktlich um 20 Uhr an und zog tausende Besucher in die Innenstadt.",
+    "verb": {
+      "infinitiv": "anfangen",
+      "praeteritum": "fing an",
+      "partizip2": "angefangen"
+    }
+  },
+  {
     "id": "anhoeren",
     "wordType": "verb",
     "topic": null,
@@ -1512,6 +216,18 @@
     }
   },
   {
+    "id": "antworten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "پاسخ دادن",
+    "example": "Die Kundin antwortete sofort auf die E-Mail und bedankte sich für die detaillierte Beratung.",
+    "verb": {
+      "infinitiv": "antworten",
+      "praeteritum": "antwortete",
+      "partizip2": "geantwortet"
+    }
+  },
+  {
     "id": "anwenden",
     "wordType": "verb",
     "topic": null,
@@ -1533,6 +249,18 @@
       "infinitiv": "anziehen",
       "praeteritum": "zog an",
       "partizip2": "angezogen"
+    }
+  },
+  {
+    "id": "arbeiten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "کار کردن",
+    "example": "Er arbeitete während des gesamten Sommers in einem kleinen Büro in der Wiener Innenstadt.",
+    "verb": {
+      "infinitiv": "arbeiten",
+      "praeteritum": "arbeitete",
+      "partizip2": "gearbeitet"
     }
   },
   {
@@ -1716,6 +444,19 @@
     }
   },
   {
+    "id": "auspacken",
+    "wordType": "verb",
+    "topic": "reisen",
+    "persian": "باز کردن (بسته)",
+    "example": "Er packt die Geschenke aus.",
+    "verb": {
+      "infinitiv": "auspacken",
+      "praeteritum": "packte aus",
+      "partizip2": "ausgepackt"
+    },
+    "_persianReview": true
+  },
+  {
     "id": "ausreichen",
     "wordType": "verb",
     "topic": null,
@@ -1764,6 +505,18 @@
     }
   },
   {
+    "id": "auswaehlen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "انتخاب کردن",
+    "example": "Ich wählte aus der großen Auswahl das interessanteste Buch für den Urlaub aus.",
+    "verb": {
+      "infinitiv": "auswählen",
+      "praeteritum": "wählte aus",
+      "partizip2": "ausgewählt"
+    }
+  },
+  {
     "id": "ausueben",
     "wordType": "verb",
     "topic": null,
@@ -1776,16 +529,41 @@
     }
   },
   {
-    "id": "auswaehlen",
+    "id": "backen",
     "wordType": "verb",
     "topic": null,
-    "persian": "انتخاب کردن",
-    "example": "Ich wählte aus der großen Auswahl das interessanteste Buch für den Urlaub aus.",
+    "persian": "پختن (نان و کیک)",
+    "example": "Oma backte jeden Sonntag einen traditionellen Apfelkuchen, der nach Zimt und Butter duftete.",
     "verb": {
-      "infinitiv": "auswählen",
-      "praeteritum": "wählte aus",
-      "partizip2": "ausgewählt"
+      "infinitiv": "backen",
+      "praeteritum": "backte",
+      "partizip2": "gebacken"
     }
+  },
+  {
+    "id": "baden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "حمام کردن",
+    "example": "Die Kinder badeten den ganzen Nachmittag im kalten Gebirgssee und suchten nach kleinen Steinen.",
+    "verb": {
+      "infinitiv": "baden",
+      "praeteritum": "badete",
+      "partizip2": "gebadet"
+    }
+  },
+  {
+    "id": "bauen",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "ساختن",
+    "example": "Sie bauen ein Haus im Garten.",
+    "verb": {
+      "infinitiv": "bauen",
+      "praeteritum": "baute",
+      "partizip2": "gebaut"
+    },
+    "_persianReview": true
   },
   {
     "id": "beeinflussen",
@@ -1846,6 +624,19 @@
       "praeteritum": "begleitete",
       "partizip2": "begleitet"
     }
+  },
+  {
+    "id": "begrüßen",
+    "wordType": "verb",
+    "topic": "kommunikation",
+    "persian": "خوش‌آمد گفتن",
+    "example": "Wir begrüßen die Gäste an der Tür.",
+    "verb": {
+      "infinitiv": "begrüßen",
+      "praeteritum": "begrüßte",
+      "partizip2": "begrüßt"
+    },
+    "_persianReview": true
   },
   {
     "id": "behandeln",
@@ -1944,6 +735,30 @@
     }
   },
   {
+    "id": "beschliessen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تصمیم گرفتن",
+    "example": "Das Parlament beschloss nach langen Debatten ein neues Gesetz zum Schutz der Wälder.",
+    "verb": {
+      "infinitiv": "beschließen",
+      "praeteritum": "beschloss",
+      "partizip2": "beschlossen"
+    }
+  },
+  {
+    "id": "beschreiben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "توصیف کردن",
+    "example": "Er beschrieb den schrecklichen Unfall sehr detailliert und genau für die Polizei.",
+    "verb": {
+      "infinitiv": "beschreiben",
+      "praeteritum": "beschrieb",
+      "partizip2": "beschrieben"
+    }
+  },
+  {
     "id": "beschaedigen",
     "wordType": "verb",
     "topic": null,
@@ -1965,18 +780,6 @@
       "infinitiv": "beschäftigen",
       "praeteritum": "beschäftigte",
       "partizip2": "beschäftigt"
-    }
-  },
-  {
-    "id": "beschreiben",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "توصیف کردن",
-    "example": "Er beschrieb den schrecklichen Unfall sehr detailliert und genau für die Polizei.",
-    "verb": {
-      "infinitiv": "beschreiben",
-      "praeteritum": "beschrieb",
-      "partizip2": "beschrieben"
     }
   },
   {
@@ -2004,6 +807,31 @@
     }
   },
   {
+    "id": "bestehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "قبول شدن / وجود داشتن",
+    "example": "Die schwierige Sprachprüfung bestand aus drei Teilen, die alle sehr anspruchsvoll waren.",
+    "verb": {
+      "infinitiv": "bestehen",
+      "praeteritum": "bestand",
+      "partizip2": "bestanden"
+    }
+  },
+  {
+    "id": "bestellen",
+    "wordType": "verb",
+    "topic": "einkaufen",
+    "persian": "سفارش دادن",
+    "example": "Ich bestelle das Essen online.",
+    "verb": {
+      "infinitiv": "bestellen",
+      "praeteritum": "bestellte",
+      "partizip2": "bestellt"
+    },
+    "_persianReview": true
+  },
+  {
     "id": "besuchen",
     "wordType": "verb",
     "topic": null,
@@ -2013,6 +841,18 @@
       "infinitiv": "besuchen",
       "praeteritum": "besuchte",
       "partizip2": "besucht"
+    }
+  },
+  {
+    "id": "betrachten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تماشا کردن / ملاحظه کردن",
+    "example": "Der Kunsthistoriker betrachtete das Gemälde lange und notierte seine Beobachtungen.",
+    "verb": {
+      "infinitiv": "betrachten",
+      "praeteritum": "betrachtete",
+      "partizip2": "betrachtet"
     }
   },
   {
@@ -2052,6 +892,18 @@
     }
   },
   {
+    "id": "bewegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "حرکت دادن / تحت تاثیر قرار دادن",
+    "example": "Der starke Wind bewegte die Blätter der alten Bäume und erzeugte ein leises Rauschen.",
+    "verb": {
+      "infinitiv": "bewegen",
+      "praeteritum": "bewegte",
+      "partizip2": "bewegt"
+    }
+  },
+  {
     "id": "beweisen",
     "wordType": "verb",
     "topic": null,
@@ -2074,6 +926,19 @@
       "praeteritum": "bewertete",
       "partizip2": "bewertet"
     }
+  },
+  {
+    "id": "bezahlen",
+    "wordType": "verb",
+    "topic": "einkaufen",
+    "persian": "پرداخت کردن",
+    "example": "Er bezahlt die Rechnung bar.",
+    "verb": {
+      "infinitiv": "bezahlen",
+      "praeteritum": "bezahlte",
+      "partizip2": "bezahlt"
+    },
+    "_persianReview": true
   },
   {
     "id": "beziehen",
@@ -2124,6 +989,18 @@
     }
   },
   {
+    "id": "bleiben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ماندن",
+    "example": "Sie blieb den ganzen Sommer in dem kleinen Dorf und genoss die Ruhe und Natur.",
+    "verb": {
+      "infinitiv": "bleiben",
+      "praeteritum": "blieb",
+      "partizip2": "geblieben"
+    }
+  },
+  {
     "id": "bluehen",
     "wordType": "verb",
     "topic": null,
@@ -2134,6 +1011,45 @@
       "praeteritum": "blühte",
       "partizip2": "geblüht"
     }
+  },
+  {
+    "id": "borgen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "قرض گرفتن",
+    "example": "Er borgt Geld von seinem Bruder.",
+    "verb": {
+      "infinitiv": "borgen",
+      "praeteritum": "borgte",
+      "partizip2": "geborgt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "braten",
+    "wordType": "verb",
+    "topic": "essen",
+    "persian": "سرخ کردن",
+    "example": "Er brät das Fleisch in der Pfanne.",
+    "verb": {
+      "infinitiv": "braten",
+      "praeteritum": "briet",
+      "partizip2": "gebraten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "brauchen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "نیاز داشتن",
+    "example": "Wir brauchen mehr Zeit für das Projekt.",
+    "verb": {
+      "infinitiv": "brauchen",
+      "praeteritum": "brauchte",
+      "partizip2": "gebraucht"
+    },
+    "_persianReview": true
   },
   {
     "id": "brennen",
@@ -2148,6 +1064,18 @@
     }
   },
   {
+    "id": "bringen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "آوردن",
+    "example": "Ich brachte ihm das vergessene Buch zurück und wir sprachen noch über alte Zeiten.",
+    "verb": {
+      "infinitiv": "bringen",
+      "praeteritum": "brachte",
+      "partizip2": "gebracht"
+    }
+  },
+  {
     "id": "buchen",
     "wordType": "verb",
     "topic": null,
@@ -2158,6 +1086,45 @@
       "praeteritum": "buchte",
       "partizip2": "gebucht"
     }
+  },
+  {
+    "id": "bügeln",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "اتو کردن",
+    "example": "Ich bügele die Hemden für die Arbeit.",
+    "verb": {
+      "infinitiv": "bügeln",
+      "praeteritum": "bügelte",
+      "partizip2": "gebügelt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "bürsten",
+    "wordType": "verb",
+    "topic": "gesundheit",
+    "persian": "مسواک زدن",
+    "example": "Er bürstet sich jeden Morgen die Zähne.",
+    "verb": {
+      "infinitiv": "bürsten",
+      "praeteritum": "bürstete",
+      "partizip2": "gebürstet"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "campen",
+    "wordType": "verb",
+    "topic": "reisen",
+    "persian": "کمپ زدن",
+    "example": "Wir campen am See im Zelt.",
+    "verb": {
+      "infinitiv": "campen",
+      "praeteritum": "campte",
+      "partizip2": "gecampt"
+    },
+    "_persianReview": true
   },
   {
     "id": "dauern",
@@ -2205,6 +1172,18 @@
       "infinitiv": "demonstrieren",
       "praeteritum": "demonstrierte",
       "partizip2": "demonstriert"
+    }
+  },
+  {
+    "id": "denken",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "فکر کردن",
+    "example": "Ich dachte oft an meine glückliche Kindheit und die vielen schönen Erinnerungen daran.",
+    "verb": {
+      "infinitiv": "denken",
+      "praeteritum": "dachte",
+      "partizip2": "gedacht"
     }
   },
   {
@@ -2266,6 +1245,19 @@
       "praeteritum": "drückte",
       "partizip2": "gedrückt"
     }
+  },
+  {
+    "id": "duschen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "دوش گرفتن",
+    "example": "Ich dusche immer morgens.",
+    "verb": {
+      "infinitiv": "duschen",
+      "praeteritum": "duschte",
+      "partizip2": "geduscht"
+    },
+    "_persianReview": true
   },
   {
     "id": "duerfen",
@@ -2400,6 +1392,30 @@
     }
   },
   {
+    "id": "empfehlen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "توصیه کردن",
+    "example": "Der Arzt empfahl mehr Bewegung, frische Luft und eine gesündere Ernährung für den Patienten.",
+    "verb": {
+      "infinitiv": "empfehlen",
+      "praeteritum": "empfahl",
+      "partizip2": "empfohlen"
+    }
+  },
+  {
+    "id": "enden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تمام شدن",
+    "example": "Die lange und intensive Sitzung endete schließlich um 18 Uhr mit einem positiven Ergebnis.",
+    "verb": {
+      "infinitiv": "enden",
+      "praeteritum": "endete",
+      "partizip2": "geendet"
+    }
+  },
+  {
     "id": "entdecken",
     "wordType": "verb",
     "topic": null,
@@ -2445,6 +1461,18 @@
       "infinitiv": "entkommen",
       "praeteritum": "entkam",
       "partizip2": "entkommen"
+    }
+  },
+  {
+    "id": "entscheiden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تصمیم گرفتن",
+    "example": "Sie entschied sich nach reiflicher Überlegung für ein Medizinstudium in Graz.",
+    "verb": {
+      "infinitiv": "entscheiden",
+      "praeteritum": "entschied",
+      "partizip2": "entschieden"
     }
   },
   {
@@ -2496,18 +1524,6 @@
     }
   },
   {
-    "id": "erfolgen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "رخ دادن",
-    "example": "Die wichtige Übertragung des Geldes erfolgte pünktlich um Mitternacht.",
-    "verb": {
-      "infinitiv": "erfolgen",
-      "praeteritum": "erfolgte",
-      "partizip2": "erfolgt"
-    }
-  },
-  {
     "id": "erfahren",
     "wordType": "verb",
     "topic": null,
@@ -2529,6 +1545,18 @@
       "infinitiv": "erfinden",
       "praeteritum": "erfand",
       "partizip2": "erfunden"
+    }
+  },
+  {
+    "id": "erfolgen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "رخ دادن",
+    "example": "Die wichtige Übertragung des Geldes erfolgte pünktlich um Mitternacht.",
+    "verb": {
+      "infinitiv": "erfolgen",
+      "praeteritum": "erfolgte",
+      "partizip2": "erfolgt"
     }
   },
   {
@@ -2565,6 +1593,43 @@
       "infinitiv": "erkennen",
       "praeteritum": "erkannte",
       "partizip2": "erkannt"
+    }
+  },
+  {
+    "id": "erklaeren",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "توضیح دادن",
+    "example": "Der Lehrer erklärte die komplexe grammatische Regel anhand von vielen konkreten Beispielen.",
+    "verb": {
+      "infinitiv": "erklären",
+      "praeteritum": "erklärte",
+      "partizip2": "erklärt"
+    }
+  },
+  {
+    "id": "erklären",
+    "wordType": "verb",
+    "topic": "schule",
+    "persian": "توضیح دادن",
+    "example": "Die Lehrerin erklärt die Grammatik.",
+    "verb": {
+      "infinitiv": "erklären",
+      "praeteritum": "erklärte",
+      "partizip2": "erklärt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "erlauben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اجازه دادن",
+    "example": "Die Polizei erlaubte das Parken an diesem Wochenende wegen der Bauarbeiten grundsätzlich nicht.",
+    "verb": {
+      "infinitiv": "erlauben",
+      "praeteritum": "erlaubte",
+      "partizip2": "erlaubt"
     }
   },
   {
@@ -2640,6 +1705,18 @@
     }
   },
   {
+    "id": "erscheinen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ظاهر شدن / منتشر شدن",
+    "example": "Das bekannte Buch erschien im Jahr 1998 und wurde sofort ein großer internationaler Erfolg.",
+    "verb": {
+      "infinitiv": "erscheinen",
+      "praeteritum": "erschien",
+      "partizip2": "erschienen"
+    }
+  },
+  {
     "id": "erschrecken",
     "wordType": "verb",
     "topic": null,
@@ -2688,6 +1765,18 @@
     }
   },
   {
+    "id": "essen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "خوردن",
+    "example": "Wir aßen in einem kleinen italienischen Restaurant, das von einer Familie geführt wurde.",
+    "verb": {
+      "infinitiv": "essen",
+      "praeteritum": "aß",
+      "partizip2": "gegessen"
+    }
+  },
+  {
     "id": "existieren",
     "wordType": "verb",
     "topic": null,
@@ -2700,6 +1789,43 @@
     }
   },
   {
+    "id": "fahren",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "راندن",
+    "example": "Der moderne Zug fuhr pünktlich um sieben Uhr ab und erreichte das Ziel ohne Verspätung.",
+    "verb": {
+      "infinitiv": "fahren",
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    }
+  },
+  {
+    "id": "fallen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "افتادن",
+    "example": "Der rote Apfel fiel langsam vom hohen Baum und landete auf dem weichen Gras.",
+    "verb": {
+      "infinitiv": "fallen",
+      "praeteritum": "fiel",
+      "partizip2": "gefallen"
+    }
+  },
+  {
+    "id": "falten",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "تا کردن",
+    "example": "Er faltet die Wäsche sauber.",
+    "verb": {
+      "infinitiv": "falten",
+      "praeteritum": "faltete",
+      "partizip2": "gefaltet"
+    },
+    "_persianReview": true
+  },
+  {
     "id": "fangen",
     "wordType": "verb",
     "topic": null,
@@ -2709,6 +1835,31 @@
       "infinitiv": "fangen",
       "praeteritum": "fing",
       "partizip2": "gefangen"
+    }
+  },
+  {
+    "id": "fegen",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "جارو زدن",
+    "example": "Er fegt den Hof vor dem Haus.",
+    "verb": {
+      "infinitiv": "fegen",
+      "praeteritum": "fegte",
+      "partizip2": "gefegt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "fehlen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نبودن / کم داشتن",
+    "example": "Ihm fehlte für die wichtige Prüfung nur noch ein einziger kleiner Punkt.",
+    "verb": {
+      "infinitiv": "fehlen",
+      "praeteritum": "fehlte",
+      "partizip2": "gefehlt"
     }
   },
   {
@@ -2724,15 +1875,39 @@
     }
   },
   {
-    "id": "fehlen",
+    "id": "finden",
     "wordType": "verb",
     "topic": null,
-    "persian": "نبودن / کم داشتن",
-    "example": "Ihm fehlte für die wichtige Prüfung nur noch ein einziger kleiner Punkt.",
+    "persian": "پیدا کردن",
+    "example": "Ich fand den verlorenen Schlüssel unter dem alten Tisch und konnte die Wohnung betreten.",
     "verb": {
-      "infinitiv": "fehlen",
-      "praeteritum": "fehlte",
-      "partizip2": "gefehlt"
+      "infinitiv": "finden",
+      "praeteritum": "fand",
+      "partizip2": "gefunden"
+    }
+  },
+  {
+    "id": "fliegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "پرواز کردن",
+    "example": "Der weiße Vogel flog elegant über den blauen Himmel und suchte nach Nahrung.",
+    "verb": {
+      "infinitiv": "fliegen",
+      "praeteritum": "flog",
+      "partizip2": "geflogen"
+    }
+  },
+  {
+    "id": "fliehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "فرار کردن",
+    "example": "Die ganze Familie floh vor dem Krieg und suchte Schutz in einem sicheren Nachbarland.",
+    "verb": {
+      "infinitiv": "fliehen",
+      "praeteritum": "floh",
+      "partizip2": "geflohen"
     }
   },
   {
@@ -2760,15 +1935,28 @@
     }
   },
   {
-    "id": "foerdern",
+    "id": "fotografieren",
+    "wordType": "verb",
+    "topic": "freizeit",
+    "persian": "عکاسی کردن",
+    "example": "Wir fotografieren den Sonnenuntergang.",
+    "verb": {
+      "infinitiv": "fotografieren",
+      "praeteritum": "fotografierte",
+      "partizip2": "fotografiert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "fragen",
     "wordType": "verb",
     "topic": null,
-    "persian": "حمایت کردن / ارتقا دادن",
-    "example": "Der Staat förderte die wissenschaftliche Forschung an den Universitäten mit viel Geld.",
+    "persian": "پرسیدن",
+    "example": "Er fragte höflich nach dem Weg zum Bahnhof, weil er sich in der Stadt nicht auskannte.",
     "verb": {
-      "infinitiv": "fördern",
-      "praeteritum": "förderte",
-      "partizip2": "gefördert"
+      "infinitiv": "fragen",
+      "praeteritum": "fragte",
+      "partizip2": "gefragt"
     }
   },
   {
@@ -2796,6 +1984,43 @@
     }
   },
   {
+    "id": "frieren",
+    "wordType": "verb",
+    "topic": "wetter",
+    "persian": "یخ زدن",
+    "example": "Im Winter friert das Wasser in der Flasche.",
+    "verb": {
+      "infinitiv": "frieren",
+      "praeteritum": "fror",
+      "partizip2": "gefroren"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "funktionieren",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "کار کردن (دستگاه)",
+    "example": "Der alte Motor des Autos funktionierte plötzlich nicht mehr und blieb stehen.",
+    "verb": {
+      "infinitiv": "funktionieren",
+      "praeteritum": "funktionierte",
+      "partizip2": "funktioniert"
+    }
+  },
+  {
+    "id": "foerdern",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "حمایت کردن / ارتقا دادن",
+    "example": "Der Staat förderte die wissenschaftliche Forschung an den Universitäten mit viel Geld.",
+    "verb": {
+      "infinitiv": "fördern",
+      "praeteritum": "förderte",
+      "partizip2": "gefördert"
+    }
+  },
+  {
     "id": "fuehren",
     "wordType": "verb",
     "topic": null,
@@ -2820,18 +2045,6 @@
     }
   },
   {
-    "id": "funktionieren",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "کار کردن (دستگاه)",
-    "example": "Der alte Motor des Autos funktionierte plötzlich nicht mehr und blieb stehen.",
-    "verb": {
-      "infinitiv": "funktionieren",
-      "praeteritum": "funktionierte",
-      "partizip2": "funktioniert"
-    }
-  },
-  {
     "id": "fuerchten",
     "wordType": "verb",
     "topic": null,
@@ -2841,6 +2054,31 @@
       "infinitiv": "fürchten",
       "praeteritum": "fürchtete",
       "partizip2": "gefürchtet"
+    }
+  },
+  {
+    "id": "fürchten",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "ترسیدن",
+    "example": "Er fürchtet die Prüfung.",
+    "verb": {
+      "infinitiv": "fürchten",
+      "praeteritum": "fürchtete",
+      "partizip2": "gefürchtet"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "geben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دادن",
+    "example": "Sie gab mir ein wunderschönes selbstgemachtes Geschenk zum Geburtstag und lächelte dabei.",
+    "verb": {
+      "infinitiv": "geben",
+      "praeteritum": "gab",
+      "partizip2": "gegeben"
     }
   },
   {
@@ -2868,6 +2106,18 @@
     }
   },
   {
+    "id": "gehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "رفتن",
+    "example": "Wir gingen am späten Abend langsam spazieren und genossen die frische Herbstluft.",
+    "verb": {
+      "infinitiv": "gehen",
+      "praeteritum": "ging",
+      "partizip2": "gegangen"
+    }
+  },
+  {
     "id": "gelangen",
     "wordType": "verb",
     "topic": null,
@@ -2892,6 +2142,30 @@
     }
   },
   {
+    "id": "gelten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اعتبار داشتن",
+    "example": "Diese besondere Regel galt für alle Mitarbeiter, die in der Produktion arbeiteten.",
+    "verb": {
+      "infinitiv": "gelten",
+      "praeteritum": "galt",
+      "partizip2": "gegolten"
+    }
+  },
+  {
+    "id": "geniessen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "لذت بردن",
+    "example": "Sie genoss den wunderschönen Sonnenuntergang am Meer mit einer Tasse heißem Tee.",
+    "verb": {
+      "infinitiv": "genießen",
+      "praeteritum": "genoss",
+      "partizip2": "genossen"
+    }
+  },
+  {
     "id": "geraten",
     "wordType": "verb",
     "topic": null,
@@ -2913,6 +2187,30 @@
       "infinitiv": "geschehen",
       "praeteritum": "geschah",
       "partizip2": "geschehen"
+    }
+  },
+  {
+    "id": "gewinnen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "برنده شدن",
+    "example": "Die österreichische Mannschaft gewann das wichtige Spiel durch ein Tor in der letzten Minute.",
+    "verb": {
+      "infinitiv": "gewinnen",
+      "praeteritum": "gewann",
+      "partizip2": "gewonnen"
+    }
+  },
+  {
+    "id": "glauben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اعتقاد داشتن",
+    "example": "Ich glaubte ihm die unglaubliche Geschichte, weil er sie sehr überzeugend erzählte.",
+    "verb": {
+      "infinitiv": "glauben",
+      "praeteritum": "glaubte",
+      "partizip2": "geglaubt"
     }
   },
   {
@@ -2952,6 +2250,81 @@
     }
   },
   {
+    "id": "gratulieren",
+    "wordType": "verb",
+    "topic": "fest",
+    "persian": "تبریک گفتن",
+    "example": "Wir gratulieren zum neuen Job.",
+    "verb": {
+      "infinitiv": "gratulieren",
+      "praeteritum": "gratulierte",
+      "partizip2": "gratuliert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "greifen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "گرفتن",
+    "example": "Der Dieb griff plötzlich nach der teuren Tasche und rannte sofort weg.",
+    "verb": {
+      "infinitiv": "greifen",
+      "praeteritum": "griff",
+      "partizip2": "gegriffen"
+    }
+  },
+  {
+    "id": "grüßen",
+    "wordType": "verb",
+    "topic": "kommunikation",
+    "persian": "سلام کردن",
+    "example": "Er grüßt den Nachbarn freundlich.",
+    "verb": {
+      "infinitiv": "grüßen",
+      "praeteritum": "grüßte",
+      "partizip2": "gegrüßt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "haben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "داشتن",
+    "example": "Ich hatte damals kein eigenes Auto und fuhr deshalb jeden Tag mit dem Bus zur Arbeit.",
+    "verb": {
+      "infinitiv": "haben",
+      "praeteritum": "hatte",
+      "partizip2": "gehabt"
+    }
+  },
+  {
+    "id": "hacken",
+    "wordType": "verb",
+    "topic": "essen",
+    "persian": "خرد کردن",
+    "example": "Er hackt die Zwiebeln klein.",
+    "verb": {
+      "infinitiv": "hacken",
+      "praeteritum": "hackte",
+      "partizip2": "gehackt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "halten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نگه داشتن",
+    "example": "Er hielt den wichtigen Brief fest in der Hand und las ihn noch einmal durch.",
+    "verb": {
+      "infinitiv": "halten",
+      "praeteritum": "hielt",
+      "partizip2": "gehalten"
+    }
+  },
+  {
     "id": "handeln",
     "wordType": "verb",
     "topic": null,
@@ -2964,15 +2337,52 @@
     }
   },
   {
-    "id": "herausgeben",
+    "id": "heben",
     "wordType": "verb",
     "topic": null,
-    "persian": "منتشر کردن / پس دادن",
-    "example": "Der renommierte Verlag gab das neue Buch des bekannten Autors heraus.",
+    "persian": "بلند کردن",
+    "example": "Sie hob den schweren Karton vorsichtig hoch und trug ihn in den zweiten Stock.",
     "verb": {
-      "infinitiv": "herausgeben",
-      "praeteritum": "gab heraus",
-      "partizip2": "herausgegeben"
+      "infinitiv": "heben",
+      "praeteritum": "hob",
+      "partizip2": "gehoben"
+    }
+  },
+  {
+    "id": "heilen",
+    "wordType": "verb",
+    "topic": "gesundheit",
+    "persian": "شفا یافتن",
+    "example": "Die Wunde heilt langsam von allein.",
+    "verb": {
+      "infinitiv": "heilen",
+      "praeteritum": "heilte",
+      "partizip2": "geheilt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "heissen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نام داشتن",
+    "example": "Der nette Mann hieß Johannes Müller und arbeitete als Lehrer an der Grundschule.",
+    "verb": {
+      "infinitiv": "heißen",
+      "praeteritum": "hieß",
+      "partizip2": "geheißen"
+    }
+  },
+  {
+    "id": "helfen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "کمک کردن",
+    "example": "Kannst du mir bitte beim Einkaufen helfen, weil ich heute nicht gut gehen kann?",
+    "verb": {
+      "infinitiv": "helfen",
+      "praeteritum": "half",
+      "partizip2": "geholfen"
     }
   },
   {
@@ -2985,6 +2395,18 @@
       "infinitiv": "herausfinden",
       "praeteritum": "fand heraus",
       "partizip2": "herausgefunden"
+    }
+  },
+  {
+    "id": "herausgeben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "منتشر کردن / پس دادن",
+    "example": "Der renommierte Verlag gab das neue Buch des bekannten Autors heraus.",
+    "verb": {
+      "infinitiv": "herausgeben",
+      "praeteritum": "gab heraus",
+      "partizip2": "herausgegeben"
     }
   },
   {
@@ -3084,6 +2506,18 @@
     }
   },
   {
+    "id": "hinterlassen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "به جا گذاشتن",
+    "example": "Er hinterließ eine kurze Nachricht auf dem Tisch, bevor er das Haus verließ.",
+    "verb": {
+      "infinitiv": "hinterlassen",
+      "praeteritum": "hinterließ",
+      "partizip2": "hinterlassen"
+    }
+  },
+  {
     "id": "hinweisen",
     "wordType": "verb",
     "topic": null,
@@ -3096,6 +2530,56 @@
     }
   },
   {
+    "id": "hoffen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "امید داشتن",
+    "example": "Wir hofften auf gutes Wetter für das große Fest am Wochenende im Freien.",
+    "verb": {
+      "infinitiv": "hoffen",
+      "praeteritum": "hoffte",
+      "partizip2": "gehofft"
+    }
+  },
+  {
+    "id": "haengen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "آویختن",
+    "example": "Das alte Gemälde hing schief an der Wand und wurde bei der Renovierung neu aufgehängt.",
+    "verb": {
+      "infinitiv": "hängen",
+      "praeteritum": "hing",
+      "partizip2": "gehangen"
+    }
+  },
+  {
+    "id": "hängen",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "آویختن",
+    "example": "Ich hänge das Bild an die Wand.",
+    "verb": {
+      "infinitiv": "hängen",
+      "praeteritum": "hing",
+      "partizip2": "gehangen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "hören",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "شنیدن",
+    "example": "Hörst du die Musik?",
+    "verb": {
+      "infinitiv": "hören",
+      "praeteritum": "hörte",
+      "partizip2": "gehört"
+    },
+    "_persianReview": true
+  },
+  {
     "id": "in-kraft-treten",
     "wordType": "verb",
     "topic": null,
@@ -3106,6 +2590,19 @@
       "praeteritum": "trat in Kraft",
       "partizip2": "in Kraft getreten"
     }
+  },
+  {
+    "id": "installieren",
+    "wordType": "verb",
+    "topic": "technik",
+    "persian": "نصب کردن (نرم‌افزار)",
+    "example": "Wir installieren ein neues Programm.",
+    "verb": {
+      "infinitiv": "installieren",
+      "praeteritum": "installierte",
+      "partizip2": "installiert"
+    },
+    "_persianReview": true
   },
   {
     "id": "interessieren",
@@ -3132,15 +2629,53 @@
     }
   },
   {
-    "id": "kaempfen",
+    "id": "kaufen",
+    "wordType": "verb",
+    "topic": "einkaufen",
+    "persian": "خریدن",
+    "example": "Sie kauft frisches Brot im Supermarkt.",
+    "verb": {
+      "infinitiv": "kaufen",
+      "praeteritum": "kaufte",
+      "partizip2": "gekauft"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "kennen",
     "wordType": "verb",
     "topic": null,
-    "persian": "جنگیدن",
-    "example": "Der tapfere Soldat kämpfte für sein Land und seine geliebte Familie.",
+    "persian": "شناختن",
+    "example": "Ich kannte ihn schon seit vielen Jahren und schätzte seine freundliche Art sehr.",
     "verb": {
-      "infinitiv": "kämpfen",
-      "praeteritum": "kämpfte",
-      "partizip2": "gekämpft"
+      "infinitiv": "kennen",
+      "praeteritum": "kannte",
+      "partizip2": "gekannt"
+    }
+  },
+  {
+    "id": "klettern",
+    "wordType": "verb",
+    "topic": "sport",
+    "persian": "بالا رفتن",
+    "example": "Wir klettern auf den Berg.",
+    "verb": {
+      "infinitiv": "klettern",
+      "praeteritum": "kletterte",
+      "partizip2": "geklettert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "klingeln",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "زنگ زدن",
+    "example": "Es klingelte plötzlich an der Haustür und ich öffnete vorsichtig.",
+    "verb": {
+      "infinitiv": "klingeln",
+      "praeteritum": "klingelte",
+      "partizip2": "geklingelt"
     }
   },
   {
@@ -3156,18 +2691,6 @@
     }
   },
   {
-    "id": "klingeln",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "زنگ زدن",
-    "example": "Es klingelte plötzlich an der Haustür und ich öffnete vorsichtig.",
-    "verb": {
-      "infinitiv": "klingeln",
-      "praeteritum": "klingelte",
-      "partizip2": "geklingelt"
-    }
-  },
-  {
     "id": "kochen",
     "wordType": "verb",
     "topic": null,
@@ -3177,6 +2700,18 @@
       "infinitiv": "kochen",
       "praeteritum": "kochte",
       "partizip2": "gekocht"
+    }
+  },
+  {
+    "id": "kommen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "آمدن",
+    "example": "Der überfüllte Bus kam leider fünf Minuten zu spät an der Haltestelle an.",
+    "verb": {
+      "infinitiv": "kommen",
+      "praeteritum": "kam",
+      "partizip2": "gekommen"
     }
   },
   {
@@ -3204,6 +2739,92 @@
     }
   },
   {
+    "id": "kriegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "گرفتن",
+    "example": "Er kriegte eine neue Stelle als Manager in einer großen Firma in der Stadt.",
+    "verb": {
+      "infinitiv": "kriegen",
+      "praeteritum": "kriegte",
+      "partizip2": "gekriegt"
+    }
+  },
+  {
+    "id": "kämmen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "شانه کردن",
+    "example": "Das Mädchen kämmt ihre langen Haare.",
+    "verb": {
+      "infinitiv": "kämmen",
+      "praeteritum": "kämmte",
+      "partizip2": "gekämmt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "kaempfen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "جنگیدن",
+    "example": "Der tapfere Soldat kämpfte für sein Land und seine geliebte Familie.",
+    "verb": {
+      "infinitiv": "kämpfen",
+      "praeteritum": "kämpfte",
+      "partizip2": "gekämpft"
+    }
+  },
+  {
+    "id": "koennen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "توانستن",
+    "example": "Ich konnte wegen der starken Erkältung leider nicht zur wichtigen Besprechung kommen.",
+    "verb": {
+      "infinitiv": "können",
+      "praeteritum": "konnte",
+      "partizip2": "gekonnt"
+    }
+  },
+  {
+    "id": "kühlen",
+    "wordType": "verb",
+    "topic": "essen",
+    "persian": "سرد کردن",
+    "example": "Stell die Milch in den Kühlschrank.",
+    "verb": {
+      "infinitiv": "kühlen",
+      "praeteritum": "kühlte",
+      "partizip2": "gekühlt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "lachen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "خندیدن",
+    "example": "Die Kinder lachten herzlich über den lustigen Witz, den der Clown erzählte.",
+    "verb": {
+      "infinitiv": "lachen",
+      "praeteritum": "lachte",
+      "partizip2": "gelacht"
+    }
+  },
+  {
+    "id": "laden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "شارژ کردن / بار زدن",
+    "example": "Er lud seine engsten Freunde zu einer großen Grillparty in seinen Garten ein.",
+    "verb": {
+      "infinitiv": "laden",
+      "praeteritum": "lud",
+      "partizip2": "geladen"
+    }
+  },
+  {
     "id": "landen",
     "wordType": "verb",
     "topic": null,
@@ -3213,6 +2834,30 @@
       "infinitiv": "landen",
       "praeteritum": "landete",
       "partizip2": "gelandet"
+    }
+  },
+  {
+    "id": "lassen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اجازه دادن",
+    "example": "Sie ließ das Fenster absichtlich offen, damit die frische Luft hereinströmen konnte.",
+    "verb": {
+      "infinitiv": "lassen",
+      "praeteritum": "ließ",
+      "partizip2": "gelassen"
+    }
+  },
+  {
+    "id": "laufen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دویدن",
+    "example": "Der schnelle Hund lief durch den großen Park und jagte einem roten Ball hinterher.",
+    "verb": {
+      "infinitiv": "laufen",
+      "praeteritum": "lief",
+      "partizip2": "gelaufen"
     }
   },
   {
@@ -3264,6 +2909,30 @@
     }
   },
   {
+    "id": "leiden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "رنج کشیدن",
+    "example": "Er litt unter starken Kopfschmerzen und musste deshalb den ganzen Tag im Bett bleiben.",
+    "verb": {
+      "infinitiv": "leiden",
+      "praeteritum": "litt",
+      "partizip2": "gelitten"
+    }
+  },
+  {
+    "id": "leihen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "قرض دادن",
+    "example": "Ich lieh ihm mein Fahrrad für das Wochenende, weil er keines besaß.",
+    "verb": {
+      "infinitiv": "leihen",
+      "praeteritum": "lieh",
+      "partizip2": "geliehen"
+    }
+  },
+  {
     "id": "lernen",
     "wordType": "verb",
     "topic": null,
@@ -3273,6 +2942,18 @@
       "infinitiv": "lernen",
       "praeteritum": "lernte",
       "partizip2": "gelernt"
+    }
+  },
+  {
+    "id": "lesen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "خواندن",
+    "example": "Sie las einen spannenden Kriminalroman bis spät in die Nacht hinein und konnte nicht aufhören.",
+    "verb": {
+      "infinitiv": "lesen",
+      "praeteritum": "las",
+      "partizip2": "gelesen"
     }
   },
   {
@@ -3288,6 +2969,43 @@
     }
   },
   {
+    "id": "liegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "قرار داشتن",
+    "example": "Das alte Buch lag staubig auf dem dunklen Dachboden und wurde nie wieder gefunden.",
+    "verb": {
+      "infinitiv": "liegen",
+      "praeteritum": "lag",
+      "partizip2": "gelegen"
+    }
+  },
+  {
+    "id": "löschen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "خاموش کردن",
+    "example": "Lösch bitte das Licht.",
+    "verb": {
+      "infinitiv": "löschen",
+      "praeteritum": "löschte",
+      "partizip2": "gelöscht"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "luegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دروغ گفتن",
+    "example": "Er log über seine wirklichen Urlaubspläne, weil er niemanden enttäuschen wollte.",
+    "verb": {
+      "infinitiv": "lügen",
+      "praeteritum": "log",
+      "partizip2": "gelogen"
+    }
+  },
+  {
     "id": "machen",
     "wordType": "verb",
     "topic": null,
@@ -3297,6 +3015,18 @@
       "infinitiv": "machen",
       "praeteritum": "machte",
       "partizip2": "gemacht"
+    }
+  },
+  {
+    "id": "mahlen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "آسیاب کردن",
+    "example": "Die historische Mühle mahlte das ganze Getreide für das kleine Dorf in der Nähe.",
+    "verb": {
+      "infinitiv": "mahlen",
+      "praeteritum": "mahlte",
+      "partizip2": "gemahlen"
     }
   },
   {
@@ -3312,6 +3042,31 @@
     }
   },
   {
+    "id": "meinen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نظر داشتن",
+    "example": "Sie meinte nach langer Überlegung, dass der Vorschlag zu riskant und ungeeignet sei.",
+    "verb": {
+      "infinitiv": "meinen",
+      "praeteritum": "meinte",
+      "partizip2": "gemeint"
+    }
+  },
+  {
+    "id": "merken",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "متوجه شدن",
+    "example": "Ich merke den Weg schnell.",
+    "verb": {
+      "infinitiv": "merken",
+      "praeteritum": "merkte",
+      "partizip2": "gemerkt"
+    },
+    "_persianReview": true
+  },
+  {
     "id": "messen",
     "wordType": "verb",
     "topic": null,
@@ -3324,16 +3079,104 @@
     }
   },
   {
-    "id": "oeffnen",
+    "id": "mieten",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "اجاره کردن",
+    "example": "Wir mieten eine Wohnung in der Stadt.",
+    "verb": {
+      "infinitiv": "mieten",
+      "praeteritum": "mietete",
+      "partizip2": "gemietet"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "montieren",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "نصب کردن",
+    "example": "Der Techniker montiert das Regal.",
+    "verb": {
+      "infinitiv": "montieren",
+      "praeteritum": "montierte",
+      "partizip2": "montiert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "moegen",
     "wordType": "verb",
     "topic": null,
-    "persian": "باز کردن",
-    "example": "Er öffnete die schwere Holztür langsam und vorsichtig, ohne ein Geräusch.",
+    "persian": "دوست داشتن",
+    "example": "Ich mochte als Kind besonders gerne die warme Schokolade mit viel Schlagsahne.",
     "verb": {
-      "infinitiv": "öffnen",
-      "praeteritum": "öffnete",
-      "partizip2": "geöffnet"
+      "infinitiv": "mögen",
+      "praeteritum": "mochte",
+      "partizip2": "gemocht"
     }
+  },
+  {
+    "id": "muessen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "بایستن",
+    "example": "Wir mussten früher aufstehen, um den rechtzeitigen Zug noch zu erreichen.",
+    "verb": {
+      "infinitiv": "müssen",
+      "praeteritum": "musste",
+      "partizip2": "gemusst"
+    }
+  },
+  {
+    "id": "nehmen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "گرفتن",
+    "example": "Er nahm den frühen Bus zur Arbeit, weil er einen wichtigen Termin hatte.",
+    "verb": {
+      "infinitiv": "nehmen",
+      "praeteritum": "nahm",
+      "partizip2": "genommen"
+    }
+  },
+  {
+    "id": "nennen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ذکر کردن",
+    "example": "Sie nannte ihn in ihrer Rede einen wahren Freund und großen Unterstützer des Projekts.",
+    "verb": {
+      "infinitiv": "nennen",
+      "praeteritum": "nannte",
+      "partizip2": "genannt"
+    }
+  },
+  {
+    "id": "nähen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "دوختن",
+    "example": "Die Oma näht ein Kleid für das Kind.",
+    "verb": {
+      "infinitiv": "nähen",
+      "praeteritum": "nähte",
+      "partizip2": "genäht"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "ordnen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "مرتب کردن",
+    "example": "Sie ordnet die Papiere im Ordner.",
+    "verb": {
+      "infinitiv": "ordnen",
+      "praeteritum": "ordnete",
+      "partizip2": "geordnet"
+    },
+    "_persianReview": true
   },
   {
     "id": "packen",
@@ -3346,6 +3189,19 @@
       "praeteritum": "packte",
       "partizip2": "gepackt"
     }
+  },
+  {
+    "id": "pflegen",
+    "wordType": "verb",
+    "topic": "gesundheit",
+    "persian": "مراقبت کردن",
+    "example": "Sie pflegt ihren kranken Vater.",
+    "verb": {
+      "infinitiv": "pflegen",
+      "praeteritum": "pflegte",
+      "partizip2": "gepflegt"
+    },
+    "_persianReview": true
   },
   {
     "id": "probieren",
@@ -3372,6 +3228,70 @@
     }
   },
   {
+    "id": "prägen",
+    "wordType": "verb",
+    "topic": "schule",
+    "persian": "حفظ کردن",
+    "example": "Ich präge mir die Vokabeln ein.",
+    "verb": {
+      "infinitiv": "prägen",
+      "praeteritum": "prägte",
+      "partizip2": "geprägt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "putzen",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "تمیز کردن",
+    "example": "Ich putze jeden Samstag die Wohnung.",
+    "verb": {
+      "infinitiv": "putzen",
+      "praeteritum": "putzte",
+      "partizip2": "geputzt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "radfahren",
+    "wordType": "verb",
+    "topic": "verkehr",
+    "persian": "دوچرخه سواری کردن",
+    "example": "Im Sommer radfahre ich zur Schule.",
+    "verb": {
+      "infinitiv": "radfahren",
+      "praeteritum": "radfuhr",
+      "partizip2": "geradfahren"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "rasieren",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "اصلاح کردن",
+    "example": "Der Mann rasiert sich vor der Arbeit.",
+    "verb": {
+      "infinitiv": "rasieren",
+      "praeteritum": "rasierte",
+      "partizip2": "rasiert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "raten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "حدس زدن",
+    "example": "Der erfahrene Experte riet dem jungen Unternehmer zur äußersten Vorsicht bei der Expansion.",
+    "verb": {
+      "infinitiv": "raten",
+      "praeteritum": "riet",
+      "partizip2": "geraten"
+    }
+  },
+  {
     "id": "rauchen",
     "wordType": "verb",
     "topic": null,
@@ -3381,6 +3301,18 @@
       "infinitiv": "rauchen",
       "praeteritum": "rauchte",
       "partizip2": "geraucht"
+    }
+  },
+  {
+    "id": "reiben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "مالیدن",
+    "example": "Er rieb sich nach dem langen Schlaf die verschlafenen Augen und gähnte herzlich.",
+    "verb": {
+      "infinitiv": "reiben",
+      "praeteritum": "rieb",
+      "partizip2": "gerieben"
     }
   },
   {
@@ -3405,6 +3337,30 @@
       "infinitiv": "reisen",
       "praeteritum": "reiste",
       "partizip2": "gereist"
+    }
+  },
+  {
+    "id": "reiten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اسب سواری کردن",
+    "example": "Der kleine Junge ritt stolz auf dem großen Pferd durch den dichten Wald.",
+    "verb": {
+      "infinitiv": "reiten",
+      "praeteritum": "ritt",
+      "partizip2": "geritten"
+    }
+  },
+  {
+    "id": "reissen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "پاره کردن",
+    "example": "Der starke Wind riss das alte Dach des Schuppens komplett weg und verteilte die Trümmer.",
+    "verb": {
+      "infinitiv": "reißen",
+      "praeteritum": "riss",
+      "partizip2": "gerissen"
     }
   },
   {
@@ -3456,6 +3412,56 @@
     }
   },
   {
+    "id": "rollen",
+    "wordType": "verb",
+    "topic": "essen",
+    "persian": "غلتاندن",
+    "example": "Wir rollen den Teig dünn aus.",
+    "verb": {
+      "infinitiv": "rollen",
+      "praeteritum": "rollte",
+      "partizip2": "gerollt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "rufen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "صدا زدن",
+    "example": "Sie rief laut nach Hilfe, als sie in der dunklen Gasse allein war.",
+    "verb": {
+      "infinitiv": "rufen",
+      "praeteritum": "rief",
+      "partizip2": "gerufen"
+    }
+  },
+  {
+    "id": "rühren",
+    "wordType": "verb",
+    "topic": "essen",
+    "persian": "هم زدن",
+    "example": "Sie rührt die Suppe langsam.",
+    "verb": {
+      "infinitiv": "rühren",
+      "praeteritum": "rührte",
+      "partizip2": "gerührt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sagen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "گفتن",
+    "example": "Er sagte zuversichtlich, dass er pünktlich zum vereinbarten Treffen kommen würde.",
+    "verb": {
+      "infinitiv": "sagen",
+      "praeteritum": "sagte",
+      "partizip2": "gesagt"
+    }
+  },
+  {
     "id": "sammeln",
     "wordType": "verb",
     "topic": null,
@@ -3480,6 +3486,31 @@
     }
   },
   {
+    "id": "scheinen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تابیدن",
+    "example": "Die warme Sonne schien den ganzen Tag über den grünen Wiesen und Feldern.",
+    "verb": {
+      "infinitiv": "scheinen",
+      "praeteritum": "schien",
+      "partizip2": "geschienen"
+    }
+  },
+  {
+    "id": "schenken",
+    "wordType": "verb",
+    "topic": "fest",
+    "persian": "هدیه دادن",
+    "example": "Er schenkt ihr Blumen zum Fest.",
+    "verb": {
+      "infinitiv": "schenken",
+      "praeteritum": "schenkte",
+      "partizip2": "geschenkt"
+    },
+    "_persianReview": true
+  },
+  {
     "id": "schiessen",
     "wordType": "verb",
     "topic": null,
@@ -3490,6 +3521,43 @@
       "praeteritum": "schoss",
       "partizip2": "geschossen"
     }
+  },
+  {
+    "id": "schlafen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "خوابیدن",
+    "example": "Das kleine Baby schlief friedlich und tief in seinem weichen Bettchen.",
+    "verb": {
+      "infinitiv": "schlafen",
+      "praeteritum": "schlief",
+      "partizip2": "geschlafen"
+    }
+  },
+  {
+    "id": "schlagen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "زدن",
+    "example": "Der heftige Sturm schlug mit voller Wucht gegen das große Fenster des Hauses.",
+    "verb": {
+      "infinitiv": "schlagen",
+      "praeteritum": "schlug",
+      "partizip2": "geschlagen"
+    }
+  },
+  {
+    "id": "schließen",
+    "wordType": "verb",
+    "topic": "einkaufen",
+    "persian": "بستن",
+    "example": "Der Laden schließt um 20 Uhr.",
+    "verb": {
+      "infinitiv": "schließen",
+      "praeteritum": "schloss",
+      "partizip2": "geschlossen"
+    },
+    "_persianReview": true
   },
   {
     "id": "schmecken",
@@ -3504,6 +3572,130 @@
     }
   },
   {
+    "id": "schmeissen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "پرتاب کردن / انداختن",
+    "example": "Er schmiss den schweren Ball so weit er konnte in die weite Wiese.",
+    "verb": {
+      "infinitiv": "schmeißen",
+      "praeteritum": "schmiss",
+      "partizip2": "geschmissen"
+    }
+  },
+  {
+    "id": "schmelzen",
+    "wordType": "verb",
+    "topic": "essen",
+    "persian": "آب شدن",
+    "example": "Die Butter schmilzt in der Pfanne.",
+    "verb": {
+      "infinitiv": "schmelzen",
+      "praeteritum": "schmolz",
+      "partizip2": "geschmolzen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schmücken",
+    "wordType": "verb",
+    "topic": "fest",
+    "persian": "تزیین کردن",
+    "example": "Wir schmücken die Wohnung zu Weihnachten.",
+    "verb": {
+      "infinitiv": "schmücken",
+      "praeteritum": "schmückte",
+      "partizip2": "geschmückt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schneiden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "بریدن",
+    "example": "Der erfahrene Chirurg schnitt mit größter Präzision und besonderer Sorgfalt.",
+    "verb": {
+      "infinitiv": "schneiden",
+      "praeteritum": "schnitt",
+      "partizip2": "geschnitten"
+    }
+  },
+  {
+    "id": "schneidern",
+    "wordType": "verb",
+    "topic": "beruf",
+    "persian": "خیاطی کردن",
+    "example": "Er schneidert Anzüge nach Maß.",
+    "verb": {
+      "infinitiv": "schneidern",
+      "praeteritum": "schneiderte",
+      "partizip2": "geschneidert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schreiben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نوشتن",
+    "example": "Sie schrieb einen langen, detaillierten Brief an ihre beste Freundin in Wien.",
+    "verb": {
+      "infinitiv": "schreiben",
+      "praeteritum": "schrieb",
+      "partizip2": "geschrieben"
+    }
+  },
+  {
+    "id": "schweigen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "سکوت کردن",
+    "example": "Er schwieg während des ganzen Films und konzentrierte sich auf die Leinwand.",
+    "verb": {
+      "infinitiv": "schweigen",
+      "praeteritum": "schwieg",
+      "partizip2": "geschwiegen"
+    }
+  },
+  {
+    "id": "schwimmen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "شنا کردن",
+    "example": "Die weiße Ente schwamm langsam im dunklen Teich und suchte nach Futter.",
+    "verb": {
+      "infinitiv": "schwimmen",
+      "praeteritum": "schwamm",
+      "partizip2": "geschwommen"
+    }
+  },
+  {
+    "id": "schützen",
+    "wordType": "verb",
+    "topic": "gesundheit",
+    "persian": "محافظت کردن",
+    "example": "Schutz die Augen vor der Sonne.",
+    "verb": {
+      "infinitiv": "schützen",
+      "praeteritum": "schützte",
+      "partizip2": "geschützt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دیدن",
+    "example": "Ich sah einen alten Freund auf der Straße und wir unterhielten uns lange.",
+    "verb": {
+      "infinitiv": "sehen",
+      "praeteritum": "sah",
+      "partizip2": "gesehen"
+    }
+  },
+  {
     "id": "senden",
     "wordType": "verb",
     "topic": null,
@@ -3513,6 +3705,172 @@
       "infinitiv": "senden",
       "praeteritum": "sandte",
       "partizip2": "gesandt"
+    }
+  },
+  {
+    "id": "setzen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "نشانستن",
+    "example": "Setz dich bitte auf den Stuhl.",
+    "verb": {
+      "infinitiv": "setzen",
+      "praeteritum": "setzte",
+      "partizip2": "gesetzt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich beeilen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "عجله کردن",
+    "example": "Beeil dich, sonst kommen wir zu spät!",
+    "verb": {
+      "infinitiv": "sich beeilen",
+      "praeteritum": "beeilte sich",
+      "partizip2": "beeilt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich entspannen",
+    "wordType": "verb",
+    "topic": "freizeit",
+    "persian": "آرامش یافتن",
+    "example": "Am Sonntag entspanne ich mich.",
+    "verb": {
+      "infinitiv": "sich entspannen",
+      "praeteritum": "entspannte sich",
+      "partizip2": "entspannt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich erinnern",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "به یاد آوردن",
+    "example": "Ich erinnere mich an den Tag.",
+    "verb": {
+      "infinitiv": "sich erinnern",
+      "praeteritum": "erinnerte sich",
+      "partizip2": "erinnert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich freuen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "خوشحال بودن",
+    "example": "Ich freue mich auf den Urlaub.",
+    "verb": {
+      "infinitiv": "sich freuen",
+      "praeteritum": "freute sich",
+      "partizip2": "gefreut"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich treffen",
+    "wordType": "verb",
+    "topic": "freizeit",
+    "persian": "ملاقات کردن",
+    "example": "Wir treffen uns in der Stadt.",
+    "verb": {
+      "infinitiv": "sich treffen",
+      "praeteritum": "traf sich",
+      "partizip2": "getroffen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich verabschieden",
+    "wordType": "verb",
+    "topic": "kommunikation",
+    "persian": "خداحافظی کردن",
+    "example": "Wir verabschieden uns am Bahnhof.",
+    "verb": {
+      "infinitiv": "sich verabschieden",
+      "praeteritum": "verabschiedete sich",
+      "partizip2": "verabschiedet"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich verlieben",
+    "wordType": "verb",
+    "topic": "familie",
+    "persian": "عاشق شدن",
+    "example": "Er verliebt sich in seine Nachbarin.",
+    "verb": {
+      "infinitiv": "sich verlieben",
+      "praeteritum": "verliebte sich",
+      "partizip2": "verliebt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich waschen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "شستن (خود)",
+    "example": "Wasch dich vor dem Essen.",
+    "verb": {
+      "infinitiv": "sich waschen",
+      "praeteritum": "wusch sich",
+      "partizip2": "gewaschen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sich wundern",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "تعجب کردن",
+    "example": "Wunderst du dich über den Preis?",
+    "verb": {
+      "infinitiv": "sich wundern",
+      "praeteritum": "wunderte sich",
+      "partizip2": "gewundert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "singen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "آواز خواندن",
+    "example": "Die talentierte Sängerin sang ein wunderschönes Lied auf der großen Bühne.",
+    "verb": {
+      "infinitiv": "singen",
+      "praeteritum": "sang",
+      "partizip2": "gesungen"
+    }
+  },
+  {
+    "id": "sitzen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نشستن",
+    "example": "Er saß den ganzen Tag konzentriert vor dem Computer und arbeitete am Projekt.",
+    "verb": {
+      "infinitiv": "sitzen",
+      "praeteritum": "saß",
+      "partizip2": "gesessen"
+    }
+  },
+  {
+    "id": "sollen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "بایستن",
+    "example": "Ich sollte eigentlich früher kommen, aber der Zug hatte eine große Verspätung.",
+    "verb": {
+      "infinitiv": "sollen",
+      "praeteritum": "sollte",
+      "partizip2": "gesollt"
     }
   },
   {
@@ -3552,16 +3910,163 @@
     }
   },
   {
-    "id": "stoeren",
+    "id": "sprechen",
     "wordType": "verb",
     "topic": null,
-    "persian": "مزاحم شدن",
-    "example": "Der laute Straßenlärm störte die Studenten bei der schwierigen Prüfung.",
+    "persian": "صحبت کردن",
+    "example": "Sie sprach fließend Französisch und verstand auch den spanischen Akzent sehr gut.",
     "verb": {
-      "infinitiv": "stören",
-      "praeteritum": "störte",
-      "partizip2": "gestört"
+      "infinitiv": "sprechen",
+      "praeteritum": "sprach",
+      "partizip2": "gesprochen"
     }
+  },
+  {
+    "id": "springen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "پریدن",
+    "example": "Der schnelle Hund sprang elegant über den hohen Zaun und rannte weiter.",
+    "verb": {
+      "infinitiv": "springen",
+      "praeteritum": "sprang",
+      "partizip2": "gesprungen"
+    }
+  },
+  {
+    "id": "stecken",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "قرار دادن / چسباندن",
+    "example": "Er steckte den kalten Schlüssel vorsichtig ins rostige Schloss der alten Tür.",
+    "verb": {
+      "infinitiv": "stecken",
+      "praeteritum": "steckte",
+      "partizip2": "gesteckt"
+    }
+  },
+  {
+    "id": "stehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ایستادن",
+    "example": "Der große Baum stand schon seit hundert Jahren an dieser Stelle im Dorf.",
+    "verb": {
+      "infinitiv": "stehen",
+      "praeteritum": "stand",
+      "partizip2": "gestanden"
+    }
+  },
+  {
+    "id": "stehlen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دزدیدن",
+    "example": "Der Dieb stahl das teure Fahrrad aus dem verschlossenen Fahrradkeller in der Nacht.",
+    "verb": {
+      "infinitiv": "stehlen",
+      "praeteritum": "stahl",
+      "partizip2": "gestohlen"
+    }
+  },
+  {
+    "id": "steigen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "بالا رفتن",
+    "example": "Wir stiegen langsam und vorsichtig auf den hohen Berg mit den schweren Rucksäcken.",
+    "verb": {
+      "infinitiv": "steigen",
+      "praeteritum": "stieg",
+      "partizip2": "gestiegen"
+    }
+  },
+  {
+    "id": "stellen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "ایستادن / قرار دادن",
+    "example": "Er stellt die Blumen in die Vase.",
+    "verb": {
+      "infinitiv": "stellen",
+      "praeteritum": "stellte",
+      "partizip2": "gestellt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sterben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "مردن",
+    "example": "Der alte Hund starb friedlich in seinem Körbchen im Garten des geliebten Herrchens.",
+    "verb": {
+      "infinitiv": "sterben",
+      "praeteritum": "starb",
+      "partizip2": "gestorben"
+    }
+  },
+  {
+    "id": "sticken",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "گلدوزی کردن",
+    "example": "Sie stickt Blumen auf ein Tuch.",
+    "verb": {
+      "infinitiv": "sticken",
+      "praeteritum": "stickte",
+      "partizip2": "gestickt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "stinken",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "بو دادن",
+    "example": "Der volle Mülleimer stank fürchterlich nach alten Essensresten und faulen Eiern.",
+    "verb": {
+      "infinitiv": "stinken",
+      "praeteritum": "stank",
+      "partizip2": "gestunken"
+    }
+  },
+  {
+    "id": "stossen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "برخورد کردن",
+    "example": "Er stieß unabsichtlich gegen den Tisch und das Glas fiel herunter und zerbrach.",
+    "verb": {
+      "infinitiv": "stoßen",
+      "praeteritum": "stieß",
+      "partizip2": "gestoßen"
+    }
+  },
+  {
+    "id": "streiten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دعوا کردن",
+    "example": "Die beiden Brüder stritten sich lange über das große Erbe des verstorbenen Vaters.",
+    "verb": {
+      "infinitiv": "streiten",
+      "praeteritum": "stritt",
+      "partizip2": "gestritten"
+    }
+  },
+  {
+    "id": "stricken",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "بافتن (با میل)",
+    "example": "Im Winter strickt sie Socken.",
+    "verb": {
+      "infinitiv": "stricken",
+      "praeteritum": "strickte",
+      "partizip2": "gestrickt"
+    },
+    "_persianReview": true
   },
   {
     "id": "studieren",
@@ -3573,6 +4078,18 @@
       "infinitiv": "studieren",
       "praeteritum": "studierte",
       "partizip2": "studiert"
+    }
+  },
+  {
+    "id": "stoeren",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "مزاحم شدن",
+    "example": "Der laute Straßenlärm störte die Studenten bei der schwierigen Prüfung.",
+    "verb": {
+      "infinitiv": "stören",
+      "praeteritum": "störte",
+      "partizip2": "gestört"
     }
   },
   {
@@ -3600,6 +4117,19 @@
     }
   },
   {
+    "id": "tauschen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "تعویض کردن",
+    "example": "Ich tausche mein Buch gegen deins.",
+    "verb": {
+      "infinitiv": "tauschen",
+      "praeteritum": "tauschte",
+      "partizip2": "getauscht"
+    },
+    "_persianReview": true
+  },
+  {
     "id": "teilen",
     "wordType": "verb",
     "topic": null,
@@ -3612,6 +4142,80 @@
     }
   },
   {
+    "id": "tragen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "پوشیدن / حمل کردن",
+    "example": "Sie trug eine schwere schwarze Tasche voller Bücher den langen Weg zur Universität.",
+    "verb": {
+      "infinitiv": "tragen",
+      "praeteritum": "trug",
+      "partizip2": "getragen"
+    }
+  },
+  {
+    "id": "trainieren",
+    "wordType": "verb",
+    "topic": "sport",
+    "persian": "تمرین کردن",
+    "example": "Er trainiert jeden Tag im Fitnessstudio.",
+    "verb": {
+      "infinitiv": "trainieren",
+      "praeteritum": "trainierte",
+      "partizip2": "trainiert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "treffen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ملاقات کردن",
+    "example": "Wir trafen uns am frühen Morgen am großen Bahnhof und umarmten uns herzlich.",
+    "verb": {
+      "infinitiv": "treffen",
+      "praeteritum": "traf",
+      "partizip2": "getroffen"
+    }
+  },
+  {
+    "id": "trinken",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نوشیدن",
+    "example": "Er trank eine große Tasse heißen schwarzen Kaffee, um wach zu werden.",
+    "verb": {
+      "infinitiv": "trinken",
+      "praeteritum": "trank",
+      "partizip2": "getrunken"
+    }
+  },
+  {
+    "id": "träumen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "رویا دیدن",
+    "example": "Das Kind träumt von einem Hund.",
+    "verb": {
+      "infinitiv": "träumen",
+      "praeteritum": "träumte",
+      "partizip2": "geträumt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "tun",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "انجام دادن",
+    "example": "Sie tat ihm einen großen Gefallen und half ihm bei der schwierigen Prüfungsvorbereitung.",
+    "verb": {
+      "infinitiv": "tun",
+      "praeteritum": "tat",
+      "partizip2": "getan"
+    }
+  },
+  {
     "id": "toeten",
     "wordType": "verb",
     "topic": null,
@@ -3621,54 +4225,6 @@
       "infinitiv": "töten",
       "praeteritum": "tötete",
       "partizip2": "getötet"
-    }
-  },
-  {
-    "id": "ueberlegen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "فکر کردن / برتر بودن",
-    "example": "Ich überlegte mir die Sache gut und traf dann die Entscheidung.",
-    "verb": {
-      "infinitiv": "überlegen",
-      "praeteritum": "überlegte",
-      "partizip2": "überlegt"
-    }
-  },
-  {
-    "id": "uebernehmen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "به عهده گرفتن",
-    "example": "Er übernahm nach dem Rücktritt die volle Verantwortung für das Projekt.",
-    "verb": {
-      "infinitiv": "übernehmen",
-      "praeteritum": "übernahm",
-      "partizip2": "übernommen"
-    }
-  },
-  {
-    "id": "ueberraschen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "غافلگیر کردن",
-    "example": "Der unerwartete Fund überraschte alle Wissenschaftler im Forschungsteam vollkommen.",
-    "verb": {
-      "infinitiv": "überraschen",
-      "praeteritum": "überraschte",
-      "partizip2": "überrascht"
-    }
-  },
-  {
-    "id": "ueberzeugen",
-    "wordType": "verb",
-    "topic": null,
-    "persian": "متقاعد کردن",
-    "example": "Die starken Argumente des Redners überzeugten auch die größten Zweifler.",
-    "verb": {
-      "infinitiv": "überzeugen",
-      "praeteritum": "überzeugte",
-      "partizip2": "überzeugt"
     }
   },
   {
@@ -3804,6 +4360,31 @@
     }
   },
   {
+    "id": "verbessern",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "بهبود بخشیدن",
+    "example": "Wir verbessern die App mit Feedback.",
+    "verb": {
+      "infinitiv": "verbessern",
+      "praeteritum": "verbesserte",
+      "partizip2": "verbessert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "verbieten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ممنوع کردن",
+    "example": "Der strenge Lehrer verbot das Benutzen von Handys während der wichtigen Klassenarbeit.",
+    "verb": {
+      "infinitiv": "verbieten",
+      "praeteritum": "verbot",
+      "partizip2": "verboten"
+    }
+  },
+  {
     "id": "verbinden",
     "wordType": "verb",
     "topic": null,
@@ -3813,6 +4394,44 @@
       "infinitiv": "verbinden",
       "praeteritum": "verband",
       "partizip2": "verbunden"
+    }
+  },
+  {
+    "id": "verdienen",
+    "wordType": "verb",
+    "topic": "beruf",
+    "persian": "پول درآوردن",
+    "example": "Sie verdient gut als Ärztin.",
+    "verb": {
+      "infinitiv": "verdienen",
+      "praeteritum": "verdiente",
+      "partizip2": "verdient"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "vergessen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "فراموش کردن",
+    "example": "Ich vergesse oft den Schlüssel.",
+    "verb": {
+      "infinitiv": "vergessen",
+      "praeteritum": "vergaß",
+      "partizip2": "vergessen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "vergleichen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "مقایسه کردن",
+    "example": "Er verglich die beiden teuren Angebote genau, bevor er eine Entscheidung traf.",
+    "verb": {
+      "infinitiv": "vergleichen",
+      "praeteritum": "verglich",
+      "partizip2": "verglichen"
     }
   },
   {
@@ -3826,6 +4445,68 @@
       "praeteritum": "verhinderte",
       "partizip2": "verhindert"
     }
+  },
+  {
+    "id": "verkaufen",
+    "wordType": "verb",
+    "topic": "einkaufen",
+    "persian": "فروختن",
+    "example": "Sie verkauft das alte Fahrrad.",
+    "verb": {
+      "infinitiv": "verkaufen",
+      "praeteritum": "verkaufte",
+      "partizip2": "verkauft"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "verlassen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ترک کردن",
+    "example": "Sie verließ das große Haus pünktlich um acht Uhr und fuhr zur Arbeit.",
+    "verb": {
+      "infinitiv": "verlassen",
+      "praeteritum": "verließ",
+      "partizip2": "verlassen"
+    }
+  },
+  {
+    "id": "verlieren",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "باختن",
+    "example": "Das Team verlor das wichtige Spiel durch ein unglückliches Eigentor in der letzten Minute.",
+    "verb": {
+      "infinitiv": "verlieren",
+      "praeteritum": "verlor",
+      "partizip2": "verloren"
+    }
+  },
+  {
+    "id": "vermeiden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اجتناب کردن",
+    "example": "Er vermied den großen Konflikt mit seinem Kollegen, weil er den Frieden wollte.",
+    "verb": {
+      "infinitiv": "vermeiden",
+      "praeteritum": "vermied",
+      "partizip2": "vermieden"
+    }
+  },
+  {
+    "id": "vermieten",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "اجاره دادن",
+    "example": "Der Mann vermietet Zimmer an Studenten.",
+    "verb": {
+      "infinitiv": "vermieten",
+      "praeteritum": "vermietete",
+      "partizip2": "vermietet"
+    },
+    "_persianReview": true
   },
   {
     "id": "versammeln",
@@ -3849,6 +4530,443 @@
       "infinitiv": "verschwinden",
       "praeteritum": "verschwand",
       "partizip2": "verschwunden"
+    }
+  },
+  {
+    "id": "versprechen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "قول دادن",
+    "example": "Sie versprach ihrem Vater, pünktlich zum Abendessen nach Hause zu kommen.",
+    "verb": {
+      "infinitiv": "versprechen",
+      "praeteritum": "versprach",
+      "partizip2": "versprochen"
+    }
+  },
+  {
+    "id": "verstehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "فهمیدن",
+    "example": "Ich verstand die schwierige Frage leider nicht und bat um eine Wiederholung.",
+    "verb": {
+      "infinitiv": "verstehen",
+      "praeteritum": "verstand",
+      "partizip2": "verstanden"
+    }
+  },
+  {
+    "id": "verändern",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "تغییر کردن",
+    "example": "Die Stadt verändert sich schnell.",
+    "verb": {
+      "infinitiv": "verändern",
+      "praeteritum": "veränderte",
+      "partizip2": "verändert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wachsen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "رشد کردن",
+    "example": "Der junge Baum wuchs im Laufe der Jahre zu einem großen, mächtigen Baum heran.",
+    "verb": {
+      "infinitiv": "wachsen",
+      "praeteritum": "wuchs",
+      "partizip2": "gewachsen"
+    }
+  },
+  {
+    "id": "wandern",
+    "wordType": "verb",
+    "topic": "natur",
+    "persian": "پیاده‌روی کردن",
+    "example": "Wir wandern am Wochenende im Wald.",
+    "verb": {
+      "infinitiv": "wandern",
+      "praeteritum": "wanderte",
+      "partizip2": "gewandert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "warten",
+    "wordType": "verb",
+    "topic": "verkehr",
+    "persian": "صبر کردن",
+    "example": "Wir warten auf den Bus.",
+    "verb": {
+      "infinitiv": "warten",
+      "praeteritum": "wartete",
+      "partizip2": "gewartet"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "waschen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "شستن",
+    "example": "Sie wusch das dreckige Geschirr nach dem großen Fest und räumte die Küche auf.",
+    "verb": {
+      "infinitiv": "waschen",
+      "praeteritum": "wusch",
+      "partizip2": "gewaschen"
+    }
+  },
+  {
+    "id": "weben",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "بافتن",
+    "example": "Der Weber webt einen Teppich.",
+    "verb": {
+      "infinitiv": "weben",
+      "praeteritum": "webte",
+      "partizip2": "gewebt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wechseln",
+    "wordType": "verb",
+    "topic": "geld",
+    "persian": "تعویض کردن",
+    "example": "Ich wechsle die Währung am Schalter.",
+    "verb": {
+      "infinitiv": "wechseln",
+      "praeteritum": "wechselte",
+      "partizip2": "gewechselt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "werden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "شدن",
+    "example": "Aus dem kleinen Ei wurde ein gesundes Küken, das langsam heranwuchs.",
+    "verb": {
+      "infinitiv": "werden",
+      "praeteritum": "wurde",
+      "partizip2": "geworden"
+    }
+  },
+  {
+    "id": "werfen",
+    "wordType": "verb",
+    "topic": "sport",
+    "persian": "انداختن",
+    "example": "Wirf den Ball zum Tor!",
+    "verb": {
+      "infinitiv": "werfen",
+      "praeteritum": "warf",
+      "partizip2": "geworfen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wiederholen",
+    "wordType": "verb",
+    "topic": "schule",
+    "persian": "تکرار کردن",
+    "example": "Wir wiederholen die Lektion von gestern.",
+    "verb": {
+      "infinitiv": "wiederholen",
+      "praeteritum": "wiederholte",
+      "partizip2": "wiederholt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wischen",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "تمیز کردن (با دستمال)",
+    "example": "Sie wischt den Tisch ab.",
+    "verb": {
+      "infinitiv": "wischen",
+      "praeteritum": "wischte",
+      "partizip2": "gewischt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wissen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دانستن",
+    "example": "Ich wusste die Antwort auf die schwierige Frage leider nicht und schwieg.",
+    "verb": {
+      "infinitiv": "wissen",
+      "praeteritum": "wusste",
+      "partizip2": "gewusst"
+    }
+  },
+  {
+    "id": "wohnen",
+    "wordType": "verb",
+    "topic": "wohnen",
+    "persian": "زندگی کردن",
+    "example": "Wir wohnen seit einem Jahr in Graz.",
+    "verb": {
+      "infinitiv": "wohnen",
+      "praeteritum": "wohnte",
+      "partizip2": "gewohnt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wollen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "خواستن",
+    "example": "Er wollte nach einem langen Arbeitstag endlich nach Hause gehen und ausruhen.",
+    "verb": {
+      "infinitiv": "wollen",
+      "praeteritum": "wollte",
+      "partizip2": "gewollt"
+    }
+  },
+  {
+    "id": "wärmen",
+    "wordType": "verb",
+    "topic": "essen",
+    "persian": "گرم کردن",
+    "example": "Ich wärme das Essen in der Mikrowelle.",
+    "verb": {
+      "infinitiv": "wärmen",
+      "praeteritum": "wärmte",
+      "partizip2": "gewärmt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wünschen",
+    "wordType": "verb",
+    "topic": "fest",
+    "persian": "آرزو کردن",
+    "example": "Ich wünsche dir viel Glück.",
+    "verb": {
+      "infinitiv": "wünschen",
+      "praeteritum": "wünschte",
+      "partizip2": "gewünscht"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zahlen",
+    "wordType": "verb",
+    "topic": "einkaufen",
+    "persian": "پرداخت کردن",
+    "example": "Zahlen Sie mit Karte oder Bargeld?",
+    "verb": {
+      "infinitiv": "zahlen",
+      "praeteritum": "zahlte",
+      "partizip2": "gezahlt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zeichnen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "طراحی کردن / نقاشی کردن",
+    "example": "Das kleine Kind zeichnete einen großen, roten Apfel mit vielen Farben.",
+    "verb": {
+      "infinitiv": "zeichnen",
+      "praeteritum": "zeichnete",
+      "partizip2": "gezeichnet"
+    }
+  },
+  {
+    "id": "zeigen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نشان دادن",
+    "example": "Er zeigte mir die alten Fotos von seiner Reise durch die beeindruckenden Berge.",
+    "verb": {
+      "infinitiv": "zeigen",
+      "praeteritum": "zeigte",
+      "partizip2": "gezeigt"
+    }
+  },
+  {
+    "id": "zerstören",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "نابود کردن",
+    "example": "Der Sturm zerstört das Dach.",
+    "verb": {
+      "infinitiv": "zerstören",
+      "praeteritum": "zerstörte",
+      "partizip2": "zerstört"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "ziehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "کشیدن",
+    "example": "Sie zog im Herbst in eine neue Wohnung in der Nähe des schönen Parks um.",
+    "verb": {
+      "infinitiv": "ziehen",
+      "praeteritum": "zog",
+      "partizip2": "gezogen"
+    }
+  },
+  {
+    "id": "zittern",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "لرزیدن",
+    "example": "Er zitterte vor lauter Kälte, weil er ohne Mantel in der Nacht stand.",
+    "verb": {
+      "infinitiv": "zittern",
+      "praeteritum": "zitterte",
+      "partizip2": "gezittert"
+    }
+  },
+  {
+    "id": "zurückgeben",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "پس دادن",
+    "example": "Gib mir bitte das Buch zurück.",
+    "verb": {
+      "infinitiv": "zurückgeben",
+      "praeteritum": "gab zurück",
+      "partizip2": "zurückgegeben"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zwingen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "مجبور کردن",
+    "example": "Man zwang ihn gegen seinen Willen zur Unterschrift unter den neuen Vertrag.",
+    "verb": {
+      "infinitiv": "zwingen",
+      "praeteritum": "zwang",
+      "partizip2": "gezwungen"
+    }
+  },
+  {
+    "id": "ändern",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "تغییر دادن",
+    "example": "Er ändert den Termin der Sitzung.",
+    "verb": {
+      "infinitiv": "ändern",
+      "praeteritum": "änderte",
+      "partizip2": "geändert"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "oeffnen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "باز کردن",
+    "example": "Er öffnete die schwere Holztür langsam und vorsichtig, ohne ein Geräusch.",
+    "verb": {
+      "infinitiv": "öffnen",
+      "praeteritum": "öffnete",
+      "partizip2": "geöffnet"
+    }
+  },
+  {
+    "id": "öffnen",
+    "wordType": "verb",
+    "topic": "alltag",
+    "persian": "باز کردن",
+    "example": "Bitte öffnen Sie das Fenster.",
+    "verb": {
+      "infinitiv": "öffnen",
+      "praeteritum": "öffnete",
+      "partizip2": "geöffnet"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "üben",
+    "wordType": "verb",
+    "topic": "schule",
+    "persian": "تمرین کردن",
+    "example": "Wir üben jeden Abend Klavier.",
+    "verb": {
+      "infinitiv": "üben",
+      "praeteritum": "übte",
+      "partizip2": "geübt"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "ueberfallen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "حمله کردن",
+    "example": "Ein hungriger Wolf überfiel plötzlich das wehrlose Schaf auf der dunklen Weide.",
+    "verb": {
+      "infinitiv": "überfallen",
+      "praeteritum": "überfiel",
+      "partizip2": "überfallen"
+    }
+  },
+  {
+    "id": "ueberlegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "فکر کردن / برتر بودن",
+    "example": "Ich überlegte mir die Sache gut und traf dann die Entscheidung.",
+    "verb": {
+      "infinitiv": "überlegen",
+      "praeteritum": "überlegte",
+      "partizip2": "überlegt"
+    }
+  },
+  {
+    "id": "uebernehmen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "به عهده گرفتن",
+    "example": "Er übernahm nach dem Rücktritt die volle Verantwortung für das Projekt.",
+    "verb": {
+      "infinitiv": "übernehmen",
+      "praeteritum": "übernahm",
+      "partizip2": "übernommen"
+    }
+  },
+  {
+    "id": "ueberraschen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "غافلگیر کردن",
+    "example": "Der unerwartete Fund überraschte alle Wissenschaftler im Forschungsteam vollkommen.",
+    "verb": {
+      "infinitiv": "überraschen",
+      "praeteritum": "überraschte",
+      "partizip2": "überrascht"
+    }
+  },
+  {
+    "id": "ueberzeugen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "متقاعد کردن",
+    "example": "Die starken Argumente des Redners überzeugten auch die größten Zweifler.",
+    "verb": {
+      "infinitiv": "überzeugen",
+      "praeteritum": "überzeugte",
+      "partizip2": "überzeugt"
     }
   }
 ]

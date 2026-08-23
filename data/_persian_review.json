@@ -1,0 +1,2540 @@
+[
+  {
+    "id": "kaufen",
+    "word": "kaufen",
+    "persian": "خریدن",
+    "type": "verb"
+  },
+  {
+    "id": "wohnen",
+    "word": "wohnen",
+    "persian": "زندگی کردن",
+    "type": "verb"
+  },
+  {
+    "id": "brauchen",
+    "word": "brauchen",
+    "persian": "نیاز داشتن",
+    "type": "verb"
+  },
+  {
+    "id": "öffnen",
+    "word": "öffnen",
+    "persian": "باز کردن",
+    "type": "verb"
+  },
+  {
+    "id": "schließen",
+    "word": "schließen",
+    "persian": "بستن",
+    "type": "verb"
+  },
+  {
+    "id": "erklären",
+    "word": "erklären",
+    "persian": "توضیح دادن",
+    "type": "verb"
+  },
+  {
+    "id": "üben",
+    "word": "üben",
+    "persian": "تمرین کردن",
+    "type": "verb"
+  },
+  {
+    "id": "hören",
+    "word": "hören",
+    "persian": "شنیدن",
+    "type": "verb"
+  },
+  {
+    "id": "warten",
+    "word": "warten",
+    "persian": "صبر کردن",
+    "type": "verb"
+  },
+  {
+    "id": "putzen",
+    "word": "putzen",
+    "persian": "تمیز کردن",
+    "type": "verb"
+  },
+  {
+    "id": "kämmen",
+    "word": "kämmen",
+    "persian": "شانه کردن",
+    "type": "verb"
+  },
+  {
+    "id": "bürsten",
+    "word": "bürsten",
+    "persian": "مسواک زدن",
+    "type": "verb"
+  },
+  {
+    "id": "rasieren",
+    "word": "rasieren",
+    "persian": "اصلاح کردن",
+    "type": "verb"
+  },
+  {
+    "id": "duschen",
+    "word": "duschen",
+    "persian": "دوش گرفتن",
+    "type": "verb"
+  },
+  {
+    "id": "schmücken",
+    "word": "schmücken",
+    "persian": "تزیین کردن",
+    "type": "verb"
+  },
+  {
+    "id": "fegen",
+    "word": "fegen",
+    "persian": "جارو زدن",
+    "type": "verb"
+  },
+  {
+    "id": "wischen",
+    "word": "wischen",
+    "persian": "تمیز کردن (با دستمال)",
+    "type": "verb"
+  },
+  {
+    "id": "bügeln",
+    "word": "bügeln",
+    "persian": "اتو کردن",
+    "type": "verb"
+  },
+  {
+    "id": "nähen",
+    "word": "nähen",
+    "persian": "دوختن",
+    "type": "verb"
+  },
+  {
+    "id": "sticken",
+    "word": "sticken",
+    "persian": "گلدوزی کردن",
+    "type": "verb"
+  },
+  {
+    "id": "weben",
+    "word": "weben",
+    "persian": "بافتن",
+    "type": "verb"
+  },
+  {
+    "id": "stricken",
+    "word": "stricken",
+    "persian": "بافتن (با میل)",
+    "type": "verb"
+  },
+  {
+    "id": "schneidern",
+    "word": "schneidern",
+    "persian": "خیاطی کردن",
+    "type": "verb"
+  },
+  {
+    "id": "fotografieren",
+    "word": "fotografieren",
+    "persian": "عکاسی کردن",
+    "type": "verb"
+  },
+  {
+    "id": "wandern",
+    "word": "wandern",
+    "persian": "پیاده‌روی کردن",
+    "type": "verb"
+  },
+  {
+    "id": "klettern",
+    "word": "klettern",
+    "persian": "بالا رفتن",
+    "type": "verb"
+  },
+  {
+    "id": "radfahren",
+    "word": "radfahren",
+    "persian": "دوچرخه سواری کردن",
+    "type": "verb"
+  },
+  {
+    "id": "campen",
+    "word": "campen",
+    "persian": "کمپ زدن",
+    "type": "verb"
+  },
+  {
+    "id": "grüßen",
+    "word": "grüßen",
+    "persian": "سلام کردن",
+    "type": "verb"
+  },
+  {
+    "id": "begrüßen",
+    "word": "begrüßen",
+    "persian": "خوش‌آمد گفتن",
+    "type": "verb"
+  },
+  {
+    "id": "schenken",
+    "word": "schenken",
+    "persian": "هدیه دادن",
+    "type": "verb"
+  },
+  {
+    "id": "wünschen",
+    "word": "wünschen",
+    "persian": "آرزو کردن",
+    "type": "verb"
+  },
+  {
+    "id": "gratulieren",
+    "word": "gratulieren",
+    "persian": "تبریک گفتن",
+    "type": "verb"
+  },
+  {
+    "id": "ändern",
+    "word": "ändern",
+    "persian": "تغییر دادن",
+    "type": "verb"
+  },
+  {
+    "id": "verbessern",
+    "word": "verbessern",
+    "persian": "بهبود بخشیدن",
+    "type": "verb"
+  },
+  {
+    "id": "verändern",
+    "word": "verändern",
+    "persian": "تغییر کردن",
+    "type": "verb"
+  },
+  {
+    "id": "tauschen",
+    "word": "tauschen",
+    "persian": "تعویض کردن",
+    "type": "verb"
+  },
+  {
+    "id": "borgen",
+    "word": "borgen",
+    "persian": "قرض گرفتن",
+    "type": "verb"
+  },
+  {
+    "id": "zurückgeben",
+    "word": "zurückgeben",
+    "persian": "پس دادن",
+    "type": "verb"
+  },
+  {
+    "id": "verkaufen",
+    "word": "verkaufen",
+    "persian": "فروختن",
+    "type": "verb"
+  },
+  {
+    "id": "mieten",
+    "word": "mieten",
+    "persian": "اجاره کردن",
+    "type": "verb"
+  },
+  {
+    "id": "vermieten",
+    "word": "vermieten",
+    "persian": "اجاره دادن",
+    "type": "verb"
+  },
+  {
+    "id": "bestellen",
+    "word": "bestellen",
+    "persian": "سفارش دادن",
+    "type": "verb"
+  },
+  {
+    "id": "bezahlen",
+    "word": "bezahlen",
+    "persian": "پرداخت کردن",
+    "type": "verb"
+  },
+  {
+    "id": "zahlen",
+    "word": "zahlen",
+    "persian": "پرداخت کردن",
+    "type": "verb"
+  },
+  {
+    "id": "verdienen",
+    "word": "verdienen",
+    "persian": "پول درآوردن",
+    "type": "verb"
+  },
+  {
+    "id": "wechseln",
+    "word": "wechseln",
+    "persian": "تعویض کردن",
+    "type": "verb"
+  },
+  {
+    "id": "ordnen",
+    "word": "ordnen",
+    "persian": "مرتب کردن",
+    "type": "verb"
+  },
+  {
+    "id": "auspacken",
+    "word": "auspacken",
+    "persian": "باز کردن (بسته)",
+    "type": "verb"
+  },
+  {
+    "id": "werfen",
+    "word": "werfen",
+    "persian": "انداختن",
+    "type": "verb"
+  },
+  {
+    "id": "stellen",
+    "word": "stellen",
+    "persian": "ایستادن / قرار دادن",
+    "type": "verb"
+  },
+  {
+    "id": "setzen",
+    "word": "setzen",
+    "persian": "نشانستن",
+    "type": "verb"
+  },
+  {
+    "id": "hängen",
+    "word": "hängen",
+    "persian": "آویختن",
+    "type": "verb"
+  },
+  {
+    "id": "falten",
+    "word": "falten",
+    "persian": "تا کردن",
+    "type": "verb"
+  },
+  {
+    "id": "rollen",
+    "word": "rollen",
+    "persian": "غلتاندن",
+    "type": "verb"
+  },
+  {
+    "id": "hacken",
+    "word": "hacken",
+    "persian": "خرد کردن",
+    "type": "verb"
+  },
+  {
+    "id": "rühren",
+    "word": "rühren",
+    "persian": "هم زدن",
+    "type": "verb"
+  },
+  {
+    "id": "braten",
+    "word": "braten",
+    "persian": "سرخ کردن",
+    "type": "verb"
+  },
+  {
+    "id": "frieren",
+    "word": "frieren",
+    "persian": "یخ زدن",
+    "type": "verb"
+  },
+  {
+    "id": "schmelzen",
+    "word": "schmelzen",
+    "persian": "آب شدن",
+    "type": "verb"
+  },
+  {
+    "id": "kühlen",
+    "word": "kühlen",
+    "persian": "سرد کردن",
+    "type": "verb"
+  },
+  {
+    "id": "wärmen",
+    "word": "wärmen",
+    "persian": "گرم کردن",
+    "type": "verb"
+  },
+  {
+    "id": "löschen",
+    "word": "löschen",
+    "persian": "خاموش کردن",
+    "type": "verb"
+  },
+  {
+    "id": "bauen",
+    "word": "bauen",
+    "persian": "ساختن",
+    "type": "verb"
+  },
+  {
+    "id": "montieren",
+    "word": "montieren",
+    "persian": "نصب کردن",
+    "type": "verb"
+  },
+  {
+    "id": "installieren",
+    "word": "installieren",
+    "persian": "نصب کردن (نرم‌افزار)",
+    "type": "verb"
+  },
+  {
+    "id": "zerstören",
+    "word": "zerstören",
+    "persian": "نابود کردن",
+    "type": "verb"
+  },
+  {
+    "id": "schützen",
+    "word": "schützen",
+    "persian": "محافظت کردن",
+    "type": "verb"
+  },
+  {
+    "id": "heilen",
+    "word": "heilen",
+    "persian": "شفا یافتن",
+    "type": "verb"
+  },
+  {
+    "id": "pflegen",
+    "word": "pflegen",
+    "persian": "مراقبت کردن",
+    "type": "verb"
+  },
+  {
+    "id": "trainieren",
+    "word": "trainieren",
+    "persian": "تمرین کردن",
+    "type": "verb"
+  },
+  {
+    "id": "prägen",
+    "word": "prägen",
+    "persian": "حفظ کردن",
+    "type": "verb"
+  },
+  {
+    "id": "wiederholen",
+    "word": "wiederholen",
+    "persian": "تکرار کردن",
+    "type": "verb"
+  },
+  {
+    "id": "vergessen",
+    "word": "vergessen",
+    "persian": "فراموش کردن",
+    "type": "verb"
+  },
+  {
+    "id": "merken",
+    "word": "merken",
+    "persian": "متوجه شدن",
+    "type": "verb"
+  },
+  {
+    "id": "träumen",
+    "word": "träumen",
+    "persian": "رویا دیدن",
+    "type": "verb"
+  },
+  {
+    "id": "fürchten",
+    "word": "fürchten",
+    "persian": "ترسیدن",
+    "type": "verb"
+  },
+  {
+    "id": "sich freuen",
+    "word": "sich freuen",
+    "persian": "خوشحال بودن",
+    "type": "verb"
+  },
+  {
+    "id": "sich wundern",
+    "word": "sich wundern",
+    "persian": "تعجب کردن",
+    "type": "verb"
+  },
+  {
+    "id": "sich erinnern",
+    "word": "sich erinnern",
+    "persian": "به یاد آوردن",
+    "type": "verb"
+  },
+  {
+    "id": "sich beeilen",
+    "word": "sich beeilen",
+    "persian": "عجله کردن",
+    "type": "verb"
+  },
+  {
+    "id": "sich waschen",
+    "word": "sich waschen",
+    "persian": "شستن (خود)",
+    "type": "verb"
+  },
+  {
+    "id": "sich entspannen",
+    "word": "sich entspannen",
+    "persian": "آرامش یافتن",
+    "type": "verb"
+  },
+  {
+    "id": "sich treffen",
+    "word": "sich treffen",
+    "persian": "ملاقات کردن",
+    "type": "verb"
+  },
+  {
+    "id": "sich verlieben",
+    "word": "sich verlieben",
+    "persian": "عاشق شدن",
+    "type": "verb"
+  },
+  {
+    "id": "sich verabschieden",
+    "word": "sich verabschieden",
+    "persian": "خداحافظی کردن",
+    "type": "verb"
+  },
+  {
+    "id": "der apfel",
+    "word": "der Apfel",
+    "persian": "سیب",
+    "type": "noun"
+  },
+  {
+    "id": "die banane",
+    "word": "die Banane",
+    "persian": "موز",
+    "type": "noun"
+  },
+  {
+    "id": "das brot",
+    "word": "das Brot",
+    "persian": "نان",
+    "type": "noun"
+  },
+  {
+    "id": "die butter",
+    "word": "die Butter",
+    "persian": "کره",
+    "type": "noun"
+  },
+  {
+    "id": "der käse",
+    "word": "der Käse",
+    "persian": "پنیر",
+    "type": "noun"
+  },
+  {
+    "id": "das ei",
+    "word": "das Ei",
+    "persian": "تخم‌مرغ",
+    "type": "noun"
+  },
+  {
+    "id": "die tomate",
+    "word": "die Tomate",
+    "persian": "گوجه‌فرنگی",
+    "type": "noun"
+  },
+  {
+    "id": "die kartoffel",
+    "word": "die Kartoffel",
+    "persian": "سیب‌زمینی",
+    "type": "noun"
+  },
+  {
+    "id": "die zwiebel",
+    "word": "die Zwiebel",
+    "persian": "پیاز",
+    "type": "noun"
+  },
+  {
+    "id": "die karotte",
+    "word": "die Karotte",
+    "persian": "هویج",
+    "type": "noun"
+  },
+  {
+    "id": "der salat",
+    "word": "der Salat",
+    "persian": "سالاد",
+    "type": "noun"
+  },
+  {
+    "id": "das fleisch",
+    "word": "das Fleisch",
+    "persian": "گوشت",
+    "type": "noun"
+  },
+  {
+    "id": "der fisch",
+    "word": "der Fisch",
+    "persian": "ماهی",
+    "type": "noun"
+  },
+  {
+    "id": "der reis",
+    "word": "der Reis",
+    "persian": "برنج",
+    "type": "noun"
+  },
+  {
+    "id": "die suppe",
+    "word": "die Suppe",
+    "persian": "سوپ",
+    "type": "noun"
+  },
+  {
+    "id": "der tee",
+    "word": "der Tee",
+    "persian": "چای",
+    "type": "noun"
+  },
+  {
+    "id": "der kaffee",
+    "word": "der Kaffee",
+    "persian": "قهوه",
+    "type": "noun"
+  },
+  {
+    "id": "das wasser",
+    "word": "das Wasser",
+    "persian": "آب",
+    "type": "noun"
+  },
+  {
+    "id": "der saft",
+    "word": "der Saft",
+    "persian": "آبمیوه",
+    "type": "noun"
+  },
+  {
+    "id": "das bett",
+    "word": "das Bett",
+    "persian": "تخت",
+    "type": "noun"
+  },
+  {
+    "id": "der tisch",
+    "word": "der Tisch",
+    "persian": "میز",
+    "type": "noun"
+  },
+  {
+    "id": "der stuhl",
+    "word": "der Stuhl",
+    "persian": "صندلی",
+    "type": "noun"
+  },
+  {
+    "id": "das sofa",
+    "word": "das Sofa",
+    "persian": "مبل",
+    "type": "noun"
+  },
+  {
+    "id": "der schrank",
+    "word": "der Schrank",
+    "persian": "کمد",
+    "type": "noun"
+  },
+  {
+    "id": "das regal",
+    "word": "das Regal",
+    "persian": "قفسه",
+    "type": "noun"
+  },
+  {
+    "id": "die lampe",
+    "word": "die Lampe",
+    "persian": "چراغ",
+    "type": "noun"
+  },
+  {
+    "id": "der spiegel",
+    "word": "der Spiegel",
+    "persian": "آینه",
+    "type": "noun"
+  },
+  {
+    "id": "die tür",
+    "word": "die Tür",
+    "persian": "در",
+    "type": "noun"
+  },
+  {
+    "id": "das fenster",
+    "word": "das Fenster",
+    "persian": "پنجره",
+    "type": "noun"
+  },
+  {
+    "id": "die wand",
+    "word": "die Wand",
+    "persian": "دیوار",
+    "type": "noun"
+  },
+  {
+    "id": "der boden",
+    "word": "der Boden",
+    "persian": "کف / زمین",
+    "type": "noun"
+  },
+  {
+    "id": "das dach",
+    "word": "das Dach",
+    "persian": "سقف",
+    "type": "noun"
+  },
+  {
+    "id": "der garten",
+    "word": "der Garten",
+    "persian": "باغ",
+    "type": "noun"
+  },
+  {
+    "id": "die blume",
+    "word": "die Blume",
+    "persian": "گل",
+    "type": "noun"
+  },
+  {
+    "id": "der baum",
+    "word": "der Baum",
+    "persian": "درخت",
+    "type": "noun"
+  },
+  {
+    "id": "das gras",
+    "word": "das Gras",
+    "persian": "چمن",
+    "type": "noun"
+  },
+  {
+    "id": "der hund",
+    "word": "der Hund",
+    "persian": "سگ",
+    "type": "noun"
+  },
+  {
+    "id": "die katze",
+    "word": "die Katze",
+    "persian": "گربه",
+    "type": "noun"
+  },
+  {
+    "id": "das pferd",
+    "word": "das Pferd",
+    "persian": "اسب",
+    "type": "noun"
+  },
+  {
+    "id": "der vogel",
+    "word": "der Vogel",
+    "persian": "پرنده",
+    "type": "noun"
+  },
+  {
+    "id": "die maus",
+    "word": "die Maus",
+    "persian": "موش",
+    "type": "noun"
+  },
+  {
+    "id": "die kuh",
+    "word": "die Kuh",
+    "persian": "گاو",
+    "type": "noun"
+  },
+  {
+    "id": "das schaf",
+    "word": "das Schaf",
+    "persian": "گوسفند",
+    "type": "noun"
+  },
+  {
+    "id": "der löwe",
+    "word": "der Löwe",
+    "persian": "شیر",
+    "type": "noun"
+  },
+  {
+    "id": "der vater",
+    "word": "der Vater",
+    "persian": "پدر",
+    "type": "noun"
+  },
+  {
+    "id": "die mutter",
+    "word": "die Mutter",
+    "persian": "مادر",
+    "type": "noun"
+  },
+  {
+    "id": "der sohn",
+    "word": "der Sohn",
+    "persian": "پسر",
+    "type": "noun"
+  },
+  {
+    "id": "die tochter",
+    "word": "die Tochter",
+    "persian": "دختر",
+    "type": "noun"
+  },
+  {
+    "id": "der bruder",
+    "word": "der Bruder",
+    "persian": "برادر",
+    "type": "noun"
+  },
+  {
+    "id": "die schwester",
+    "word": "die Schwester",
+    "persian": "خواهر",
+    "type": "noun"
+  },
+  {
+    "id": "der opa",
+    "word": "der Opa",
+    "persian": "پدربزرگ",
+    "type": "noun"
+  },
+  {
+    "id": "die oma",
+    "word": "die Oma",
+    "persian": "مادربزرگ",
+    "type": "noun"
+  },
+  {
+    "id": "der freund",
+    "word": "der Freund",
+    "persian": "دوست",
+    "type": "noun"
+  },
+  {
+    "id": "die freundin",
+    "word": "die Freundin",
+    "persian": "دوست‌دختر",
+    "type": "noun"
+  },
+  {
+    "id": "das kind",
+    "word": "das Kind",
+    "persian": "کودک",
+    "type": "noun"
+  },
+  {
+    "id": "der mann",
+    "word": "der Mann",
+    "persian": "مرد",
+    "type": "noun"
+  },
+  {
+    "id": "die frau",
+    "word": "die Frau",
+    "persian": "زن",
+    "type": "noun"
+  },
+  {
+    "id": "das baby",
+    "word": "das Baby",
+    "persian": "نوزاد",
+    "type": "noun"
+  },
+  {
+    "id": "die schule",
+    "word": "die Schule",
+    "persian": "مدرسه",
+    "type": "noun"
+  },
+  {
+    "id": "der lehrer",
+    "word": "der Lehrer",
+    "persian": "معلم",
+    "type": "noun"
+  },
+  {
+    "id": "die lehrerin",
+    "word": "die Lehrerin",
+    "persian": "معلم‌زن",
+    "type": "noun"
+  },
+  {
+    "id": "der schüler",
+    "word": "der Schüler",
+    "persian": "دانش‌آموز",
+    "type": "noun"
+  },
+  {
+    "id": "die schülerin",
+    "word": "die Schülerin",
+    "persian": "دانش‌آموز‌زن",
+    "type": "noun"
+  },
+  {
+    "id": "das buch",
+    "word": "das Buch",
+    "persian": "کتاب",
+    "type": "noun"
+  },
+  {
+    "id": "das heft",
+    "word": "das Heft",
+    "persian": "دفتر",
+    "type": "noun"
+  },
+  {
+    "id": "der stift",
+    "word": "der Stift",
+    "persian": "خودکار / مداد",
+    "type": "noun"
+  },
+  {
+    "id": "die tafel",
+    "word": "die Tafel",
+    "persian": "تخته‌سیاه",
+    "type": "noun"
+  },
+  {
+    "id": "die prüfung",
+    "word": "die Prüfung",
+    "persian": "امتحان",
+    "type": "noun"
+  },
+  {
+    "id": "die note",
+    "word": "die Note",
+    "persian": "نمره",
+    "type": "noun"
+  },
+  {
+    "id": "die sprache",
+    "word": "die Sprache",
+    "persian": "زبان",
+    "type": "noun"
+  },
+  {
+    "id": "das wort",
+    "word": "das Wort",
+    "persian": "کلمه",
+    "type": "noun"
+  },
+  {
+    "id": "der satz",
+    "word": "der Satz",
+    "persian": "جمله",
+    "type": "noun"
+  },
+  {
+    "id": "die frage",
+    "word": "die Frage",
+    "persian": "سوال",
+    "type": "noun"
+  },
+  {
+    "id": "die antwort",
+    "word": "die Antwort",
+    "persian": "جواب",
+    "type": "noun"
+  },
+  {
+    "id": "die straße",
+    "word": "die Straße",
+    "persian": "خیابان",
+    "type": "noun"
+  },
+  {
+    "id": "die brücke",
+    "word": "die Brücke",
+    "persian": "پل",
+    "type": "noun"
+  },
+  {
+    "id": "der bahnhof",
+    "word": "der Bahnhof",
+    "persian": "ایستگاه‌قطار",
+    "type": "noun"
+  },
+  {
+    "id": "der zug",
+    "word": "der Zug",
+    "persian": "قطار",
+    "type": "noun"
+  },
+  {
+    "id": "der bus",
+    "word": "der Bus",
+    "persian": "اتوبوس",
+    "type": "noun"
+  },
+  {
+    "id": "das auto",
+    "word": "das Auto",
+    "persian": "ماشین",
+    "type": "noun"
+  },
+  {
+    "id": "das fahrrad",
+    "word": "das Fahrrad",
+    "persian": "دوچرخه",
+    "type": "noun"
+  },
+  {
+    "id": "die ampel",
+    "word": "die Ampel",
+    "persian": "چراغ‌راهنمایی",
+    "type": "noun"
+  },
+  {
+    "id": "das ticket",
+    "word": "das Ticket",
+    "persian": "بلیط",
+    "type": "noun"
+  },
+  {
+    "id": "die reise",
+    "word": "die Reise",
+    "persian": "سفر",
+    "type": "noun"
+  },
+  {
+    "id": "der urlaub",
+    "word": "der Urlaub",
+    "persian": "تعطیلات",
+    "type": "noun"
+  },
+  {
+    "id": "das hotel",
+    "word": "das Hotel",
+    "persian": "هتل",
+    "type": "noun"
+  },
+  {
+    "id": "die koffer",
+    "word": "die Koffer",
+    "persian": "چمدان",
+    "type": "noun"
+  },
+  {
+    "id": "die tasche",
+    "word": "die Tasche",
+    "persian": "کیف",
+    "type": "noun"
+  },
+  {
+    "id": "die uhr",
+    "word": "die Uhr",
+    "persian": "ساعت",
+    "type": "noun"
+  },
+  {
+    "id": "das geld",
+    "word": "das Geld",
+    "persian": "پول",
+    "type": "noun"
+  },
+  {
+    "id": "die münze",
+    "word": "die Münze",
+    "persian": "سکه",
+    "type": "noun"
+  },
+  {
+    "id": "der euro",
+    "word": "der Euro",
+    "persian": "یورو",
+    "type": "noun"
+  },
+  {
+    "id": "die bank",
+    "word": "die Bank",
+    "persian": "بانک",
+    "type": "noun"
+  },
+  {
+    "id": "der arzt",
+    "word": "der Arzt",
+    "persian": "دکتر / پزشک",
+    "type": "noun"
+  },
+  {
+    "id": "die ärztin",
+    "word": "die Ärztin",
+    "persian": "پزشک‌زن",
+    "type": "noun"
+  },
+  {
+    "id": "das krankenhaus",
+    "word": "das Krankenhaus",
+    "persian": "بیمارستان",
+    "type": "noun"
+  },
+  {
+    "id": "die medizin",
+    "word": "die Medizin",
+    "persian": "دارو / پزشکی",
+    "type": "noun"
+  },
+  {
+    "id": "die pille",
+    "word": "die Pille",
+    "persian": "قرص",
+    "type": "noun"
+  },
+  {
+    "id": "der schmerz",
+    "word": "der Schmerz",
+    "persian": "درد",
+    "type": "noun"
+  },
+  {
+    "id": "die krankheit",
+    "word": "die Krankheit",
+    "persian": "بیماری",
+    "type": "noun"
+  },
+  {
+    "id": "die gesundheit",
+    "word": "die Gesundheit",
+    "persian": "سلامتی",
+    "type": "noun"
+  },
+  {
+    "id": "der kopf",
+    "word": "der Kopf",
+    "persian": "سر",
+    "type": "noun"
+  },
+  {
+    "id": "die hand",
+    "word": "die Hand",
+    "persian": "دست",
+    "type": "noun"
+  },
+  {
+    "id": "der arm",
+    "word": "der Arm",
+    "persian": "بازو",
+    "type": "noun"
+  },
+  {
+    "id": "das bein",
+    "word": "das Bein",
+    "persian": "پا",
+    "type": "noun"
+  },
+  {
+    "id": "der fuß",
+    "word": "der Fuß",
+    "persian": "پا (کف)",
+    "type": "noun"
+  },
+  {
+    "id": "das auge",
+    "word": "das Auge",
+    "persian": "چشم",
+    "type": "noun"
+  },
+  {
+    "id": "das ohr",
+    "word": "das Ohr",
+    "persian": "گوش",
+    "type": "noun"
+  },
+  {
+    "id": "der mund",
+    "word": "der Mund",
+    "persian": "دهان",
+    "type": "noun"
+  },
+  {
+    "id": "die nase",
+    "word": "die Nase",
+    "persian": "بینی",
+    "type": "noun"
+  },
+  {
+    "id": "das herz",
+    "word": "das Herz",
+    "persian": "قلب",
+    "type": "noun"
+  },
+  {
+    "id": "der tag",
+    "word": "der Tag",
+    "persian": "روز",
+    "type": "noun"
+  },
+  {
+    "id": "die nacht",
+    "word": "die Nacht",
+    "persian": "شب",
+    "type": "noun"
+  },
+  {
+    "id": "die woche",
+    "word": "die Woche",
+    "persian": "هفته",
+    "type": "noun"
+  },
+  {
+    "id": "der monat",
+    "word": "der Monat",
+    "persian": "ماه",
+    "type": "noun"
+  },
+  {
+    "id": "das jahr",
+    "word": "das Jahr",
+    "persian": "سال",
+    "type": "noun"
+  },
+  {
+    "id": "die stunde",
+    "word": "die Stunde",
+    "persian": "ساعت (زمان)",
+    "type": "noun"
+  },
+  {
+    "id": "die minute",
+    "word": "die Minute",
+    "persian": "دقیقه",
+    "type": "noun"
+  },
+  {
+    "id": "der morgen",
+    "word": "der Morgen",
+    "persian": "صبح",
+    "type": "noun"
+  },
+  {
+    "id": "der abend",
+    "word": "der Abend",
+    "persian": "عصر / شب",
+    "type": "noun"
+  },
+  {
+    "id": "die sonne",
+    "word": "die Sonne",
+    "persian": "خورشید",
+    "type": "noun"
+  },
+  {
+    "id": "der mond",
+    "word": "der Mond",
+    "persian": "ماه (قمر)",
+    "type": "noun"
+  },
+  {
+    "id": "der regen",
+    "word": "der Regen",
+    "persian": "باران",
+    "type": "noun"
+  },
+  {
+    "id": "der schnee",
+    "word": "der Schnee",
+    "persian": "برف",
+    "type": "noun"
+  },
+  {
+    "id": "der wind",
+    "word": "der Wind",
+    "persian": "باد",
+    "type": "noun"
+  },
+  {
+    "id": "das wetter",
+    "word": "das Wetter",
+    "persian": "هوا",
+    "type": "noun"
+  },
+  {
+    "id": "die hitze",
+    "word": "die Hitze",
+    "persian": "گرما",
+    "type": "noun"
+  },
+  {
+    "id": "die kälte",
+    "word": "die Kälte",
+    "persian": "سرما",
+    "type": "noun"
+  },
+  {
+    "id": "das feuer",
+    "word": "das Feuer",
+    "persian": "آتش",
+    "type": "noun"
+  },
+  {
+    "id": "die erde",
+    "word": "die Erde",
+    "persian": "زمین",
+    "type": "noun"
+  },
+  {
+    "id": "der himmel",
+    "word": "der Himmel",
+    "persian": "آسمان",
+    "type": "noun"
+  },
+  {
+    "id": "das land",
+    "word": "das Land",
+    "persian": "کشور / زمین",
+    "type": "noun"
+  },
+  {
+    "id": "die stadt",
+    "word": "die Stadt",
+    "persian": "شهر",
+    "type": "noun"
+  },
+  {
+    "id": "das dorf",
+    "word": "das Dorf",
+    "persian": "روستا",
+    "type": "noun"
+  },
+  {
+    "id": "die welt",
+    "word": "die Welt",
+    "persian": "دنیا",
+    "type": "noun"
+  },
+  {
+    "id": "der markt",
+    "word": "der Markt",
+    "persian": "بازار",
+    "type": "noun"
+  },
+  {
+    "id": "der laden",
+    "word": "der Laden",
+    "persian": "مغازه",
+    "type": "noun"
+  },
+  {
+    "id": "der supermarkt",
+    "word": "der Supermarkt",
+    "persian": "سوپرمارکت",
+    "type": "noun"
+  },
+  {
+    "id": "die bäckerei",
+    "word": "die Bäckerei",
+    "persian": "نانوایی",
+    "type": "noun"
+  },
+  {
+    "id": "die apotheke",
+    "word": "die Apotheke",
+    "persian": "داروخانه",
+    "type": "noun"
+  },
+  {
+    "id": "die post",
+    "word": "die Post",
+    "persian": "پست",
+    "type": "noun"
+  },
+  {
+    "id": "das geschäft",
+    "word": "das Geschäft",
+    "persian": "فروشگاه",
+    "type": "noun"
+  },
+  {
+    "id": "die arbeit",
+    "word": "die Arbeit",
+    "persian": "کار",
+    "type": "noun"
+  },
+  {
+    "id": "der beruf",
+    "word": "der Beruf",
+    "persian": "شغل",
+    "type": "noun"
+  },
+  {
+    "id": "die firma",
+    "word": "die Firma",
+    "persian": "شرکت",
+    "type": "noun"
+  },
+  {
+    "id": "das büro",
+    "word": "das Büro",
+    "persian": "اداره",
+    "type": "noun"
+  },
+  {
+    "id": "der chef",
+    "word": "der Chef",
+    "persian": "رئیس",
+    "type": "noun"
+  },
+  {
+    "id": "die sekretärin",
+    "word": "die Sekretärin",
+    "persian": "منشی",
+    "type": "noun"
+  },
+  {
+    "id": "der computer",
+    "word": "der Computer",
+    "persian": "کامپیوتر",
+    "type": "noun"
+  },
+  {
+    "id": "das handy",
+    "word": "das Handy",
+    "persian": "گوشی",
+    "type": "noun"
+  },
+  {
+    "id": "das internet",
+    "word": "das Internet",
+    "persian": "اینترنت",
+    "type": "noun"
+  },
+  {
+    "id": "die e-mail",
+    "word": "die E-Mail",
+    "persian": "ایمیل",
+    "type": "noun"
+  },
+  {
+    "id": "die nachricht",
+    "word": "die Nachricht",
+    "persian": "پیام",
+    "type": "noun"
+  },
+  {
+    "id": "das telefon",
+    "word": "das Telefon",
+    "persian": "تلفن",
+    "type": "noun"
+  },
+  {
+    "id": "der brief",
+    "word": "der Brief",
+    "persian": "نامه",
+    "type": "noun"
+  },
+  {
+    "id": "das geschenk",
+    "word": "das Geschenk",
+    "persian": "هدیه",
+    "type": "noun"
+  },
+  {
+    "id": "die kerze",
+    "word": "die Kerze",
+    "persian": "شمع",
+    "type": "noun"
+  },
+  {
+    "id": "die party",
+    "word": "die Party",
+    "persian": "مهمانی",
+    "type": "noun"
+  },
+  {
+    "id": "der geburtstag",
+    "word": "der Geburtstag",
+    "persian": "تولد",
+    "type": "noun"
+  },
+  {
+    "id": "die musik",
+    "word": "die Musik",
+    "persian": "موسیقی",
+    "type": "noun"
+  },
+  {
+    "id": "das lied",
+    "word": "das Lied",
+    "persian": "آهنگ",
+    "type": "noun"
+  },
+  {
+    "id": "die farbe",
+    "word": "die Farbe",
+    "persian": "رنگ",
+    "type": "noun"
+  },
+  {
+    "id": "das bild",
+    "word": "das Bild",
+    "persian": "عکس / تصویر",
+    "type": "noun"
+  },
+  {
+    "id": "die kunst",
+    "word": "die Kunst",
+    "persian": "هنر",
+    "type": "noun"
+  },
+  {
+    "id": "der sport",
+    "word": "der Sport",
+    "persian": "ورزش",
+    "type": "noun"
+  },
+  {
+    "id": "der ball",
+    "word": "der Ball",
+    "persian": "توپ",
+    "type": "noun"
+  },
+  {
+    "id": "das spiel",
+    "word": "das Spiel",
+    "persian": "بازی",
+    "type": "noun"
+  },
+  {
+    "id": "das hobby",
+    "word": "das Hobby",
+    "persian": "سرگرمی",
+    "type": "noun"
+  },
+  {
+    "id": "die freizeit",
+    "word": "die Freizeit",
+    "persian": "اوقات فراغت",
+    "type": "noun"
+  },
+  {
+    "id": "der film",
+    "word": "der Film",
+    "persian": "فیلم",
+    "type": "noun"
+  },
+  {
+    "id": "das theater",
+    "word": "das Theater",
+    "persian": "تئاتر",
+    "type": "noun"
+  },
+  {
+    "id": "die bibliothek",
+    "word": "die Bibliothek",
+    "persian": "کتابخانه",
+    "type": "noun"
+  },
+  {
+    "id": "das museum",
+    "word": "das Museum",
+    "persian": "موزه",
+    "type": "noun"
+  },
+  {
+    "id": "der park",
+    "word": "der Park",
+    "persian": "پارک",
+    "type": "noun"
+  },
+  {
+    "id": "der platz",
+    "word": "der Platz",
+    "persian": "میدان / جا",
+    "type": "noun"
+  },
+  {
+    "id": "die gruppe",
+    "word": "die Gruppe",
+    "persian": "گروه",
+    "type": "noun"
+  },
+  {
+    "id": "die seite",
+    "word": "die Seite",
+    "persian": "صفحه / طرف",
+    "type": "noun"
+  },
+  {
+    "id": "der teil",
+    "word": "der Teil",
+    "persian": "بخش",
+    "type": "noun"
+  },
+  {
+    "id": "das ende",
+    "word": "das Ende",
+    "persian": "پایان",
+    "type": "noun"
+  },
+  {
+    "id": "der anfang",
+    "word": "der Anfang",
+    "persian": "شروع",
+    "type": "noun"
+  },
+  {
+    "id": "die mitte",
+    "word": "die Mitte",
+    "persian": "وسط",
+    "type": "noun"
+  },
+  {
+    "id": "der rand",
+    "word": "der Rand",
+    "persian": "لبه",
+    "type": "noun"
+  },
+  {
+    "id": "die ecke",
+    "word": "die Ecke",
+    "persian": "گوشه",
+    "type": "noun"
+  },
+  {
+    "id": "das zimmer",
+    "word": "das Zimmer",
+    "persian": "اتاق",
+    "type": "noun"
+  },
+  {
+    "id": "die küche",
+    "word": "die Küche",
+    "persian": "آشپزخانه",
+    "type": "noun"
+  },
+  {
+    "id": "das bad",
+    "word": "das Bad",
+    "persian": "حمام",
+    "type": "noun"
+  },
+  {
+    "id": "das zentrum",
+    "word": "das Zentrum",
+    "persian": "مرکز",
+    "type": "noun"
+  },
+  {
+    "id": "der norden",
+    "word": "der Norden",
+    "persian": "شمال",
+    "type": "noun"
+  },
+  {
+    "id": "der süden",
+    "word": "der Süden",
+    "persian": "جنوب",
+    "type": "noun"
+  },
+  {
+    "id": "der osten",
+    "word": "der Osten",
+    "persian": "شرق",
+    "type": "noun"
+  },
+  {
+    "id": "der westen",
+    "word": "der Westen",
+    "persian": "غرب",
+    "type": "noun"
+  },
+  {
+    "id": "die nummer",
+    "word": "die Nummer",
+    "persian": "شماره",
+    "type": "noun"
+  },
+  {
+    "id": "der name",
+    "word": "der Name",
+    "persian": "نام",
+    "type": "noun"
+  },
+  {
+    "id": "das alter",
+    "word": "das Alter",
+    "persian": "سن",
+    "type": "noun"
+  },
+  {
+    "id": "die größe",
+    "word": "die Größe",
+    "persian": "اندازه",
+    "type": "noun"
+  },
+  {
+    "id": "die form",
+    "word": "die Form",
+    "persian": "شکل",
+    "type": "noun"
+  },
+  {
+    "id": "die art",
+    "word": "die Art",
+    "persian": "نوع",
+    "type": "noun"
+  },
+  {
+    "id": "der zustand",
+    "word": "der Zustand",
+    "persian": "وضعیت",
+    "type": "noun"
+  },
+  {
+    "id": "der wert",
+    "word": "der Wert",
+    "persian": "ارزش",
+    "type": "noun"
+  },
+  {
+    "id": "der preis",
+    "word": "der Preis",
+    "persian": "قیمت",
+    "type": "noun"
+  },
+  {
+    "id": "die hälfte",
+    "word": "die Hälfte",
+    "persian": "نصف",
+    "type": "noun"
+  },
+  {
+    "id": "die menge",
+    "word": "die Menge",
+    "persian": "مقدار",
+    "type": "noun"
+  },
+  {
+    "id": "die liste",
+    "word": "die Liste",
+    "persian": "لیست",
+    "type": "noun"
+  },
+  {
+    "id": "groß",
+    "word": "groß",
+    "persian": "بزرگ",
+    "type": "adjective"
+  },
+  {
+    "id": "klein",
+    "word": "klein",
+    "persian": "کوچک",
+    "type": "adjective"
+  },
+  {
+    "id": "lang",
+    "word": "lang",
+    "persian": "دراز / طولانی",
+    "type": "adjective"
+  },
+  {
+    "id": "kurz",
+    "word": "kurz",
+    "persian": "کوتاه",
+    "type": "adjective"
+  },
+  {
+    "id": "hoch",
+    "word": "hoch",
+    "persian": "بلند / بالا",
+    "type": "adjective"
+  },
+  {
+    "id": "niedrig",
+    "word": "niedrig",
+    "persian": "پایین",
+    "type": "adjective"
+  },
+  {
+    "id": "breit",
+    "word": "breit",
+    "persian": "پهن",
+    "type": "adjective"
+  },
+  {
+    "id": "schmal",
+    "word": "schmal",
+    "persian": "باریک",
+    "type": "adjective"
+  },
+  {
+    "id": "dick",
+    "word": "dick",
+    "persian": "ضخیم",
+    "type": "adjective"
+  },
+  {
+    "id": "dünn",
+    "word": "dünn",
+    "persian": "نازک",
+    "type": "adjective"
+  },
+  {
+    "id": "schwer",
+    "word": "schwer",
+    "persian": "سنگین",
+    "type": "adjective"
+  },
+  {
+    "id": "leicht",
+    "word": "leicht",
+    "persian": "سبک",
+    "type": "adjective"
+  },
+  {
+    "id": "schnell",
+    "word": "schnell",
+    "persian": "سریع",
+    "type": "adjective"
+  },
+  {
+    "id": "langsam",
+    "word": "langsam",
+    "persian": "آهسته",
+    "type": "adjective"
+  },
+  {
+    "id": "früh",
+    "word": "früh",
+    "persian": "زود / اول",
+    "type": "adjective"
+  },
+  {
+    "id": "spät",
+    "word": "spät",
+    "persian": "دیر",
+    "type": "adjective"
+  },
+  {
+    "id": "gut",
+    "word": "gut",
+    "persian": "خوب",
+    "type": "adjective"
+  },
+  {
+    "id": "schlecht",
+    "word": "schlecht",
+    "persian": "بد",
+    "type": "adjective"
+  },
+  {
+    "id": "teuer",
+    "word": "teuer",
+    "persian": "گران",
+    "type": "adjective"
+  },
+  {
+    "id": "billig",
+    "word": "billig",
+    "persian": "ارزان",
+    "type": "adjective"
+  },
+  {
+    "id": "neu",
+    "word": "neu",
+    "persian": "جدید",
+    "type": "adjective"
+  },
+  {
+    "id": "alt",
+    "word": "alt",
+    "persian": "قدیمی / پیر",
+    "type": "adjective"
+  },
+  {
+    "id": "jung",
+    "word": "jung",
+    "persian": "جوان",
+    "type": "adjective"
+  },
+  {
+    "id": "warm",
+    "word": "warm",
+    "persian": "گرم",
+    "type": "adjective"
+  },
+  {
+    "id": "kalt",
+    "word": "kalt",
+    "persian": "سرد",
+    "type": "adjective"
+  },
+  {
+    "id": "heiß",
+    "word": "heiß",
+    "persian": "داغ",
+    "type": "adjective"
+  },
+  {
+    "id": "kühl",
+    "word": "kühl",
+    "persian": "خنک",
+    "type": "adjective"
+  },
+  {
+    "id": "hell",
+    "word": "hell",
+    "persian": "روشن",
+    "type": "adjective"
+  },
+  {
+    "id": "dunkel",
+    "word": "dunkel",
+    "persian": "تاریک",
+    "type": "adjective"
+  },
+  {
+    "id": "laut",
+    "word": "laut",
+    "persian": "بلند",
+    "type": "adjective"
+  },
+  {
+    "id": "leise",
+    "word": "leise",
+    "persian": "آرام / بی‌صدا",
+    "type": "adjective"
+  },
+  {
+    "id": "sauber",
+    "word": "sauber",
+    "persian": "تمیز",
+    "type": "adjective"
+  },
+  {
+    "id": "schmutzig",
+    "word": "schmutzig",
+    "persian": "کثیف",
+    "type": "adjective"
+  },
+  {
+    "id": "ordentlich",
+    "word": "ordentlich",
+    "persian": "مرتب",
+    "type": "adjective"
+  },
+  {
+    "id": "frisch",
+    "word": "frisch",
+    "persian": "تازه",
+    "type": "adjective"
+  },
+  {
+    "id": "trocken",
+    "word": "trocken",
+    "persian": "خشک",
+    "type": "adjective"
+  },
+  {
+    "id": "nass",
+    "word": "nass",
+    "persian": "خیس",
+    "type": "adjective"
+  },
+  {
+    "id": "feucht",
+    "word": "feucht",
+    "persian": "مرطوب",
+    "type": "adjective"
+  },
+  {
+    "id": "rot",
+    "word": "rot",
+    "persian": "قرمز",
+    "type": "adjective"
+  },
+  {
+    "id": "blau",
+    "word": "blau",
+    "persian": "آبی",
+    "type": "adjective"
+  },
+  {
+    "id": "grün",
+    "word": "grün",
+    "persian": "سبز",
+    "type": "adjective"
+  },
+  {
+    "id": "gelb",
+    "word": "gelb",
+    "persian": "زرد",
+    "type": "adjective"
+  },
+  {
+    "id": "schwarz",
+    "word": "schwarz",
+    "persian": "سیاه",
+    "type": "adjective"
+  },
+  {
+    "id": "weiß",
+    "word": "weiß",
+    "persian": "سفید",
+    "type": "adjective"
+  },
+  {
+    "id": "braun",
+    "word": "braun",
+    "persian": "قهوه‌ای",
+    "type": "adjective"
+  },
+  {
+    "id": "grau",
+    "word": "grau",
+    "persian": "خاکستری",
+    "type": "adjective"
+  },
+  {
+    "id": "bunt",
+    "word": "bunt",
+    "persian": "رنگارنگ",
+    "type": "adjective"
+  },
+  {
+    "id": "hellblau",
+    "word": "hellblau",
+    "persian": "آبی روشن",
+    "type": "adjective"
+  },
+  {
+    "id": "dunkelrot",
+    "word": "dunkelrot",
+    "persian": "قرمز تیره",
+    "type": "adjective"
+  },
+  {
+    "id": "süß",
+    "word": "süß",
+    "persian": "شیرین",
+    "type": "adjective"
+  },
+  {
+    "id": "sauer",
+    "word": "sauer",
+    "persian": "ترش",
+    "type": "adjective"
+  },
+  {
+    "id": "salzig",
+    "word": "salzig",
+    "persian": "شور",
+    "type": "adjective"
+  },
+  {
+    "id": "bitter",
+    "word": "bitter",
+    "persian": "تلخ",
+    "type": "adjective"
+  },
+  {
+    "id": "scharf",
+    "word": "scharf",
+    "persian": "تند",
+    "type": "adjective"
+  },
+  {
+    "id": "mild",
+    "word": "mild",
+    "persian": "ملایم",
+    "type": "adjective"
+  },
+  {
+    "id": "voll",
+    "word": "voll",
+    "persian": "پر",
+    "type": "adjective"
+  },
+  {
+    "id": "leer",
+    "word": "leer",
+    "persian": "خالی",
+    "type": "adjective"
+  },
+  {
+    "id": "stark",
+    "word": "stark",
+    "persian": "قوی",
+    "type": "adjective"
+  },
+  {
+    "id": "schwach",
+    "word": "schwach",
+    "persian": "ضعیف",
+    "type": "adjective"
+  },
+  {
+    "id": "fest",
+    "word": "fest",
+    "persian": "محکم",
+    "type": "adjective"
+  },
+  {
+    "id": "weich",
+    "word": "weich",
+    "persian": "نرم",
+    "type": "adjective"
+  },
+  {
+    "id": "hart",
+    "word": "hart",
+    "persian": "سخت",
+    "type": "adjective"
+  },
+  {
+    "id": "glatt",
+    "word": "glatt",
+    "persian": "صاف",
+    "type": "adjective"
+  },
+  {
+    "id": "rau",
+    "word": "rau",
+    "persian": "زبر",
+    "type": "adjective"
+  },
+  {
+    "id": "eben",
+    "word": "eben",
+    "persian": "هموار",
+    "type": "adjective"
+  },
+  {
+    "id": "rund",
+    "word": "rund",
+    "persian": "گرد",
+    "type": "adjective"
+  },
+  {
+    "id": "spitz",
+    "word": "spitz",
+    "persian": "نوک‌تیز",
+    "type": "adjective"
+  },
+  {
+    "id": "flach",
+    "word": "flach",
+    "persian": "مسطح",
+    "type": "adjective"
+  },
+  {
+    "id": "tief",
+    "word": "tief",
+    "persian": "عمیق",
+    "type": "adjective"
+  },
+  {
+    "id": "steil",
+    "word": "steil",
+    "persian": "تند (شیب)",
+    "type": "adjective"
+  },
+  {
+    "id": "frei",
+    "word": "frei",
+    "persian": "آزاد",
+    "type": "adjective"
+  },
+  {
+    "id": "fertig",
+    "word": "fertig",
+    "persian": "آماده",
+    "type": "adjective"
+  },
+  {
+    "id": "bereit",
+    "word": "bereit",
+    "persian": "آماده",
+    "type": "adjective"
+  },
+  {
+    "id": "müde",
+    "word": "müde",
+    "persian": "خسته",
+    "type": "adjective"
+  },
+  {
+    "id": "wach",
+    "word": "wach",
+    "persian": "بیدار",
+    "type": "adjective"
+  },
+  {
+    "id": "krank",
+    "word": "krank",
+    "persian": "بیمار",
+    "type": "adjective"
+  },
+  {
+    "id": "gesund",
+    "word": "gesund",
+    "persian": "سالم",
+    "type": "adjective"
+  },
+  {
+    "id": "tot",
+    "word": "tot",
+    "persian": "مرده",
+    "type": "adjective"
+  },
+  {
+    "id": "lebendig",
+    "word": "lebendig",
+    "persian": "زنده",
+    "type": "adjective"
+  },
+  {
+    "id": "klug",
+    "word": "klug",
+    "persian": "باهوش",
+    "type": "adjective"
+  },
+  {
+    "id": "dumm",
+    "word": "dumm",
+    "persian": "احمق",
+    "type": "adjective"
+  },
+  {
+    "id": "schlau",
+    "word": "schlau",
+    "persian": "زیرک",
+    "type": "adjective"
+  },
+  {
+    "id": "fleißig",
+    "word": "fleißig",
+    "persian": "سخت‌کوش",
+    "type": "adjective"
+  },
+  {
+    "id": "faul",
+    "word": "faul",
+    "persian": "تنبل",
+    "type": "adjective"
+  },
+  {
+    "id": "mutig",
+    "word": "mutig",
+    "persian": "شجاع",
+    "type": "adjective"
+  },
+  {
+    "id": "feige",
+    "word": "feige",
+    "persian": "ترسو",
+    "type": "adjective"
+  },
+  {
+    "id": "ehrlich",
+    "word": "ehrlich",
+    "persian": "صادق",
+    "type": "adjective"
+  },
+  {
+    "id": "höflich",
+    "word": "höflich",
+    "persian": "مودب",
+    "type": "adjective"
+  },
+  {
+    "id": "freundlich",
+    "word": "freundlich",
+    "persian": "مهربان",
+    "type": "adjective"
+  },
+  {
+    "id": "böse",
+    "word": "böse",
+    "persian": "بدجنس",
+    "type": "adjective"
+  },
+  {
+    "id": "nett",
+    "word": "nett",
+    "persian": "مهربان",
+    "type": "adjective"
+  },
+  {
+    "id": "lieb",
+    "word": "lieb",
+    "persian": "دوست‌داشتنی",
+    "type": "adjective"
+  },
+  {
+    "id": "stolz",
+    "word": "stolz",
+    "persian": "مغرور",
+    "type": "adjective"
+  },
+  {
+    "id": "traurig",
+    "word": "traurig",
+    "persian": "غمگین",
+    "type": "adjective"
+  },
+  {
+    "id": "glücklich",
+    "word": "glücklich",
+    "persian": "خوشحال",
+    "type": "adjective"
+  },
+  {
+    "id": "zufrieden",
+    "word": "zufrieden",
+    "persian": "راضی",
+    "type": "adjective"
+  },
+  {
+    "id": "wichtig",
+    "word": "wichtig",
+    "persian": "مهم",
+    "type": "adjective"
+  },
+  {
+    "id": "unwichtig",
+    "word": "unwichtig",
+    "persian": "بی‌اهمیت",
+    "type": "adjective"
+  },
+  {
+    "id": "interessant",
+    "word": "interessant",
+    "persian": "جالب",
+    "type": "adjective"
+  },
+  {
+    "id": "langweilig",
+    "word": "langweilig",
+    "persian": "خسته‌کننده",
+    "type": "adjective"
+  },
+  {
+    "id": "schön",
+    "word": "schön",
+    "persian": "زیبا",
+    "type": "adjective"
+  },
+  {
+    "id": "hässlich",
+    "word": "hässlich",
+    "persian": "زشت",
+    "type": "adjective"
+  },
+  {
+    "id": "komisch",
+    "word": "komisch",
+    "persian": "خنده‌دار",
+    "type": "adjective"
+  },
+  {
+    "id": "ernst",
+    "word": "ernst",
+    "persian": "جدی",
+    "type": "adjective"
+  },
+  {
+    "id": "ruhig",
+    "word": "ruhig",
+    "persian": "آرام",
+    "type": "adjective"
+  },
+  {
+    "id": "wild",
+    "word": "wild",
+    "persian": "وحشی",
+    "type": "adjective"
+  },
+  {
+    "id": "zahm",
+    "word": "zahm",
+    "persian": "رام",
+    "type": "adjective"
+  },
+  {
+    "id": "pünktlich",
+    "word": "pünktlich",
+    "persian": "سر وقت",
+    "type": "adjective"
+  },
+  {
+    "id": "richtig",
+    "word": "richtig",
+    "persian": "درست",
+    "type": "adjective"
+  },
+  {
+    "id": "falsch",
+    "word": "falsch",
+    "persian": "غلط",
+    "type": "adjective"
+  },
+  {
+    "id": "echt",
+    "word": "echt",
+    "persian": "واقعی",
+    "type": "adjective"
+  },
+  {
+    "id": "sicher",
+    "word": "sicher",
+    "persian": "ایمن",
+    "type": "adjective"
+  },
+  {
+    "id": "gefährlich",
+    "word": "gefährlich",
+    "persian": "خطرناک",
+    "type": "adjective"
+  },
+  {
+    "id": "möglich",
+    "word": "möglich",
+    "persian": "ممکن",
+    "type": "adjective"
+  },
+  {
+    "id": "unmöglich",
+    "word": "unmöglich",
+    "persian": "غیرممکن",
+    "type": "adjective"
+  },
+  {
+    "id": "notwendig",
+    "word": "notwendig",
+    "persian": "ضروری",
+    "type": "adjective"
+  },
+  {
+    "id": "erlaubt",
+    "word": "erlaubt",
+    "persian": "مجاز",
+    "type": "adjective"
+  },
+  {
+    "id": "verboten",
+    "word": "verboten",
+    "persian": "ممنوع",
+    "type": "adjective"
+  },
+  {
+    "id": "offen",
+    "word": "offen",
+    "persian": "باز",
+    "type": "adjective"
+  },
+  {
+    "id": "zu",
+    "word": "zu",
+    "persian": "بسته",
+    "type": "adjective"
+  },
+  {
+    "id": "nah",
+    "word": "nah",
+    "persian": "نزدیک",
+    "type": "adjective"
+  },
+  {
+    "id": "fern",
+    "word": "fern",
+    "persian": "دور",
+    "type": "adjective"
+  },
+  {
+    "id": "verschieden",
+    "word": "verschieden",
+    "persian": "متفاوت",
+    "type": "adjective"
+  },
+  {
+    "id": "gleich",
+    "word": "gleich",
+    "persian": "یکسان",
+    "type": "adjective"
+  },
+  {
+    "id": "anders",
+    "word": "anders",
+    "persian": "متفاوت",
+    "type": "adjective"
+  },
+  {
+    "id": "selten",
+    "word": "selten",
+    "persian": "کمیاب",
+    "type": "adjective"
+  },
+  {
+    "id": "häufig",
+    "word": "häufig",
+    "persian": "مکرر",
+    "type": "adjective"
+  },
+  {
+    "id": "oft",
+    "word": "oft",
+    "persian": "زیاد",
+    "type": "adjective"
+  },
+  {
+    "id": "manchmal",
+    "word": "manchmal",
+    "persian": "گاهی",
+    "type": "adjective"
+  },
+  {
+    "id": "immer",
+    "word": "immer",
+    "persian": "همیشه",
+    "type": "adjective"
+  },
+  {
+    "id": "nie",
+    "word": "nie",
+    "persian": "هرگز",
+    "type": "adjective"
+  },
+  {
+    "id": "genug",
+    "word": "genug",
+    "persian": "کافی",
+    "type": "adjective"
+  },
+  {
+    "id": "zu viel",
+    "word": "zu viel",
+    "persian": "زیادی",
+    "type": "adjective"
+  },
+  {
+    "id": "zu wenig",
+    "word": "zu wenig",
+    "persian": "خیلی کم",
+    "type": "adjective"
+  }
+]

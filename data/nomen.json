@@ -1,134 +1,50 @@
 [
   {
-    "id": "wohnung",
+    "id": "abgas",
     "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "آپارتمان",
-    "example": "Nach langer Suche haben sie endlich eine bezahlbare Wohnung im Zentrum gefunden.",
+    "topic": "umwelt",
+    "persian": "گاز آلاینده خروجی",
+    "example": "Die Abgase der alten Fabrik belasten die Luft in der Umgebung.",
     "noun": {
-      "artikel": "die",
-      "singular": "Wohnung",
-      "plural": "Wohnungen"
+      "artikel": "das",
+      "singular": "Abgas",
+      "plural": "Abgase"
     }
   },
   {
-    "id": "miete",
+    "id": "abschluss",
     "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "اجاره‌بها",
-    "example": "Die Miete steigt in dieser Stadt seit Jahren kontinuierlich an.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Miete",
-      "plural": "Mieten"
-    }
-  },
-  {
-    "id": "vermieter",
-    "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "موجر",
-    "example": "Der Vermieter verlangte vor dem Einzug eine Kaution von zwei Monatsmieten.",
+    "topic": "bildung",
+    "persian": "مدرک تحصیلی",
+    "example": "Mit ihrem Abschluss in Biologie fand sie schnell eine Stelle.",
     "noun": {
       "artikel": "der",
-      "singular": "Vermieter",
-      "plural": "Vermieter"
+      "singular": "Abschluss",
+      "plural": "Abschlüsse"
     }
   },
   {
-    "id": "nachbarschaft",
+    "id": "anschlussflug",
     "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "همسایگی",
-    "example": "In dieser Nachbarschaft kennt fast jeder jeden.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Nachbarschaft",
-      "plural": "Nachbarschaften"
-    }
-  },
-  {
-    "id": "umzug",
-    "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "اسباب‌کشی",
-    "example": "Der Umzug in die neue Wohnung dauerte den ganzen Samstag.",
+    "topic": "reisen",
+    "persian": "پرواز ارتباطی",
+    "example": "Wegen der Verspätung verpasste sie ihren Anschlussflug nach Wien.",
     "noun": {
       "artikel": "der",
-      "singular": "Umzug",
-      "plural": "Umzüge"
+      "singular": "Anschlussflug",
+      "plural": "Anschlussflüge"
     }
   },
   {
-    "id": "renovierung",
+    "id": "anwendung",
     "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "بازسازی",
-    "example": "Wegen der Renovierung konnten wir die Küche zwei Wochen lang nicht benutzen.",
+    "topic": "technik",
+    "persian": "کاربرد / برنامه",
+    "example": "Diese Anwendung wird inzwischen von Millionen Menschen täglich genutzt.",
     "noun": {
       "artikel": "die",
-      "singular": "Renovierung",
-      "plural": "Renovierungen"
-    }
-  },
-  {
-    "id": "mietvertrag",
-    "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "قرارداد اجاره",
-    "example": "Bevor du unterschreibst, solltest du den Mietvertrag genau durchlesen.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Mietvertrag",
-      "plural": "Mietverträge"
-    }
-  },
-  {
-    "id": "wohngemeinschaft",
-    "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "خانه اشتراکی",
-    "example": "Er lebt seit dem Studium in einer Wohngemeinschaft mit drei anderen Studenten.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Wohngemeinschaft",
-      "plural": "Wohngemeinschaften"
-    }
-  },
-  {
-    "id": "balkon",
-    "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "بالکن",
-    "example": "Im Sommer frühstücken wir am liebsten auf dem Balkon.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Balkon",
-      "plural": "Balkone"
-    }
-  },
-  {
-    "id": "heizung",
-    "wordType": "noun",
-    "topic": "wohnen",
-    "persian": "سیستم گرمایش",
-    "example": "Die Heizung fiel mitten im Winter plötzlich aus.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Heizung",
-      "plural": "Heizungen"
-    }
-  },
-  {
-    "id": "bewerbung",
-    "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "درخواست شغل",
-    "example": "Sie hat ihre Bewerbung sorgfältig auf die Stelle zugeschnitten.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Bewerbung",
-      "plural": "Bewerbungen"
+      "singular": "Anwendung",
+      "plural": "Anwendungen"
     }
   },
   {
@@ -156,87 +72,27 @@
     }
   },
   {
-    "id": "gehalt",
+    "id": "arbeitsmarkt",
     "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "حقوق",
-    "example": "Nach der Beförderung wurde ihr Gehalt deutlich erhöht.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Gehalt",
-      "plural": "Gehälter"
-    }
-  },
-  {
-    "id": "kuendigung",
-    "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "اخراج / استعفا",
-    "example": "Die Kündigung kam für ihn völlig überraschend.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Kündigung",
-      "plural": "Kündigungen"
-    }
-  },
-  {
-    "id": "vorstellungsgespraech",
-    "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "مصاحبه شغلی",
-    "example": "Vor dem Vorstellungsgespräch war sie sehr nervös.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Vorstellungsgespräch",
-      "plural": "Vorstellungsgespräche"
-    }
-  },
-  {
-    "id": "kollege",
-    "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "همکار",
-    "example": "Ein Kollege hat mir bei dem Problem sofort geholfen.",
+    "topic": "wirtschaft",
+    "persian": "بازار کار",
+    "example": "Der Arbeitsmarkt in dieser Branche erholt sich nur langsam.",
     "noun": {
       "artikel": "der",
-      "singular": "Kollege",
-      "plural": "Kollegen"
+      "singular": "Arbeitsmarkt",
+      "plural": "Arbeitsmärkte"
     }
   },
   {
-    "id": "teamarbeit",
+    "id": "artenvielfalt",
     "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "کار گروهی",
-    "example": "In diesem Projekt kommt es besonders auf gute Teamarbeit an.",
+    "topic": "umwelt",
+    "persian": "تنوع زیستی",
+    "example": "Die Abholzung der Wälder bedroht die Artenvielfalt in der Region.",
     "noun": {
       "artikel": "die",
-      "singular": "Teamarbeit",
+      "singular": "Artenvielfalt",
       "plural": null
-    }
-  },
-  {
-    "id": "ueberstunde",
-    "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "اضافه‌کاری",
-    "example": "Wegen des Projekts musste er diese Woche viele Überstunden machen.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Überstunde",
-      "plural": "Überstunden"
-    }
-  },
-  {
-    "id": "karriere",
-    "wordType": "noun",
-    "topic": "arbeit",
-    "persian": "مسیر شغلی",
-    "example": "Für ihre Karriere ist sie bereit, ins Ausland zu ziehen.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Karriere",
-      "plural": "Karrieren"
     }
   },
   {
@@ -252,123 +108,15 @@
     }
   },
   {
-    "id": "pruefung",
+    "id": "balkon",
     "wordType": "noun",
-    "topic": "bildung",
-    "persian": "امتحان",
-    "example": "Die mündliche Prüfung fand am letzten Tag des Semesters statt.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Prüfung",
-      "plural": "Prüfungen"
-    }
-  },
-  {
-    "id": "zeugnis",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "کارنامه",
-    "example": "Mit diesem Zeugnis kann sie sich an fast jeder Universität bewerben.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Zeugnis",
-      "plural": "Zeugnisse"
-    }
-  },
-  {
-    "id": "studiengang",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "رشته تحصیلی",
-    "example": "Der Studiengang wurde vor zwei Jahren komplett neu strukturiert.",
+    "topic": "wohnen",
+    "persian": "بالکن",
+    "example": "Im Sommer frühstücken wir am liebsten auf dem Balkon.",
     "noun": {
       "artikel": "der",
-      "singular": "Studiengang",
-      "plural": "Studiengänge"
-    }
-  },
-  {
-    "id": "vorlesung",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "کلاس دانشگاهی",
-    "example": "Die Vorlesung über Wirtschaftspolitik war überraschend gut besucht.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Vorlesung",
-      "plural": "Vorlesungen"
-    }
-  },
-  {
-    "id": "hausaufgabe",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "تکلیف",
-    "example": "Die Kinder machen ihre Hausaufgaben normalerweise direkt nach der Schule.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Hausaufgabe",
-      "plural": "Hausaufgaben"
-    }
-  },
-  {
-    "id": "stipendium",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "بورس تحصیلی",
-    "example": "Ohne das Stipendium hätte sie sich das Auslandssemester nicht leisten können.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Stipendium",
-      "plural": "Stipendien"
-    }
-  },
-  {
-    "id": "lehrplan",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "برنامه درسی",
-    "example": "Der neue Lehrplan legt mehr Wert auf digitale Kompetenzen.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Lehrplan",
-      "plural": "Lehrpläne"
-    }
-  },
-  {
-    "id": "fortbildung",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "آموزش تکمیلی",
-    "example": "Die Firma bietet ihren Angestellten regelmäßig kostenlose Fortbildungen an.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Fortbildung",
-      "plural": "Fortbildungen"
-    }
-  },
-  {
-    "id": "abschluss",
-    "wordType": "noun",
-    "topic": "bildung",
-    "persian": "مدرک تحصیلی",
-    "example": "Mit ihrem Abschluss in Biologie fand sie schnell eine Stelle.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Abschluss",
-      "plural": "Abschlüsse"
-    }
-  },
-  {
-    "id": "krankenkasse",
-    "wordType": "noun",
-    "topic": "gesundheit",
-    "persian": "بیمه درمانی",
-    "example": "Die Krankenkasse übernimmt die Kosten für die Behandlung nur teilweise.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Krankenkasse",
-      "plural": "Krankenkassen"
+      "singular": "Balkon",
+      "plural": "Balkone"
     }
   },
   {
@@ -384,27 +132,2726 @@
     }
   },
   {
-    "id": "impfung",
+    "id": "beschwerde",
     "wordType": "noun",
     "topic": "gesundheit",
-    "persian": "واکسیناسیون",
-    "example": "Vor der Reise ließ sie sich noch eine Impfung geben.",
+    "persian": "شکایت جسمی",
+    "example": "Er ging wegen anhaltender Beschwerden im Rücken zum Arzt.",
     "noun": {
       "artikel": "die",
-      "singular": "Impfung",
-      "plural": "Impfungen"
+      "singular": "Beschwerde",
+      "plural": "Beschwerden"
     }
   },
   {
-    "id": "facharzt",
+    "id": "bewerbung",
     "wordType": "noun",
-    "topic": "gesundheit",
-    "persian": "پزشک متخصص",
-    "example": "Der Hausarzt überwies ihn zu einem Facharzt für Orthopädie.",
+    "topic": "arbeit",
+    "persian": "درخواست شغل",
+    "example": "Sie hat ihre Bewerbung sorgfältig auf die Stelle zugeschnitten.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Bewerbung",
+      "plural": "Bewerbungen"
+    }
+  },
+  {
+    "id": "bildschirm",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "صفحه نمایش",
+    "example": "Der Bildschirm ihres Laptops ging plötzlich schwarz.",
     "noun": {
       "artikel": "der",
-      "singular": "Facharzt",
-      "plural": "Fachärzte"
+      "singular": "Bildschirm",
+      "plural": "Bildschirme"
+    }
+  },
+  {
+    "id": "das alter",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "سن",
+    "example": "Das Alter wird geschätzt.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Alter",
+      "plural": "die Alter"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das auge",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "چشم",
+    "example": "Das Auge ist braun.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Auge",
+      "plural": "die Augen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das auto",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "ماشین",
+    "example": "Das Auto ist schnell und neu.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Auto",
+      "plural": "die Autos"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das baby",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "نوزاد",
+    "example": "Das Baby schläft im Kinderwagen.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Baby",
+      "plural": "die Babys"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das bad",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "حمام",
+    "example": "Das Bad ist oben im Haus.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Bad",
+      "plural": "die Bäder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das bein",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "پا",
+    "example": "Das Bein tut beim Laufen weh.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Bein",
+      "plural": "die Beine"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das bett",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "تخت",
+    "example": "Das Bett ist bequem und warm.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Bett",
+      "plural": "die Betten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das bild",
+    "wordType": "noun",
+    "topic": "kunst",
+    "persian": "عکس / تصویر",
+    "example": "Das Bild hängt im Wohnzimmer.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Bild",
+      "plural": "die Bilder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das brot",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "نان",
+    "example": "Das Brot ist noch warm vom Ofen.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Brot",
+      "plural": "die Brote"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das buch",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "کتاب",
+    "example": "Das Buch ist spannend.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Buch",
+      "plural": "die Bücher"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das büro",
+    "wordType": "noun",
+    "topic": "beruf",
+    "persian": "اداره",
+    "example": "Das Büro ist im zweiten Stock.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Büro",
+      "plural": "die Büros"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das dach",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "سقف",
+    "example": "Das Dach schützt vor Regen.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Dach",
+      "plural": "die Dächer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das dorf",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "روستا",
+    "example": "Das Dorf liegt zwischen den Bergen.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Dorf",
+      "plural": "die Dörfer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das ei",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "تخم‌مرغ",
+    "example": "Frühstückst du ein Ei?",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Ei",
+      "plural": "die Eier"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das ende",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "پایان",
+    "example": "Das Ende des Films war überraschend.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Ende",
+      "plural": "die Enden"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das fahrrad",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "دوچرخه",
+    "example": "Das Fahrrad steht im Keller.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Fahrrad",
+      "plural": "die Fahrräder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das fenster",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "پنجره",
+    "example": "Öffne das Fenster für frische Luft.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Fenster",
+      "plural": "die Fenster"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das feuer",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "آتش",
+    "example": "Das Feuer brennt im Kamin.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Feuer",
+      "plural": "die Feuer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das fleisch",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "گوشت",
+    "example": "Das Fleisch wird heute gebraten.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Fleisch",
+      "plural": "die Fleischsorten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das geld",
+    "wordType": "noun",
+    "topic": "geld",
+    "persian": "پول",
+    "example": "Das Geld reicht für den Einkauf.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Geld",
+      "plural": "die Gelder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das geschenk",
+    "wordType": "noun",
+    "topic": "fest",
+    "persian": "هدیه",
+    "example": "Das Geschenk freut das Kind.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Geschenk",
+      "plural": "die Geschenke"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das geschäft",
+    "wordType": "noun",
+    "topic": "einkaufen",
+    "persian": "فروشگاه",
+    "example": "Das Geschäft verkauft Kleider.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Geschäft",
+      "plural": "die Geschäfte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das gras",
+    "wordType": "noun",
+    "topic": "natur",
+    "persian": "چمن",
+    "example": "Das Gras ist nach dem Regen grün.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Gras",
+      "plural": "die Gräser"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das handy",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "گوشی",
+    "example": "Das Handy klingelt laut.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Handy",
+      "plural": "die Handys"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das heft",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "دفتر",
+    "example": "Ich schreibe ins Heft.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Heft",
+      "plural": "die Hefte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das herz",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "قلب",
+    "example": "Das Herz schlägt schnell.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Herz",
+      "plural": "die Herzen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das hobby",
+    "wordType": "noun",
+    "topic": "freizeit",
+    "persian": "سرگرمی",
+    "example": "Mein Hobby ist Fotografie.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Hobby",
+      "plural": "die Hobbys"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das hotel",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "هتل",
+    "example": "Das Hotel liegt am Meer.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Hotel",
+      "plural": "die Hotels"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das internet",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "اینترنت",
+    "example": "Das Internet funktioniert nicht.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Internet",
+      "plural": "die Internet"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das jahr",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "سال",
+    "example": "Das Jahr geht schnell vorbei.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Jahr",
+      "plural": "die Jahre"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das kind",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "کودک",
+    "example": "Das Kind spielt im Park.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Kind",
+      "plural": "die Kinder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das krankenhaus",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "بیمارستان",
+    "example": "Das Krankenhaus ist groß.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Krankenhaus",
+      "plural": "die Krankenhäuser"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das land",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "کشور / زمین",
+    "example": "Das Land ist friedlich und grün.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Land",
+      "plural": "die Länder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das lied",
+    "wordType": "noun",
+    "topic": "kunst",
+    "persian": "آهنگ",
+    "example": "Das Lied gefällt mir sehr.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Lied",
+      "plural": "die Lieder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das museum",
+    "wordType": "noun",
+    "topic": "kunst",
+    "persian": "موزه",
+    "example": "Das Museum zeigt alte Kunst.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Museum",
+      "plural": "die Museen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das ohr",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "گوش",
+    "example": "Das Ohr hört gut.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Ohr",
+      "plural": "die Ohren"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das pferd",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "اسب",
+    "example": "Das Pferd läuft schnell über die Wiese.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Pferd",
+      "plural": "die Pferde"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das regal",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "قفسه",
+    "example": "Das Regal ist voll mit Büchern.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Regal",
+      "plural": "die Regale"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das schaf",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "گوسفند",
+    "example": "Das Schaf hat weiche Wolle.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Schaf",
+      "plural": "die Schafe"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das sofa",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "مبل",
+    "example": "Wir sitzen abends auf dem Sofa.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Sofa",
+      "plural": "die Sofas"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das spiel",
+    "wordType": "noun",
+    "topic": "freizeit",
+    "persian": "بازی",
+    "example": "Das Spiel macht den Kindern Spaß.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Spiel",
+      "plural": "die Spiele"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das telefon",
+    "wordType": "noun",
+    "topic": "kommunikation",
+    "persian": "تلفن",
+    "example": "Das Telefon läutet im Flur.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Telefon",
+      "plural": "die Telefone"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das theater",
+    "wordType": "noun",
+    "topic": "kunst",
+    "persian": "تئاتر",
+    "example": "Das Theaterstück war lustig.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Theater",
+      "plural": "die Theater"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das ticket",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "بلیط",
+    "example": "Das Ticket gilt für heute.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Ticket",
+      "plural": "die Tickets"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das wasser",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "آب",
+    "example": "Das Wasser ist kalt und klar.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Wasser",
+      "plural": "die Wasser"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das wetter",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "هوا",
+    "example": "Das Wetter ist heute mild.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Wetter",
+      "plural": "die Wetter"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das wort",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "کلمه",
+    "example": "Das Wort bedeutet 'Haus'.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Wort",
+      "plural": "die Wörter"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das zentrum",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "مرکز",
+    "example": "Das Zentrum der Stadt ist belebt.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Zentrum",
+      "plural": "die Zentren"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "das zimmer",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "اتاق",
+    "example": "Das Zimmer ist hell und warm.",
+    "noun": {
+      "artikel": "das",
+      "singular": "das Zimmer",
+      "plural": "die Zimmer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "datenschutz",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "حفاظت از داده‌ها",
+    "example": "Beim Datenschutz gelten in Europa besonders strenge Regeln.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Datenschutz",
+      "plural": null
+    }
+  },
+  {
+    "id": "der abend",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "عصر / شب",
+    "example": "Der Abend ist ruhig.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Abend",
+      "plural": "die Abende"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der anfang",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "شروع",
+    "example": "Der Anfang ist immer schwer.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Anfang",
+      "plural": "die Anfänge"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der apfel",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "سیب",
+    "example": "Der Apfel schmeckt süß und frisch.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Apfel",
+      "plural": "die Äpfel"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der arm",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "بازو",
+    "example": "Der Arm ist gebrochen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Arm",
+      "plural": "die Arme"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der arzt",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "دکتر / پزشک",
+    "example": "Der Arzt untersucht den Patienten.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Arzt",
+      "plural": "die Ärzte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der bahnhof",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "ایستگاه‌قطار",
+    "example": "Der Bahnhof ist ganz in der Nähe.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Bahnhof",
+      "plural": "die Bahnhöfe"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der ball",
+    "wordType": "noun",
+    "topic": "sport",
+    "persian": "توپ",
+    "example": "Der Ball rollt über den Rasen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Ball",
+      "plural": "die Bälle"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der baum",
+    "wordType": "noun",
+    "topic": "natur",
+    "persian": "درخت",
+    "example": "Der Baum gibt im Sommer Schatten.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Baum",
+      "plural": "die Bäume"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der beruf",
+    "wordType": "noun",
+    "topic": "beruf",
+    "persian": "شغل",
+    "example": "Der Beruf des Vaters ist Lehrer.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Beruf",
+      "plural": "die Berufe"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der boden",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "کف / زمین",
+    "example": "Der Boden ist aus Holz.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Boden",
+      "plural": "die Böden"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der brief",
+    "wordType": "noun",
+    "topic": "kommunikation",
+    "persian": "نامه",
+    "example": "Der Brief kommt aus der Heimat.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Brief",
+      "plural": "die Briefe"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der bruder",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "برادر",
+    "example": "Mein Bruder wohnt in Berlin.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Bruder",
+      "plural": "die Brüder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der bus",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "اتوبوس",
+    "example": "Der Bus kommt pünktlich.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Bus",
+      "plural": "die Busse"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der chef",
+    "wordType": "noun",
+    "topic": "beruf",
+    "persian": "رئیس",
+    "example": "Der Chef plant die Sitzung.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Chef",
+      "plural": "die Chefs"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der computer",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "کامپیوتر",
+    "example": "Der Computer ist neu und schnell.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Computer",
+      "plural": "die Computer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der euro",
+    "wordType": "noun",
+    "topic": "geld",
+    "persian": "یورو",
+    "example": "Ein Brot kostet zwei Euro.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Euro",
+      "plural": "die Euro"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der film",
+    "wordType": "noun",
+    "topic": "freizeit",
+    "persian": "فیلم",
+    "example": "Der Film ist spannend und lang.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Film",
+      "plural": "die Filme"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der fisch",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "ماهی",
+    "example": "Der Fisch kommt frisch vom Markt.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Fisch",
+      "plural": "die Fische"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der freund",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "دوست",
+    "example": "Mein Freund kommt aus Iran.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Freund",
+      "plural": "die Freunde"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der fuß",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "پا (کف)",
+    "example": "Der Fuß ist im Schuh eng.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Fuß",
+      "plural": "die Füße"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der garten",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "باغ",
+    "example": "Im Garten blühen die Rosen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Garten",
+      "plural": "die Gärten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der geburtstag",
+    "wordType": "noun",
+    "topic": "fest",
+    "persian": "تولد",
+    "example": "Der Geburtstag ist nächste Woche.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Geburtstag",
+      "plural": "die Geburtstage"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der himmel",
+    "wordType": "noun",
+    "topic": "natur",
+    "persian": "آسمان",
+    "example": "Der Himmel ist blau.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Himmel",
+      "plural": "die Himmel"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der hund",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "سگ",
+    "example": "Der Hund bellt laut am Tor.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Hund",
+      "plural": "die Hunde"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der kaffee",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "قهوه",
+    "example": "Der Kaffee duftet sehr gut.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Kaffee",
+      "plural": "die Kaffees"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der kopf",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "سر",
+    "example": "Der Kopf tut mir weh.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Kopf",
+      "plural": "die Köpfe"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der käse",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "پنیر",
+    "example": "Der Käse schmeckt würzig.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Käse",
+      "plural": "die Käse"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der laden",
+    "wordType": "noun",
+    "topic": "einkaufen",
+    "persian": "مغازه",
+    "example": "Der Laden schließt um acht.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Laden",
+      "plural": "die Läden"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der lehrer",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "معلم",
+    "example": "Der Lehrer erklärt die Aufgabe.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Lehrer",
+      "plural": "die Lehrer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der löwe",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "شیر",
+    "example": "Der Löwe ist ein starkes Tier.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Löwe",
+      "plural": "die Löwen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der mann",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "مرد",
+    "example": "Der Mann liest die Zeitung.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Mann",
+      "plural": "die Männer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der markt",
+    "wordType": "noun",
+    "topic": "einkaufen",
+    "persian": "بازار",
+    "example": "Der Markt ist am Samstag offen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Markt",
+      "plural": "die Märkte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der monat",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "ماه",
+    "example": "Der Monat März ist kurz.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Monat",
+      "plural": "die Monate"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der mond",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "ماه (قمر)",
+    "example": "Der Mond leuchtet in der Nacht.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Mond",
+      "plural": "die Monde"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der morgen",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "صبح",
+    "example": "Der Morgen ist frisch und kühl.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Morgen",
+      "plural": "die Morgen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der mund",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "دهان",
+    "example": "Der Mund lächelt freundlich.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Mund",
+      "plural": "die Münder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der name",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "نام",
+    "example": "Der Name des Hundes ist Bello.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Name",
+      "plural": "die Namen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der norden",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "شمال",
+    "example": "Der Norden ist kalt im Winter.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Norden",
+      "plural": "die Norden"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der opa",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "پدربزرگ",
+    "example": "Der Opa erzählt alte Geschichten.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Opa",
+      "plural": "die Opas"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der osten",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "شرق",
+    "example": "Der Osten liegt rechts der Karte.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Osten",
+      "plural": "die Osten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der park",
+    "wordType": "noun",
+    "topic": "freizeit",
+    "persian": "پارک",
+    "example": "Der Park ist grün und sauber.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Park",
+      "plural": "die Parks"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der platz",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "میدان / جا",
+    "example": "Der Platz vor dem Rathaus ist groß.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Platz",
+      "plural": "die Plätze"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der preis",
+    "wordType": "noun",
+    "topic": "geld",
+    "persian": "قیمت",
+    "example": "Der Preis ist sehr hoch.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Preis",
+      "plural": "die Preise"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der rand",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "لبه",
+    "example": "Der Rand des Tellers ist bunt.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Rand",
+      "plural": "die Ränder"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der regen",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "باران",
+    "example": "Der Regen fällt auf das Dach.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Regen",
+      "plural": "die Regen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der reis",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "برنج",
+    "example": "Reis schmeckt gut zu Gemüse.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Reis",
+      "plural": "die Reis"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der saft",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "آبمیوه",
+    "example": "Der Orangensaft ist frisch gepresst.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Saft",
+      "plural": "die Säfte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der salat",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "سالاد",
+    "example": "Zum Mittagessen gibt es Salat.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Salat",
+      "plural": "die Salate"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der satz",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "جمله",
+    "example": "Der Satz ist grammatisch richtig.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Satz",
+      "plural": "die Sätze"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der schmerz",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "درد",
+    "example": "Der Schmerz im Knie wird besser.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Schmerz",
+      "plural": "die Schmerzen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der schnee",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "برف",
+    "example": "Der Schnee liegt weiß auf dem Boden.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Schnee",
+      "plural": "die Schnee"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der schrank",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "کمد",
+    "example": "Im Schrank hängen die Kleider.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Schrank",
+      "plural": "die Schränke"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der schüler",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "دانش‌آموز",
+    "example": "Der Schüler schreibt einen Test.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Schüler",
+      "plural": "die Schüler"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der sohn",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "پسر",
+    "example": "Der Sohn hilft im Garten.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Sohn",
+      "plural": "die Söhne"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der spiegel",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "آینه",
+    "example": "Der Spiegel hängt im Flur.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Spiegel",
+      "plural": "die Spiegel"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der sport",
+    "wordType": "noun",
+    "topic": "sport",
+    "persian": "ورزش",
+    "example": "Der Sport hält den Körper fit.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Sport",
+      "plural": "die Sportarten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der stift",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "خودکار / مداد",
+    "example": "Der Stift schreibt nicht mehr.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Stift",
+      "plural": "die Stifte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der stuhl",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "صندلی",
+    "example": "Setz dich auf den Stuhl.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Stuhl",
+      "plural": "die Stühle"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der supermarkt",
+    "wordType": "noun",
+    "topic": "einkaufen",
+    "persian": "سوپرمارکت",
+    "example": "Der Supermarkt hat alles.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Supermarkt",
+      "plural": "die Supermärkte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der süden",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "جنوب",
+    "example": "Der Süden ist sonnig und warm.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Süden",
+      "plural": "die Süden"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der tag",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "روز",
+    "example": "Der Tag war lang und schön.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Tag",
+      "plural": "die Tage"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der tee",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "چای",
+    "example": "Trinkst du Tee mit Zucker?",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Tee",
+      "plural": "die Tees"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der teil",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "بخش",
+    "example": "Der Teil der Aufgabe ist schwer.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Teil",
+      "plural": "die Teile"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der tisch",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "میز",
+    "example": "Der Tisch steht in der Mitte.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Tisch",
+      "plural": "die Tische"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der urlaub",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "تعطیلات",
+    "example": "Der Urlaub war wunderschön.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Urlaub",
+      "plural": "die Urlaube"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der vater",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "پدر",
+    "example": "Mein Vater arbeitet als Lehrer.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Vater",
+      "plural": "die Väter"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der vogel",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "پرنده",
+    "example": "Der Vogel singt am Morgen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Vogel",
+      "plural": "die Vögel"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der wert",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "ارزش",
+    "example": "Der Wert des Rings ist hoch.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Wert",
+      "plural": "die Werte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der westen",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "غرب",
+    "example": "Der Westen ist abends rot.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Westen",
+      "plural": "die Westen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der wind",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "باد",
+    "example": "Der Wind weht durch die Bäume.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Wind",
+      "plural": "die Winde"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der zug",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "قطار",
+    "example": "Der Zug fährt um 9 Uhr ab.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Zug",
+      "plural": "die Züge"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "der zustand",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "وضعیت",
+    "example": "Der Zustand der Wohnung ist gut.",
+    "noun": {
+      "artikel": "der",
+      "singular": "der Zustand",
+      "plural": "die Zustände"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die ampel",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "چراغ‌راهنمایی",
+    "example": "Die Ampel ist grün, wir gehen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Ampel",
+      "plural": "die Ampeln"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die antwort",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "جواب",
+    "example": "Die Antwort war korrekt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Antwort",
+      "plural": "die Antworten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die apotheke",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "داروخانه",
+    "example": "Die Apotheke ist neben dem Arzt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Apotheke",
+      "plural": "die Apotheken"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die arbeit",
+    "wordType": "noun",
+    "topic": "beruf",
+    "persian": "کار",
+    "example": "Die Arbeit macht mir Spaß.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Arbeit",
+      "plural": "die Arbeiten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die art",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "نوع",
+    "example": "Die Art des Autos ist neu.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Art",
+      "plural": "die Arten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die banane",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "موز",
+    "example": "Ich esse jede Woche eine Banane.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Banane",
+      "plural": "die Bananen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die bank",
+    "wordType": "noun",
+    "topic": "geld",
+    "persian": "بانک",
+    "example": "Die Bank öffnet um neun.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Bank",
+      "plural": "die Banken"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die bibliothek",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "کتابخانه",
+    "example": "Die Bibliothek ist leise.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Bibliothek",
+      "plural": "die Bibliotheken"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die blume",
+    "wordType": "noun",
+    "topic": "natur",
+    "persian": "گل",
+    "example": "Die Blume duftet im Zimmer.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Blume",
+      "plural": "die Blumen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die brücke",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "پل",
+    "example": "Die Brücke führt über den Fluss.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Brücke",
+      "plural": "die Brücken"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die butter",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "کره",
+    "example": "Die Butter liegt im Kühlschrank.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Butter",
+      "plural": "die Butter"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die bäckerei",
+    "wordType": "noun",
+    "topic": "einkaufen",
+    "persian": "نانوایی",
+    "example": "Die Bäckerei duftet nach Brot.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Bäckerei",
+      "plural": "die Bäckereien"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die e-mail",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "ایمیل",
+    "example": "Die E-Mail kommt eine Minute später.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die E-Mail",
+      "plural": "die E-Mails"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die ecke",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "گوشه",
+    "example": "Die Ecke des Zimmers ist dunkel.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Ecke",
+      "plural": "die Ecken"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die erde",
+    "wordType": "noun",
+    "topic": "natur",
+    "persian": "زمین",
+    "example": "Die Erde ist ein Planet.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Erde",
+      "plural": "die Erden"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die farbe",
+    "wordType": "noun",
+    "topic": "kunst",
+    "persian": "رنگ",
+    "example": "Die Farbe der Wand ist blau.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Farbe",
+      "plural": "die Farben"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die firma",
+    "wordType": "noun",
+    "topic": "beruf",
+    "persian": "شرکت",
+    "example": "Die Firma hat hundert Mitarbeiter.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Firma",
+      "plural": "die Firmen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die form",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "شکل",
+    "example": "Die Form des Steins ist rund.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Form",
+      "plural": "die Formen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die frage",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "سوال",
+    "example": "Die Frage ist schwer zu beantworten.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Frage",
+      "plural": "die Fragen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die frau",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "زن",
+    "example": "Die Frau arbeitet im Büro.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Frau",
+      "plural": "die Frauen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die freizeit",
+    "wordType": "noun",
+    "topic": "freizeit",
+    "persian": "اوقات فراغت",
+    "example": "In der Freizeit lese ich Bücher.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Freizeit",
+      "plural": "die Freizeit"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die freundin",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "دوست‌دختر",
+    "example": "Die Freundin lernt mit mir.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Freundin",
+      "plural": "die Freundinnen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die gesundheit",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "سلامتی",
+    "example": "Die Gesundheit ist das wichtigste Gut.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Gesundheit",
+      "plural": "die Gesundheit"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die gruppe",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "گروه",
+    "example": "Die Gruppe lernt zusammen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Gruppe",
+      "plural": "die Gruppen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die größe",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "اندازه",
+    "example": "Die Größe der Schuhe passt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Größe",
+      "plural": "die Größen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die hand",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "دست",
+    "example": "Die Hand ist warm.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Hand",
+      "plural": "die Hände"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die hitze",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "گرما",
+    "example": "Die Hitze im Sommer ist stark.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Hitze",
+      "plural": "die Hitzen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die hälfte",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "نصف",
+    "example": "Die Hälfte des Brotes ist weg.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Hälfte",
+      "plural": "die Hälften"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die karotte",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "هویج",
+    "example": "Die Karotte ist gesund für die Augen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Karotte",
+      "plural": "die Karotten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die kartoffel",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "سیب‌زمینی",
+    "example": "Wir essen Kartoffeln mit Fleisch.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Kartoffel",
+      "plural": "die Kartoffeln"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die katze",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "گربه",
+    "example": "Die Katze schläft auf dem Sofa.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Katze",
+      "plural": "die Katzen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die kerze",
+    "wordType": "noun",
+    "topic": "fest",
+    "persian": "شمع",
+    "example": "Die Kerze brennt auf dem Tisch.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Kerze",
+      "plural": "die Kerzen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die koffer",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "چمدان",
+    "example": "Die Koffer sind schwer gepackt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Koffer",
+      "plural": "die Koffer"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die krankheit",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "بیماری",
+    "example": "Die Krankheit dauert eine Woche.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Krankheit",
+      "plural": "die Krankheiten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die kuh",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "گاو",
+    "example": "Die Kuh steht auf der Weide.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Kuh",
+      "plural": "die Kühe"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die kunst",
+    "wordType": "noun",
+    "topic": "kunst",
+    "persian": "هنر",
+    "example": "Die Kunst zeigt das Leben.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Kunst",
+      "plural": "die Künste"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die kälte",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "سرما",
+    "example": "Die Kälte friert die Hände.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Kälte",
+      "plural": "die Kälten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die küche",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "آشپزخانه",
+    "example": "Die Küche ist sauber aufgeräumt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Küche",
+      "plural": "die Küchen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die lampe",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "چراغ",
+    "example": "Die Lampe wirft warmes Licht.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Lampe",
+      "plural": "die Lampen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die lehrerin",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "معلم‌زن",
+    "example": "Die Lehrerin ist sehr geduldig.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Lehrerin",
+      "plural": "die Lehrerinnen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die liste",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "لیست",
+    "example": "Die Liste der Wörter ist lang.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Liste",
+      "plural": "die Listen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die maus",
+    "wordType": "noun",
+    "topic": "tiere",
+    "persian": "موش",
+    "example": "Die Maus versteckt sich im Haus.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Maus",
+      "plural": "die Mäuse"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die medizin",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "دارو / پزشکی",
+    "example": "Die Medizin hilft gegen das Fieber.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Medizin",
+      "plural": "die Medizinen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die menge",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "مقدار",
+    "example": "Die Menge des Zuckers ist klein.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Menge",
+      "plural": "die Mengen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die minute",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "دقیقه",
+    "example": "Eine Minute bitte, ich komme.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Minute",
+      "plural": "die Minuten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die mitte",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "وسط",
+    "example": "In der Mitte steht ein Tisch.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Mitte",
+      "plural": "die Mitten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die musik",
+    "wordType": "noun",
+    "topic": "kunst",
+    "persian": "موسیقی",
+    "example": "Die Musik ist laut und fröhlich.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Musik",
+      "plural": "die Musiken"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die mutter",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "مادر",
+    "example": "Meine Mutter kocht gern.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Mutter",
+      "plural": "die Mütter"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die münze",
+    "wordType": "noun",
+    "topic": "geld",
+    "persian": "سکه",
+    "example": "Die Münze fällt auf den Boden.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Münze",
+      "plural": "die Münzen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die nachricht",
+    "wordType": "noun",
+    "topic": "kommunikation",
+    "persian": "پیام",
+    "example": "Die Nachricht erreicht ihn sofort.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Nachricht",
+      "plural": "die Nachrichten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die nacht",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "شب",
+    "example": "Die Nacht ist sternenklar.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Nacht",
+      "plural": "die Nächte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die nase",
+    "wordType": "noun",
+    "topic": "korper",
+    "persian": "بینی",
+    "example": "Die Nase läuft bei Erkältung.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Nase",
+      "plural": "die Nasen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die note",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "نمره",
+    "example": "Die Note steht im Zeugnis.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Note",
+      "plural": "die Noten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die nummer",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "شماره",
+    "example": "Die Nummer ist besetzt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Nummer",
+      "plural": "die Nummern"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die oma",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "مادربزرگ",
+    "example": "Die Oma backt Plätzchen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Oma",
+      "plural": "die Omas"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die party",
+    "wordType": "noun",
+    "topic": "fest",
+    "persian": "مهمانی",
+    "example": "Die Party beginnt um acht.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Party",
+      "plural": "die Partys"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die pille",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "قرص",
+    "example": "Die Pille muss nach dem Essen eingenommen werden.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Pille",
+      "plural": "die Pillen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die post",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "پست",
+    "example": "Die Post bringt den Brief.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Post",
+      "plural": "die Post"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die prüfung",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "امتحان",
+    "example": "Die Prüfung war schwer.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Prüfung",
+      "plural": "die Prüfungen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die reise",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "سفر",
+    "example": "Die Reise dauert drei Stunden.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Reise",
+      "plural": "die Reisen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die schule",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "مدرسه",
+    "example": "Die Schule beginnt um acht.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Schule",
+      "plural": "die Schulen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die schwester",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "خواهر",
+    "example": "Meine Schwester ist Ärztin.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Schwester",
+      "plural": "die Schwestern"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die schülerin",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "دانش‌آموز‌زن",
+    "example": "Die Schülerin liest ein Buch.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Schülerin",
+      "plural": "die Schülerinnen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die seite",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "صفحه / طرف",
+    "example": "Die Seite des Buches ist voll.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Seite",
+      "plural": "die Seiten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die sekretärin",
+    "wordType": "noun",
+    "topic": "beruf",
+    "persian": "منشی",
+    "example": "Die Sekretärin organisiert den Termin.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Sekretärin",
+      "plural": "die Sekretärinnen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die sonne",
+    "wordType": "noun",
+    "topic": "wetter",
+    "persian": "خورشید",
+    "example": "Die Sonne scheint am Himmel.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Sonne",
+      "plural": "die Sonnen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die sprache",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "زبان",
+    "example": "Deutsch ist eine schöne Sprache.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Sprache",
+      "plural": "die Sprachen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die stadt",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "شهر",
+    "example": "Die Stadt ist groß und laut.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Stadt",
+      "plural": "die Städte"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die straße",
+    "wordType": "noun",
+    "topic": "verkehr",
+    "persian": "خیابان",
+    "example": "Die Straße ist voll von Autos.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Straße",
+      "plural": "die Straßen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die stunde",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "ساعت (زمان)",
+    "example": "Die Stunde dauert sechzig Minuten.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Stunde",
+      "plural": "die Stunden"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die suppe",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "سوپ",
+    "example": "Die Suppe ist noch sehr heiß.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Suppe",
+      "plural": "die Suppen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die tafel",
+    "wordType": "noun",
+    "topic": "schule",
+    "persian": "تخته‌سیاه",
+    "example": "Der Lehrer schreibt an die Tafel.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Tafel",
+      "plural": "die Tafeln"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die tasche",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "کیف",
+    "example": "Die Tasche ist aus Leder.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Tasche",
+      "plural": "die Taschen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die tochter",
+    "wordType": "noun",
+    "topic": "familie",
+    "persian": "دختر",
+    "example": "Die Tochter lernt fleißig.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Tochter",
+      "plural": "die Töchter"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die tomate",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "گوجه‌فرنگی",
+    "example": "Die Tomate ist rot und saftig.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Tomate",
+      "plural": "die Tomaten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die tür",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "در",
+    "example": "Mach bitte die Tür zu.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Tür",
+      "plural": "die Türen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die uhr",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "ساعت",
+    "example": "Die Uhr zeigt zehn vor zwölf.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Uhr",
+      "plural": "die Uhren"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die wand",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "دیوار",
+    "example": "Die Wand ist hell gestrichen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Wand",
+      "plural": "die Wände"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die welt",
+    "wordType": "noun",
+    "topic": "alltag",
+    "persian": "دنیا",
+    "example": "Die Welt ist groß und vielfältig.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Welt",
+      "plural": "die Welten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die woche",
+    "wordType": "noun",
+    "topic": "zeit",
+    "persian": "هفته",
+    "example": "Die Woche hat sieben Tage.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Woche",
+      "plural": "die Wochen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die zwiebel",
+    "wordType": "noun",
+    "topic": "essen",
+    "persian": "پیاز",
+    "example": "Die Zwiebel macht mich weinen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Zwiebel",
+      "plural": "die Zwiebeln"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "die ärztin",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "پزشک‌زن",
+    "example": "Die Ärztin verschreibt ein Medikament.",
+    "noun": {
+      "artikel": "die",
+      "singular": "die Ärztin",
+      "plural": "die Ärztinnen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "diskriminierung",
+    "wordType": "noun",
+    "topic": "gesellschaft",
+    "persian": "تبعیض",
+    "example": "Diskriminierung am Arbeitsplatz ist in vielen Ländern gesetzlich verboten.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Diskriminierung",
+      "plural": "Diskriminierungen"
+    }
+  },
+  {
+    "id": "ehrenamt",
+    "wordType": "noun",
+    "topic": "gesellschaft",
+    "persian": "کار داوطلبانه",
+    "example": "Sie kümmert sich neben ihrem Beruf ehrenamtlich um geflüchtete Kinder.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Ehrenamt",
+      "plural": "Ehrenämter"
+    }
+  },
+  {
+    "id": "entwicklung",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "توسعه",
+    "example": "Die Entwicklung der neuen App hat fast ein ganzes Jahr gedauert.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Entwicklung",
+      "plural": "Entwicklungen"
     }
   },
   {
@@ -432,39 +2879,63 @@
     }
   },
   {
-    "id": "rezept",
+    "id": "facharzt",
     "wordType": "noun",
     "topic": "gesundheit",
-    "persian": "نسخه پزشکی",
-    "example": "Ohne Rezept bekommt man dieses Medikament nicht in der Apotheke.",
+    "persian": "پزشک متخصص",
+    "example": "Der Hausarzt überwies ihn zu einem Facharzt für Orthopädie.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Facharzt",
+      "plural": "Fachärzte"
+    }
+  },
+  {
+    "id": "fahrplan",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "برنامه حرکت",
+    "example": "Wegen der Bauarbeiten gilt am Wochenende ein geänderter Fahrplan.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Fahrplan",
+      "plural": "Fahrpläne"
+    }
+  },
+  {
+    "id": "fortbildung",
+    "wordType": "noun",
+    "topic": "bildung",
+    "persian": "آموزش تکمیلی",
+    "example": "Die Firma bietet ihren Angestellten regelmäßig kostenlose Fortbildungen an.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Fortbildung",
+      "plural": "Fortbildungen"
+    }
+  },
+  {
+    "id": "gehalt",
+    "wordType": "noun",
+    "topic": "arbeit",
+    "persian": "حقوق",
+    "example": "Nach der Beförderung wurde ihr Gehalt deutlich erhöht.",
     "noun": {
       "artikel": "das",
-      "singular": "Rezept",
-      "plural": "Rezepte"
+      "singular": "Gehalt",
+      "plural": "Gehälter"
     }
   },
   {
-    "id": "krankenversicherung",
+    "id": "generation",
     "wordType": "noun",
-    "topic": "gesundheit",
-    "persian": "بیمه سلامت",
-    "example": "In Österreich ist eine Krankenversicherung gesetzlich verpflichtend.",
+    "topic": "gesellschaft",
+    "persian": "نسل",
+    "example": "Die jüngere Generation nutzt soziale Medien ganz anders als ihre Eltern.",
     "noun": {
       "artikel": "die",
-      "singular": "Krankenversicherung",
-      "plural": "Krankenversicherungen"
-    }
-  },
-  {
-    "id": "beschwerde",
-    "wordType": "noun",
-    "topic": "gesundheit",
-    "persian": "شکایت جسمی",
-    "example": "Er ging wegen anhaltender Beschwerden im Rücken zum Arzt.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Beschwerde",
-      "plural": "Beschwerden"
+      "singular": "Generation",
+      "plural": "Generationen"
     }
   },
   {
@@ -480,122 +2951,14 @@
     }
   },
   {
-    "id": "umweltschutz",
+    "id": "gepaeck",
     "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "حفاظت از محیط‌زیست",
-    "example": "Der Umweltschutz spielt in der Politik der Stadt eine immer größere Rolle.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Umweltschutz",
-      "plural": null
-    }
-  },
-  {
-    "id": "klimawandel",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "تغییرات اقلیمی",
-    "example": "Der Klimawandel verändert die Landwirtschaft in vielen Regionen der Welt.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Klimawandel",
-      "plural": null
-    }
-  },
-  {
-    "id": "muelltrennung",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "تفکیک زباله",
-    "example": "In Deutschland wird die Mülltrennung sehr genau genommen.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Mülltrennung",
-      "plural": null
-    }
-  },
-  {
-    "id": "nachhaltigkeit",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "پایداری زیست‌محیطی",
-    "example": "Das Unternehmen wirbt inzwischen stark mit dem Thema Nachhaltigkeit.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Nachhaltigkeit",
-      "plural": null
-    }
-  },
-  {
-    "id": "abgas",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "گاز آلاینده خروجی",
-    "example": "Die Abgase der alten Fabrik belasten die Luft in der Umgebung.",
+    "topic": "reisen",
+    "persian": "بار سفر / چمدان",
+    "example": "Am Flughafen ging leider ein Teil des Gepäcks verloren.",
     "noun": {
       "artikel": "das",
-      "singular": "Abgas",
-      "plural": "Abgase"
-    }
-  },
-  {
-    "id": "ressource",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "منبع طبیعی",
-    "example": "Wir müssen sorgfältiger mit den natürlichen Ressourcen der Erde umgehen.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Ressource",
-      "plural": "Ressourcen"
-    }
-  },
-  {
-    "id": "treibhauseffekt",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "اثر گلخانه‌ای",
-    "example": "Der Treibhauseffekt wird durch den steigenden CO2-Ausstoß verstärkt.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Treibhauseffekt",
-      "plural": null
-    }
-  },
-  {
-    "id": "artenvielfalt",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "تنوع زیستی",
-    "example": "Die Abholzung der Wälder bedroht die Artenvielfalt in der Region.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Artenvielfalt",
-      "plural": null
-    }
-  },
-  {
-    "id": "recycling",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "بازیافت",
-    "example": "Recycling allein reicht nicht aus, um das Müllproblem zu lösen.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Recycling",
-      "plural": null
-    }
-  },
-  {
-    "id": "umweltverschmutzung",
-    "wordType": "noun",
-    "topic": "umwelt",
-    "persian": "آلودگی محیط‌زیست",
-    "example": "Die Umweltverschmutzung in Großstädten nimmt trotz aller Maßnahmen weiter zu.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Umweltverschmutzung",
+      "singular": "Gepäck",
       "plural": null
     }
   },
@@ -612,195 +2975,15 @@
     }
   },
   {
-    "id": "anwendung",
+    "id": "gleichberechtigung",
     "wordType": "noun",
-    "topic": "technik",
-    "persian": "کاربرد / برنامه",
-    "example": "Diese Anwendung wird inzwischen von Millionen Menschen täglich genutzt.",
+    "topic": "gesellschaft",
+    "persian": "برابری حقوق",
+    "example": "Für echte Gleichberechtigung braucht es mehr als nur Gesetze.",
     "noun": {
       "artikel": "die",
-      "singular": "Anwendung",
-      "plural": "Anwendungen"
-    }
-  },
-  {
-    "id": "datenschutz",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "حفاظت از داده‌ها",
-    "example": "Beim Datenschutz gelten in Europa besonders strenge Regeln.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Datenschutz",
+      "singular": "Gleichberechtigung",
       "plural": null
-    }
-  },
-  {
-    "id": "software",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "نرم‌افزار",
-    "example": "Die Firma entwickelt Software für kleine und mittlere Unternehmen.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Software",
-      "plural": null
-    }
-  },
-  {
-    "id": "netzwerk",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "شبکه",
-    "example": "Das gesamte Netzwerk fiel wegen eines technischen Fehlers für zwei Stunden aus.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Netzwerk",
-      "plural": "Netzwerke"
-    }
-  },
-  {
-    "id": "speicher",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "حافظه",
-    "example": "Der Speicher des Geräts war schon nach kurzer Zeit voll.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Speicher",
-      "plural": "Speicher"
-    }
-  },
-  {
-    "id": "entwicklung",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "توسعه",
-    "example": "Die Entwicklung der neuen App hat fast ein ganzes Jahr gedauert.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Entwicklung",
-      "plural": "Entwicklungen"
-    }
-  },
-  {
-    "id": "sicherheitsluecke",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "نقطه‌ضعف امنیتی",
-    "example": "Die Sicherheitslücke wurde entdeckt, bevor sie ausgenutzt werden konnte.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Sicherheitslücke",
-      "plural": "Sicherheitslücken"
-    }
-  },
-  {
-    "id": "bildschirm",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "صفحه نمایش",
-    "example": "Der Bildschirm ihres Laptops ging plötzlich schwarz.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Bildschirm",
-      "plural": "Bildschirme"
-    }
-  },
-  {
-    "id": "verschluesselung",
-    "wordType": "noun",
-    "topic": "technik",
-    "persian": "رمزگذاری",
-    "example": "Ohne Verschlüsselung wären die übertragenen Daten leicht abzufangen.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Verschlüsselung",
-      "plural": "Verschlüsselungen"
-    }
-  },
-  {
-    "id": "reiseziel",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "مقصد سفر",
-    "example": "Ihr nächstes Reiseziel steht schon seit Monaten fest.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Reiseziel",
-      "plural": "Reiseziele"
-    }
-  },
-  {
-    "id": "gepaeck",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "بار سفر / چمدان",
-    "example": "Am Flughafen ging leider ein Teil des Gepäcks verloren.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Gepäck",
-      "plural": null
-    }
-  },
-  {
-    "id": "unterkunft",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "محل اقامت",
-    "example": "Eine günstige Unterkunft in der Innenstadt zu finden war schwieriger als gedacht.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Unterkunft",
-      "plural": "Unterkünfte"
-    }
-  },
-  {
-    "id": "sehenswuerdigkeit",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "جاذبه گردشگری",
-    "example": "Diese Sehenswürdigkeit zieht jedes Jahr Millionen Touristen an.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Sehenswürdigkeit",
-      "plural": "Sehenswürdigkeiten"
-    }
-  },
-  {
-    "id": "anschlussflug",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "پرواز ارتباطی",
-    "example": "Wegen der Verspätung verpasste sie ihren Anschlussflug nach Wien.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Anschlussflug",
-      "plural": "Anschlussflüge"
-    }
-  },
-  {
-    "id": "reisepass",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "گذرنامه",
-    "example": "Vergiss nicht, deinen Reisepass rechtzeitig zu verlängern.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Reisepass",
-      "plural": "Reisepässe"
-    }
-  },
-  {
-    "id": "verspaetung",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "تأخیر",
-    "example": "Der Zug hatte wegen eines technischen Defekts fast eine Stunde Verspätung.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Verspätung",
-      "plural": "Verspätungen"
     }
   },
   {
@@ -816,50 +2999,62 @@
     }
   },
   {
-    "id": "reiseveranstalter",
+    "id": "hausaufgabe",
     "wordType": "noun",
-    "topic": "reisen",
-    "persian": "تور اپراتور",
-    "example": "Der Reiseveranstalter bot als Entschädigung einen Gutschein an.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Reiseveranstalter",
-      "plural": "Reiseveranstalter"
-    }
-  },
-  {
-    "id": "fahrplan",
-    "wordType": "noun",
-    "topic": "reisen",
-    "persian": "برنامه حرکت",
-    "example": "Wegen der Bauarbeiten gilt am Wochenende ein geänderter Fahrplan.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Fahrplan",
-      "plural": "Fahrpläne"
-    }
-  },
-  {
-    "id": "vorurteil",
-    "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "پیش‌داوری",
-    "example": "Viele Vorurteile gegenüber Zuwanderern beruhen auf mangelndem Kontakt.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Vorurteil",
-      "plural": "Vorurteile"
-    }
-  },
-  {
-    "id": "gleichberechtigung",
-    "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "برابری حقوق",
-    "example": "Für echte Gleichberechtigung braucht es mehr als nur Gesetze.",
+    "topic": "bildung",
+    "persian": "تکلیف",
+    "example": "Die Kinder machen ihre Hausaufgaben normalerweise direkt nach der Schule.",
     "noun": {
       "artikel": "die",
-      "singular": "Gleichberechtigung",
+      "singular": "Hausaufgabe",
+      "plural": "Hausaufgaben"
+    }
+  },
+  {
+    "id": "haushalt",
+    "wordType": "noun",
+    "topic": "wirtschaft",
+    "persian": "بودجه",
+    "example": "Der städtische Haushalt sieht für nächstes Jahr weniger Ausgaben vor.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Haushalt",
+      "plural": "Haushalte"
+    }
+  },
+  {
+    "id": "heizung",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "سیستم گرمایش",
+    "example": "Die Heizung fiel mitten im Winter plötzlich aus.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Heizung",
+      "plural": "Heizungen"
+    }
+  },
+  {
+    "id": "impfung",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "واکسیناسیون",
+    "example": "Vor der Reise ließ sie sich noch eine Impfung geben.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Impfung",
+      "plural": "Impfungen"
+    }
+  },
+  {
+    "id": "inflation",
+    "wordType": "noun",
+    "topic": "wirtschaft",
+    "persian": "تورم",
+    "example": "Die hohe Inflation macht vielen Haushalten das Leben derzeit schwer.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Inflation",
       "plural": null
     }
   },
@@ -876,87 +3071,51 @@
     }
   },
   {
-    "id": "generation",
+    "id": "investition",
     "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "نسل",
-    "example": "Die jüngere Generation nutzt soziale Medien ganz anders als ihre Eltern.",
+    "topic": "wirtschaft",
+    "persian": "سرمایه‌گذاری",
+    "example": "Die Investition in neue Maschinen hat sich schon nach zwei Jahren gelohnt.",
     "noun": {
       "artikel": "die",
-      "singular": "Generation",
-      "plural": "Generationen"
+      "singular": "Investition",
+      "plural": "Investitionen"
     }
   },
   {
-    "id": "mitbestimmung",
+    "id": "karriere",
     "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "مشارکت در تصمیم‌گیری",
-    "example": "Die Mitbestimmung der Angestellten wurde im neuen Betriebsrat gestärkt.",
+    "topic": "arbeit",
+    "persian": "مسیر شغلی",
+    "example": "Für ihre Karriere ist sie bereit, ins Ausland zu ziehen.",
     "noun": {
       "artikel": "die",
-      "singular": "Mitbestimmung",
-      "plural": null
+      "singular": "Karriere",
+      "plural": "Karrieren"
     }
   },
   {
-    "id": "minderheit",
+    "id": "klimawandel",
     "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "اقلیت",
-    "example": "Die Rechte von Minderheiten sind in der Verfassung ausdrücklich geschützt.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Minderheit",
-      "plural": "Minderheiten"
-    }
-  },
-  {
-    "id": "ehrenamt",
-    "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "کار داوطلبانه",
-    "example": "Sie kümmert sich neben ihrem Beruf ehrenamtlich um geflüchtete Kinder.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Ehrenamt",
-      "plural": "Ehrenämter"
-    }
-  },
-  {
-    "id": "toleranz",
-    "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "بردباری / تحمل",
-    "example": "Toleranz gegenüber anderen Meinungen ist eine Grundlage der Demokratie.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Toleranz",
-      "plural": null
-    }
-  },
-  {
-    "id": "diskriminierung",
-    "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "تبعیض",
-    "example": "Diskriminierung am Arbeitsplatz ist in vielen Ländern gesetzlich verboten.",
-    "noun": {
-      "artikel": "die",
-      "singular": "Diskriminierung",
-      "plural": "Diskriminierungen"
-    }
-  },
-  {
-    "id": "zusammenhalt",
-    "wordType": "noun",
-    "topic": "gesellschaft",
-    "persian": "همبستگی",
-    "example": "In der Krise zeigte sich ein bemerkenswerter Zusammenhalt in der Nachbarschaft.",
+    "topic": "umwelt",
+    "persian": "تغییرات اقلیمی",
+    "example": "Der Klimawandel verändert die Landwirtschaft in vielen Regionen der Welt.",
     "noun": {
       "artikel": "der",
-      "singular": "Zusammenhalt",
+      "singular": "Klimawandel",
       "plural": null
+    }
+  },
+  {
+    "id": "kollege",
+    "wordType": "noun",
+    "topic": "arbeit",
+    "persian": "همکار",
+    "example": "Ein Kollege hat mir bei dem Problem sofort geholfen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Kollege",
+      "plural": "Kollegen"
     }
   },
   {
@@ -972,75 +3131,315 @@
     }
   },
   {
-    "id": "inflation",
+    "id": "konsument",
     "wordType": "noun",
     "topic": "wirtschaft",
-    "persian": "تورم",
-    "example": "Die hohe Inflation macht vielen Haushalten das Leben derzeit schwer.",
+    "persian": "مصرف‌کننده",
+    "example": "Immer mehr Konsumenten achten beim Einkauf auf Nachhaltigkeit.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Konsument",
+      "plural": "Konsumenten"
+    }
+  },
+  {
+    "id": "krankenkasse",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "بیمه درمانی",
+    "example": "Die Krankenkasse übernimmt die Kosten für die Behandlung nur teilweise.",
     "noun": {
       "artikel": "die",
-      "singular": "Inflation",
+      "singular": "Krankenkasse",
+      "plural": "Krankenkassen"
+    }
+  },
+  {
+    "id": "krankenversicherung",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "بیمه سلامت",
+    "example": "In Österreich ist eine Krankenversicherung gesetzlich verpflichtend.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Krankenversicherung",
+      "plural": "Krankenversicherungen"
+    }
+  },
+  {
+    "id": "kuendigung",
+    "wordType": "noun",
+    "topic": "arbeit",
+    "persian": "اخراج / استعفا",
+    "example": "Die Kündigung kam für ihn völlig überraschend.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Kündigung",
+      "plural": "Kündigungen"
+    }
+  },
+  {
+    "id": "lehrplan",
+    "wordType": "noun",
+    "topic": "bildung",
+    "persian": "برنامه درسی",
+    "example": "Der neue Lehrplan legt mehr Wert auf digitale Kompetenzen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Lehrplan",
+      "plural": "Lehrpläne"
+    }
+  },
+  {
+    "id": "lieferkette",
+    "wordType": "noun",
+    "topic": "wirtschaft",
+    "persian": "زنجیره تأمین",
+    "example": "Die globale Lieferkette wurde durch die Krise stark gestört.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Lieferkette",
+      "plural": "Lieferketten"
+    }
+  },
+  {
+    "id": "miete",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "اجاره‌بها",
+    "example": "Die Miete steigt in dieser Stadt seit Jahren kontinuierlich an.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Miete",
+      "plural": "Mieten"
+    }
+  },
+  {
+    "id": "mietvertrag",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "قرارداد اجاره",
+    "example": "Bevor du unterschreibst, solltest du den Mietvertrag genau durchlesen.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Mietvertrag",
+      "plural": "Mietverträge"
+    }
+  },
+  {
+    "id": "minderheit",
+    "wordType": "noun",
+    "topic": "gesellschaft",
+    "persian": "اقلیت",
+    "example": "Die Rechte von Minderheiten sind in der Verfassung ausdrücklich geschützt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Minderheit",
+      "plural": "Minderheiten"
+    }
+  },
+  {
+    "id": "mitbestimmung",
+    "wordType": "noun",
+    "topic": "gesellschaft",
+    "persian": "مشارکت در تصمیم‌گیری",
+    "example": "Die Mitbestimmung der Angestellten wurde im neuen Betriebsrat gestärkt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Mitbestimmung",
       "plural": null
     }
   },
   {
-    "id": "arbeitsmarkt",
+    "id": "muelltrennung",
     "wordType": "noun",
-    "topic": "wirtschaft",
-    "persian": "بازار کار",
-    "example": "Der Arbeitsmarkt in dieser Branche erholt sich nur langsam.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Arbeitsmarkt",
-      "plural": "Arbeitsmärkte"
-    }
-  },
-  {
-    "id": "unternehmen",
-    "wordType": "noun",
-    "topic": "wirtschaft",
-    "persian": "شرکت",
-    "example": "Das Unternehmen plant, im nächsten Jahr zwanzig neue Mitarbeiter einzustellen.",
-    "noun": {
-      "artikel": "das",
-      "singular": "Unternehmen",
-      "plural": "Unternehmen"
-    }
-  },
-  {
-    "id": "wettbewerb",
-    "wordType": "noun",
-    "topic": "wirtschaft",
-    "persian": "رقابت",
-    "example": "Der Wettbewerb zwischen den beiden Firmen wurde in den letzten Jahren härter.",
-    "noun": {
-      "artikel": "der",
-      "singular": "Wettbewerb",
-      "plural": "Wettbewerbe"
-    }
-  },
-  {
-    "id": "investition",
-    "wordType": "noun",
-    "topic": "wirtschaft",
-    "persian": "سرمایه‌گذاری",
-    "example": "Die Investition in neue Maschinen hat sich schon nach zwei Jahren gelohnt.",
+    "topic": "umwelt",
+    "persian": "تفکیک زباله",
+    "example": "In Deutschland wird die Mülltrennung sehr genau genommen.",
     "noun": {
       "artikel": "die",
-      "singular": "Investition",
-      "plural": "Investitionen"
+      "singular": "Mülltrennung",
+      "plural": null
     }
   },
   {
-    "id": "haushalt",
+    "id": "nachbarschaft",
     "wordType": "noun",
-    "topic": "wirtschaft",
-    "persian": "بودجه",
-    "example": "Der städtische Haushalt sieht für nächstes Jahr weniger Ausgaben vor.",
+    "topic": "wohnen",
+    "persian": "همسایگی",
+    "example": "In dieser Nachbarschaft kennt fast jeder jeden.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Nachbarschaft",
+      "plural": "Nachbarschaften"
+    }
+  },
+  {
+    "id": "nachhaltigkeit",
+    "wordType": "noun",
+    "topic": "umwelt",
+    "persian": "پایداری زیست‌محیطی",
+    "example": "Das Unternehmen wirbt inzwischen stark mit dem Thema Nachhaltigkeit.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Nachhaltigkeit",
+      "plural": null
+    }
+  },
+  {
+    "id": "netzwerk",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "شبکه",
+    "example": "Das gesamte Netzwerk fiel wegen eines technischen Fehlers für zwei Stunden aus.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Netzwerk",
+      "plural": "Netzwerke"
+    }
+  },
+  {
+    "id": "pruefung",
+    "wordType": "noun",
+    "topic": "bildung",
+    "persian": "امتحان",
+    "example": "Die mündliche Prüfung fand am letzten Tag des Semesters statt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Prüfung",
+      "plural": "Prüfungen"
+    }
+  },
+  {
+    "id": "recycling",
+    "wordType": "noun",
+    "topic": "umwelt",
+    "persian": "بازیافت",
+    "example": "Recycling allein reicht nicht aus, um das Müllproblem zu lösen.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Recycling",
+      "plural": null
+    }
+  },
+  {
+    "id": "reisepass",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "گذرنامه",
+    "example": "Vergiss nicht, deinen Reisepass rechtzeitig zu verlängern.",
     "noun": {
       "artikel": "der",
-      "singular": "Haushalt",
-      "plural": "Haushalte"
+      "singular": "Reisepass",
+      "plural": "Reisepässe"
+    }
+  },
+  {
+    "id": "reiseveranstalter",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "تور اپراتور",
+    "example": "Der Reiseveranstalter bot als Entschädigung einen Gutschein an.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Reiseveranstalter",
+      "plural": "Reiseveranstalter"
+    }
+  },
+  {
+    "id": "reiseziel",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "مقصد سفر",
+    "example": "Ihr nächstes Reiseziel steht schon seit Monaten fest.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Reiseziel",
+      "plural": "Reiseziele"
+    }
+  },
+  {
+    "id": "renovierung",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "بازسازی",
+    "example": "Wegen der Renovierung konnten wir die Küche zwei Wochen lang nicht benutzen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Renovierung",
+      "plural": "Renovierungen"
+    }
+  },
+  {
+    "id": "ressource",
+    "wordType": "noun",
+    "topic": "umwelt",
+    "persian": "منبع طبیعی",
+    "example": "Wir müssen sorgfältiger mit den natürlichen Ressourcen der Erde umgehen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Ressource",
+      "plural": "Ressourcen"
+    }
+  },
+  {
+    "id": "rezept",
+    "wordType": "noun",
+    "topic": "gesundheit",
+    "persian": "نسخه پزشکی",
+    "example": "Ohne Rezept bekommt man dieses Medikament nicht in der Apotheke.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Rezept",
+      "plural": "Rezepte"
+    }
+  },
+  {
+    "id": "sehenswuerdigkeit",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "جاذبه گردشگری",
+    "example": "Diese Sehenswürdigkeit zieht jedes Jahr Millionen Touristen an.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Sehenswürdigkeit",
+      "plural": "Sehenswürdigkeiten"
+    }
+  },
+  {
+    "id": "sicherheitsluecke",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "نقطه‌ضعف امنیتی",
+    "example": "Die Sicherheitslücke wurde entdeckt, bevor sie ausgenutzt werden konnte.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Sicherheitslücke",
+      "plural": "Sicherheitslücken"
+    }
+  },
+  {
+    "id": "software",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "نرم‌افزار",
+    "example": "Die Firma entwickelt Software für kleine und mittlere Unternehmen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Software",
+      "plural": null
+    }
+  },
+  {
+    "id": "speicher",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "حافظه",
+    "example": "Der Speicher des Geräts war schon nach kurzer Zeit voll.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Speicher",
+      "plural": "Speicher"
     }
   },
   {
@@ -1056,27 +3455,267 @@
     }
   },
   {
-    "id": "konsument",
+    "id": "stipendium",
     "wordType": "noun",
-    "topic": "wirtschaft",
-    "persian": "مصرف‌کننده",
-    "example": "Immer mehr Konsumenten achten beim Einkauf auf Nachhaltigkeit.",
+    "topic": "bildung",
+    "persian": "بورس تحصیلی",
+    "example": "Ohne das Stipendium hätte sie sich das Auslandssemester nicht leisten können.",
     "noun": {
-      "artikel": "der",
-      "singular": "Konsument",
-      "plural": "Konsumenten"
+      "artikel": "das",
+      "singular": "Stipendium",
+      "plural": "Stipendien"
     }
   },
   {
-    "id": "lieferkette",
+    "id": "studiengang",
     "wordType": "noun",
-    "topic": "wirtschaft",
-    "persian": "زنجیره تأمین",
-    "example": "Die globale Lieferkette wurde durch die Krise stark gestört.",
+    "topic": "bildung",
+    "persian": "رشته تحصیلی",
+    "example": "Der Studiengang wurde vor zwei Jahren komplett neu strukturiert.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Studiengang",
+      "plural": "Studiengänge"
+    }
+  },
+  {
+    "id": "teamarbeit",
+    "wordType": "noun",
+    "topic": "arbeit",
+    "persian": "کار گروهی",
+    "example": "In diesem Projekt kommt es besonders auf gute Teamarbeit an.",
     "noun": {
       "artikel": "die",
-      "singular": "Lieferkette",
-      "plural": "Lieferketten"
+      "singular": "Teamarbeit",
+      "plural": null
+    }
+  },
+  {
+    "id": "toleranz",
+    "wordType": "noun",
+    "topic": "gesellschaft",
+    "persian": "بردباری / تحمل",
+    "example": "Toleranz gegenüber anderen Meinungen ist eine Grundlage der Demokratie.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Toleranz",
+      "plural": null
+    }
+  },
+  {
+    "id": "treibhauseffekt",
+    "wordType": "noun",
+    "topic": "umwelt",
+    "persian": "اثر گلخانه‌ای",
+    "example": "Der Treibhauseffekt wird durch den steigenden CO2-Ausstoß verstärkt.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Treibhauseffekt",
+      "plural": null
+    }
+  },
+  {
+    "id": "umweltschutz",
+    "wordType": "noun",
+    "topic": "umwelt",
+    "persian": "حفاظت از محیط‌زیست",
+    "example": "Der Umweltschutz spielt in der Politik der Stadt eine immer größere Rolle.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Umweltschutz",
+      "plural": null
+    }
+  },
+  {
+    "id": "umweltverschmutzung",
+    "wordType": "noun",
+    "topic": "umwelt",
+    "persian": "آلودگی محیط‌زیست",
+    "example": "Die Umweltverschmutzung in Großstädten nimmt trotz aller Maßnahmen weiter zu.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Umweltverschmutzung",
+      "plural": null
+    }
+  },
+  {
+    "id": "umzug",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "اسباب‌کشی",
+    "example": "Der Umzug in die neue Wohnung dauerte den ganzen Samstag.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Umzug",
+      "plural": "Umzüge"
+    }
+  },
+  {
+    "id": "unterkunft",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "محل اقامت",
+    "example": "Eine günstige Unterkunft in der Innenstadt zu finden war schwieriger als gedacht.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Unterkunft",
+      "plural": "Unterkünfte"
+    }
+  },
+  {
+    "id": "unternehmen",
+    "wordType": "noun",
+    "topic": "wirtschaft",
+    "persian": "شرکت",
+    "example": "Das Unternehmen plant, im nächsten Jahr zwanzig neue Mitarbeiter einzustellen.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Unternehmen",
+      "plural": "Unternehmen"
+    }
+  },
+  {
+    "id": "vermieter",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "موجر",
+    "example": "Der Vermieter verlangte vor dem Einzug eine Kaution von zwei Monatsmieten.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Vermieter",
+      "plural": "Vermieter"
+    }
+  },
+  {
+    "id": "verschluesselung",
+    "wordType": "noun",
+    "topic": "technik",
+    "persian": "رمزگذاری",
+    "example": "Ohne Verschlüsselung wären die übertragenen Daten leicht abzufangen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Verschlüsselung",
+      "plural": "Verschlüsselungen"
+    }
+  },
+  {
+    "id": "verspaetung",
+    "wordType": "noun",
+    "topic": "reisen",
+    "persian": "تأخیر",
+    "example": "Der Zug hatte wegen eines technischen Defekts fast eine Stunde Verspätung.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Verspätung",
+      "plural": "Verspätungen"
+    }
+  },
+  {
+    "id": "vorlesung",
+    "wordType": "noun",
+    "topic": "bildung",
+    "persian": "کلاس دانشگاهی",
+    "example": "Die Vorlesung über Wirtschaftspolitik war überraschend gut besucht.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Vorlesung",
+      "plural": "Vorlesungen"
+    }
+  },
+  {
+    "id": "vorstellungsgespraech",
+    "wordType": "noun",
+    "topic": "arbeit",
+    "persian": "مصاحبه شغلی",
+    "example": "Vor dem Vorstellungsgespräch war sie sehr nervös.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Vorstellungsgespräch",
+      "plural": "Vorstellungsgespräche"
+    }
+  },
+  {
+    "id": "vorurteil",
+    "wordType": "noun",
+    "topic": "gesellschaft",
+    "persian": "پیش‌داوری",
+    "example": "Viele Vorurteile gegenüber Zuwanderern beruhen auf mangelndem Kontakt.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Vorurteil",
+      "plural": "Vorurteile"
+    }
+  },
+  {
+    "id": "wettbewerb",
+    "wordType": "noun",
+    "topic": "wirtschaft",
+    "persian": "رقابت",
+    "example": "Der Wettbewerb zwischen den beiden Firmen wurde in den letzten Jahren härter.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Wettbewerb",
+      "plural": "Wettbewerbe"
+    }
+  },
+  {
+    "id": "wohngemeinschaft",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "خانه اشتراکی",
+    "example": "Er lebt seit dem Studium in einer Wohngemeinschaft mit drei anderen Studenten.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Wohngemeinschaft",
+      "plural": "Wohngemeinschaften"
+    }
+  },
+  {
+    "id": "wohnung",
+    "wordType": "noun",
+    "topic": "wohnen",
+    "persian": "آپارتمان",
+    "example": "Nach langer Suche haben sie endlich eine bezahlbare Wohnung im Zentrum gefunden.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Wohnung",
+      "plural": "Wohnungen"
+    }
+  },
+  {
+    "id": "zeugnis",
+    "wordType": "noun",
+    "topic": "bildung",
+    "persian": "کارنامه",
+    "example": "Mit diesem Zeugnis kann sie sich an fast jeder Universität bewerben.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Zeugnis",
+      "plural": "Zeugnisse"
+    }
+  },
+  {
+    "id": "zusammenhalt",
+    "wordType": "noun",
+    "topic": "gesellschaft",
+    "persian": "همبستگی",
+    "example": "In der Krise zeigte sich ein bemerkenswerter Zusammenhalt in der Nachbarschaft.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Zusammenhalt",
+      "plural": null
+    }
+  },
+  {
+    "id": "ueberstunde",
+    "wordType": "noun",
+    "topic": "arbeit",
+    "persian": "اضافه‌کاری",
+    "example": "Wegen des Projekts musste er diese Woche viele Überstunden machen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Überstunde",
+      "plural": "Überstunden"
     }
   }
 ]

@@ -18,6 +18,9 @@
     <button class="tab-btn active" data-view="dictionary">Wörterbuch</button>
     <button class="tab-btn" data-view="lessons">Lektionen</button>
     <button class="tab-btn" data-view="favorites">Favoriten</button>
+    <button class="tab-btn" data-view="definitions">Definitionen</button>
+    <button class="tab-btn" data-view="synonyms">Synonyme</button>
+    <button class="tab-btn" data-view="profile">Profil</button>
   </nav>
 </header>
 
@@ -35,6 +38,22 @@
   <section id="view-favorites" class="view">
     <div id="favorites-list" class="entry-list"></div>
     <p id="favorites-empty" class="hint" hidden>Noch keine Favoriten — auf das Herz-Symbol bei einem Wort tippen.</p>
+  </section>
+
+  <section id="view-definitions" class="view">
+    <div class="hint">Definitionen werden bald verfügbar sein.</div>
+  </section>
+
+  <section id="view-synonyms" class="view">
+    <input id="synonym-search" type="search" placeholder="Synonyme suchen ..." autocomplete="off">
+    <div id="synonym-list" class="entry-list"></div>
+  </section>
+
+  <section id="view-profile" class="view">
+    <div class="profile-card">
+      <h3>Dein Fortschritt</h3>
+      <div id="profile-stats">Wird geladen...</div>
+    </div>
   </section>
 
   <section id="view-detail" class="view">

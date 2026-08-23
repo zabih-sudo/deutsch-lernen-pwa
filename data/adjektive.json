@@ -1,1 +1,1744 @@
-[]
+[
+  {
+    "id": "alt",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "قدیمی / پیر",
+    "example": "Das Haus ist alt.",
+    "adjective": {
+      "grundform": "alt",
+      "komparativ": "älter",
+      "superlativ": "am ältesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "anders",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "متفاوت",
+    "example": "Er ist ganz anders.",
+    "adjective": {
+      "grundform": "anders",
+      "komparativ": "anderser",
+      "superlativ": "am andersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "bereit",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آماده",
+    "example": "Ich bin bereit.",
+    "adjective": {
+      "grundform": "bereit",
+      "komparativ": "bereiter",
+      "superlativ": "am bereitesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "billig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ارزان",
+    "example": "Die Karten sind billig.",
+    "adjective": {
+      "grundform": "billig",
+      "komparativ": "billiger",
+      "superlativ": "am billigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "bitter",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "تلخ",
+    "example": "Der Kaffee ist bitter.",
+    "adjective": {
+      "grundform": "bitter",
+      "komparativ": "bitterer",
+      "superlativ": "am bittersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "blau",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آبی",
+    "example": "Der Himmel ist blau.",
+    "adjective": {
+      "grundform": "blau",
+      "komparativ": "blauer",
+      "superlativ": "am blauesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "braun",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "قهوه‌ای",
+    "example": "Der Hund ist braun.",
+    "adjective": {
+      "grundform": "braun",
+      "komparativ": "brauner",
+      "superlativ": "am braunsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "breit",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "پهن",
+    "example": "Die Straße ist breit.",
+    "adjective": {
+      "grundform": "breit",
+      "komparativ": "breiter",
+      "superlativ": "am breitesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "bunt",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "رنگارنگ",
+    "example": "Die Blumen sind bunt.",
+    "adjective": {
+      "grundform": "bunt",
+      "komparativ": "bunter",
+      "superlativ": "am buntesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "böse",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بدجنس",
+    "example": "Der Hund sieht böse aus.",
+    "adjective": {
+      "grundform": "böse",
+      "komparativ": "böser",
+      "superlativ": "am bösten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "dick",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ضخیم",
+    "example": "Das Buch ist dick.",
+    "adjective": {
+      "grundform": "dick",
+      "komparativ": "dicker",
+      "superlativ": "am dicksten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "dumm",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "احمق",
+    "example": "Die Frage war dumm.",
+    "adjective": {
+      "grundform": "dumm",
+      "komparativ": "dümmer",
+      "superlativ": "am dümmsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "dunkel",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "تاریک",
+    "example": "Die Nacht ist dunkel.",
+    "adjective": {
+      "grundform": "dunkel",
+      "komparativ": "dunkler",
+      "superlativ": "am dunkelsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "dunkelrot",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "قرمز تیره",
+    "example": "Die Rose ist dunkelrot.",
+    "adjective": {
+      "grundform": "dunkelrot",
+      "komparativ": "dunkelroter",
+      "superlativ": "am dunkelrotesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "dünn",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "نازک",
+    "example": "Die Suppe ist zu dünn.",
+    "adjective": {
+      "grundform": "dünn",
+      "komparativ": "dünner",
+      "superlativ": "am dünnsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "eben",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "هموار",
+    "example": "Das Feld ist eben.",
+    "adjective": {
+      "grundform": "eben",
+      "komparativ": "ebener",
+      "superlativ": "am ebensten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "echt",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "واقعی",
+    "example": "Das Gold ist echt.",
+    "adjective": {
+      "grundform": "echt",
+      "komparativ": "echter",
+      "superlativ": "am echtesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "ehrlich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "صادق",
+    "example": "Sei immer ehrlich.",
+    "adjective": {
+      "grundform": "ehrlich",
+      "komparativ": "ehrlicher",
+      "superlativ": "am ehrlichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "erlaubt",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مجاز",
+    "example": "Rauchen ist hier erlaubt.",
+    "adjective": {
+      "grundform": "erlaubt",
+      "komparativ": "erlaubter",
+      "superlativ": "am erlaubtesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "ernst",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "جدی",
+    "example": "Das Gespräch ist ernst.",
+    "adjective": {
+      "grundform": "ernst",
+      "komparativ": "ernster",
+      "superlativ": "am ernstesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "falsch",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "غلط",
+    "example": "Die Rechnung ist falsch.",
+    "adjective": {
+      "grundform": "falsch",
+      "komparativ": "falscher",
+      "superlativ": "am falschesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "faul",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "تنبل",
+    "example": "Der Hund ist faul.",
+    "adjective": {
+      "grundform": "faul",
+      "komparativ": "fauler",
+      "superlativ": "am faulsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "feige",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ترسو",
+    "example": "Er ist zu feige.",
+    "adjective": {
+      "grundform": "feige",
+      "komparativ": "feiger",
+      "superlativ": "am feigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "fern",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "دور",
+    "example": "Das Ziel ist fern.",
+    "adjective": {
+      "grundform": "fern",
+      "komparativ": "ferner",
+      "superlativ": "am fernsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "fertig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آماده",
+    "example": "Das Essen ist fertig.",
+    "adjective": {
+      "grundform": "fertig",
+      "komparativ": "fertiger",
+      "superlativ": "am fertigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "fest",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "محکم",
+    "example": "Der Knoten ist fest.",
+    "adjective": {
+      "grundform": "fest",
+      "komparativ": "fester",
+      "superlativ": "am festesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "feucht",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مرطوب",
+    "example": "Die Erde ist feucht.",
+    "adjective": {
+      "grundform": "feucht",
+      "komparativ": "feuchter",
+      "superlativ": "am feuchtesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "flach",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مسطح",
+    "example": "Das Land ist flach.",
+    "adjective": {
+      "grundform": "flach",
+      "komparativ": "flacher",
+      "superlativ": "am flachsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "fleißig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سخت‌کوش",
+    "example": "Die Schülerin ist fleißig.",
+    "adjective": {
+      "grundform": "fleißig",
+      "komparativ": "fleißiger",
+      "superlativ": "am fleißigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "frei",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آزاد",
+    "example": "Ich habe heute frei.",
+    "adjective": {
+      "grundform": "frei",
+      "komparativ": "freier",
+      "superlativ": "am freiesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "freundlich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مهربان",
+    "example": "Die Nachbarin ist freundlich.",
+    "adjective": {
+      "grundform": "freundlich",
+      "komparativ": "freundlicher",
+      "superlativ": "am freundlichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "frisch",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "تازه",
+    "example": "Das Brot ist frisch.",
+    "adjective": {
+      "grundform": "frisch",
+      "komparativ": "frischer",
+      "superlativ": "am frischesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "früh",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زود / اول",
+    "example": "Wir stehen früh auf.",
+    "adjective": {
+      "grundform": "früh",
+      "komparativ": "früher",
+      "superlativ": "am frühesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "gefährlich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خطرناک",
+    "example": "Die Straße ist gefährlich.",
+    "adjective": {
+      "grundform": "gefährlich",
+      "komparativ": "gefährlicher",
+      "superlativ": "am gefährlichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "gelb",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زرد",
+    "example": "Die Banane ist gelb.",
+    "adjective": {
+      "grundform": "gelb",
+      "komparativ": "gelber",
+      "superlativ": "am gelbesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "genug",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "کافی",
+    "example": "Das Geld ist genug.",
+    "adjective": {
+      "grundform": "genug",
+      "komparativ": "genügender",
+      "superlativ": "am genügendsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "gesund",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سالم",
+    "example": "Das Essen ist gesund.",
+    "adjective": {
+      "grundform": "gesund",
+      "komparativ": "gesünder",
+      "superlativ": "am gesündesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "glatt",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "صاف",
+    "example": "Die Straße ist glatt.",
+    "adjective": {
+      "grundform": "glatt",
+      "komparativ": "glatter",
+      "superlativ": "am glattesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "gleich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "یکسان",
+    "example": "Beide Bücher sind gleich.",
+    "adjective": {
+      "grundform": "gleich",
+      "komparativ": "gleicher",
+      "superlativ": "am gleichen"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "glücklich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خوشحال",
+    "example": "Wir sind sehr glücklich.",
+    "adjective": {
+      "grundform": "glücklich",
+      "komparativ": "glücklicher",
+      "superlativ": "am glücklichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "grau",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خاکستری",
+    "example": "Der Himmel ist grau.",
+    "adjective": {
+      "grundform": "grau",
+      "komparativ": "grauer",
+      "superlativ": "am grausten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "groß",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بزرگ",
+    "example": "Das Haus ist sehr groß.",
+    "adjective": {
+      "grundform": "groß",
+      "komparativ": "größer",
+      "superlativ": "am größten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "grün",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سبز",
+    "example": "Das Gras ist grün.",
+    "adjective": {
+      "grundform": "grün",
+      "komparativ": "grüner",
+      "superlativ": "am grünsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "gut",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خوب",
+    "example": "Das Essen schmeckt gut.",
+    "adjective": {
+      "grundform": "gut",
+      "komparativ": "besser",
+      "superlativ": "am besten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "hart",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سخت",
+    "example": "Der Stein ist hart.",
+    "adjective": {
+      "grundform": "hart",
+      "komparativ": "härter",
+      "superlativ": "am härtesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "heiß",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "داغ",
+    "example": "Der Tee ist heiß.",
+    "adjective": {
+      "grundform": "heiß",
+      "komparativ": "heißer",
+      "superlativ": "am heißesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "hell",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "روشن",
+    "example": "Das Zimmer ist hell.",
+    "adjective": {
+      "grundform": "hell",
+      "komparativ": "heller",
+      "superlativ": "am hellsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "hellblau",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آبی روشن",
+    "example": "Das Hemd ist hellblau.",
+    "adjective": {
+      "grundform": "hellblau",
+      "komparativ": "hellblauer",
+      "superlativ": "am hellblauesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "hoch",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بلند / بالا",
+    "example": "Der Turm ist sehr hoch.",
+    "adjective": {
+      "grundform": "hoch",
+      "komparativ": "höher",
+      "superlativ": "am höchsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "hässlich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زشت",
+    "example": "Das alte Haus ist hässlich.",
+    "adjective": {
+      "grundform": "hässlich",
+      "komparativ": "hässlicher",
+      "superlativ": "am hässlichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "häufig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مکرر",
+    "example": "Er ruft häufig an.",
+    "adjective": {
+      "grundform": "häufig",
+      "komparativ": "häufiger",
+      "superlativ": "am häufigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "höflich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مودب",
+    "example": "Das Kind ist höflich.",
+    "adjective": {
+      "grundform": "höflich",
+      "komparativ": "höflicher",
+      "superlativ": "am höflichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "immer",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "همیشه",
+    "example": "Ich bin immer pünktlich.",
+    "adjective": {
+      "grundform": "immer",
+      "komparativ": "immer",
+      "superlativ": "am immeren"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "interessant",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "جالب",
+    "example": "Das Buch ist interessant.",
+    "adjective": {
+      "grundform": "interessant",
+      "komparativ": "interessanter",
+      "superlativ": "am interessantesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "jung",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "جوان",
+    "example": "Die Frau ist jung.",
+    "adjective": {
+      "grundform": "jung",
+      "komparativ": "jünger",
+      "superlativ": "am jüngsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "kalt",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سرد",
+    "example": "Das Wasser ist kalt.",
+    "adjective": {
+      "grundform": "kalt",
+      "komparativ": "kälter",
+      "superlativ": "am kältesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "klein",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "کوچک",
+    "example": "Das Kind ist noch klein.",
+    "adjective": {
+      "grundform": "klein",
+      "komparativ": "kleiner",
+      "superlativ": "am kleinsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "klug",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "باهوش",
+    "example": "Das Kind ist klug.",
+    "adjective": {
+      "grundform": "klug",
+      "komparativ": "klüger",
+      "superlativ": "am klügsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "komisch",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خنده‌دار",
+    "example": "Die Geschichte ist komisch.",
+    "adjective": {
+      "grundform": "komisch",
+      "komparativ": "komischer",
+      "superlativ": "am komischsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "krank",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بیمار",
+    "example": "Er ist heute krank.",
+    "adjective": {
+      "grundform": "krank",
+      "komparativ": "kranker",
+      "superlativ": "am kranksten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "kurz",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "کوتاه",
+    "example": "Die Antwort war kurz und klar.",
+    "adjective": {
+      "grundform": "kurz",
+      "komparativ": "kürzer",
+      "superlativ": "am kürzesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "kühl",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خنک",
+    "example": "Der Abend ist kühl.",
+    "adjective": {
+      "grundform": "kühl",
+      "komparativ": "kühler",
+      "superlativ": "am kühlsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "lang",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "دراز / طولانی",
+    "example": "Der Weg ist lang und mühsam.",
+    "adjective": {
+      "grundform": "lang",
+      "komparativ": "länger",
+      "superlativ": "am längsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "langsam",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آهسته",
+    "example": "Die Schnecke ist langsam.",
+    "adjective": {
+      "grundform": "langsam",
+      "komparativ": "langsamer",
+      "superlativ": "am langsamsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "langweilig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خسته‌کننده",
+    "example": "Der Film war langweilig.",
+    "adjective": {
+      "grundform": "langweilig",
+      "komparativ": "langweiliger",
+      "superlativ": "am langweiligsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "laut",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بلند",
+    "example": "Die Musik ist laut.",
+    "adjective": {
+      "grundform": "laut",
+      "komparativ": "lauter",
+      "superlativ": "am lautesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "lebendig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زنده",
+    "example": "Die Pflanze ist lebendig.",
+    "adjective": {
+      "grundform": "lebendig",
+      "komparativ": "lebendiger",
+      "superlativ": "am lebendigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "leer",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خالی",
+    "example": "Das Glas ist leer.",
+    "adjective": {
+      "grundform": "leer",
+      "komparativ": "leerer",
+      "superlativ": "am leersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "leicht",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سبک",
+    "example": "Die Tasche ist leicht.",
+    "adjective": {
+      "grundform": "leicht",
+      "komparativ": "leichter",
+      "superlativ": "am leichtesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "leise",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آرام / بی‌صدا",
+    "example": "Sprich bitte leise.",
+    "adjective": {
+      "grundform": "leise",
+      "komparativ": "leiser",
+      "superlativ": "am leisesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "lieb",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "دوست‌داشتنی",
+    "example": "Das ist ein liebes Kind.",
+    "adjective": {
+      "grundform": "lieb",
+      "komparativ": "lieber",
+      "superlativ": "am liebsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "manchmal",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "گاهی",
+    "example": "Manchmal regnet es.",
+    "adjective": {
+      "grundform": "manchmal",
+      "komparativ": "manchmaler",
+      "superlativ": "am manchmalsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "mild",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ملایم",
+    "example": "Der Käse ist mild.",
+    "adjective": {
+      "grundform": "mild",
+      "komparativ": "milder",
+      "superlativ": "am mildesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "mutig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "شجاع",
+    "example": "Der Junge ist mutig.",
+    "adjective": {
+      "grundform": "mutig",
+      "komparativ": "mutiger",
+      "superlativ": "am mutigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "möglich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ممکن",
+    "example": "Das ist möglich.",
+    "adjective": {
+      "grundform": "möglich",
+      "komparativ": "möglicher",
+      "superlativ": "am möglichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "müde",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خسته",
+    "example": "Das Kind ist müde.",
+    "adjective": {
+      "grundform": "müde",
+      "komparativ": "müder",
+      "superlativ": "am müdesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "nah",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "نزدیک",
+    "example": "Der Bahnhof ist nah.",
+    "adjective": {
+      "grundform": "nah",
+      "komparativ": "näher",
+      "superlativ": "am nächsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "nass",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خیس",
+    "example": "Der Regen macht alles nass.",
+    "adjective": {
+      "grundform": "nass",
+      "komparativ": "nasser",
+      "superlativ": "am nassesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "nett",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مهربان",
+    "example": "Mein Lehrer ist nett.",
+    "adjective": {
+      "grundform": "nett",
+      "komparativ": "netter",
+      "superlativ": "am nettesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "neu",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "جدید",
+    "example": "Das Handy ist neu.",
+    "adjective": {
+      "grundform": "neu",
+      "komparativ": "neuer",
+      "superlativ": "am neuesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "nie",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "هرگز",
+    "example": "Er kommt nie zu spät.",
+    "adjective": {
+      "grundform": "nie",
+      "komparativ": "nie",
+      "superlativ": "am niesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "niedrig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "پایین",
+    "example": "Der Preis ist niedrig.",
+    "adjective": {
+      "grundform": "niedrig",
+      "komparativ": "niedriger",
+      "superlativ": "am niedrigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "notwendig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ضروری",
+    "example": "Ein Pass ist notwendig.",
+    "adjective": {
+      "grundform": "notwendig",
+      "komparativ": "notwendiger",
+      "superlativ": "am notwendigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "offen",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "باز",
+    "example": "Die Tür ist offen.",
+    "adjective": {
+      "grundform": "offen",
+      "komparativ": "offener",
+      "superlativ": "am offensten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "oft",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زیاد",
+    "example": "Wir treffen uns oft.",
+    "adjective": {
+      "grundform": "oft",
+      "komparativ": "öfter",
+      "superlativ": "am oftsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "ordentlich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مرتب",
+    "example": "Sei bitte ordentlich.",
+    "adjective": {
+      "grundform": "ordentlich",
+      "komparativ": "ordentlicher",
+      "superlativ": "am ordentlichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "pünktlich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سر وقت",
+    "example": "Er ist immer pünktlich.",
+    "adjective": {
+      "grundform": "pünktlich",
+      "komparativ": "pünktlicher",
+      "superlativ": "am pünktlichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "rau",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زبر",
+    "example": "Das Papier ist rau.",
+    "adjective": {
+      "grundform": "rau",
+      "komparativ": "rauer",
+      "superlativ": "am rauesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "richtig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "درست",
+    "example": "Die Antwort ist richtig.",
+    "adjective": {
+      "grundform": "richtig",
+      "komparativ": "richtiger",
+      "superlativ": "am richtigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "rot",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "قرمز",
+    "example": "Der Apfel ist rot.",
+    "adjective": {
+      "grundform": "rot",
+      "komparativ": "roter",
+      "superlativ": "am rotesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "ruhig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "آرام",
+    "example": "Die Nacht ist ruhig.",
+    "adjective": {
+      "grundform": "ruhig",
+      "komparativ": "ruhiger",
+      "superlativ": "am ruhigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "rund",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "گرد",
+    "example": "Der Teller ist rund.",
+    "adjective": {
+      "grundform": "rund",
+      "komparativ": "runder",
+      "superlativ": "am rundesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "salzig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "شور",
+    "example": "Die Suppe ist salzig.",
+    "adjective": {
+      "grundform": "salzig",
+      "komparativ": "salziger",
+      "superlativ": "am salzigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sauber",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "تمیز",
+    "example": "Die Küche ist sauber.",
+    "adjective": {
+      "grundform": "sauber",
+      "komparativ": "sauberer",
+      "superlativ": "am saubersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sauer",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ترش",
+    "example": "Die Zitrone ist sauer.",
+    "adjective": {
+      "grundform": "sauer",
+      "komparativ": "saurer",
+      "superlativ": "am sauersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "scharf",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "تند",
+    "example": "Das Curry ist scharf.",
+    "adjective": {
+      "grundform": "scharf",
+      "komparativ": "schärfer",
+      "superlativ": "am schärfsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schlau",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زیرک",
+    "example": "Der Fuchs ist schlau.",
+    "adjective": {
+      "grundform": "schlau",
+      "komparativ": "schlauer",
+      "superlativ": "am schlauesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schlecht",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بد",
+    "example": "Das Wetter ist schlecht.",
+    "adjective": {
+      "grundform": "schlecht",
+      "komparativ": "schlechter",
+      "superlativ": "am schlechtesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schmal",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "باریک",
+    "example": "Der Pfad ist schmal.",
+    "adjective": {
+      "grundform": "schmal",
+      "komparativ": "schmaler",
+      "superlativ": "am schmalsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schmutzig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "کثیف",
+    "example": "Die Hände sind schmutzig.",
+    "adjective": {
+      "grundform": "schmutzig",
+      "komparativ": "schmutziger",
+      "superlativ": "am schmutzigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schnell",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سریع",
+    "example": "Das Auto fährt schnell.",
+    "adjective": {
+      "grundform": "schnell",
+      "komparativ": "schneller",
+      "superlativ": "am schnellsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schwach",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ضعیف",
+    "example": "Der Strom ist schwach.",
+    "adjective": {
+      "grundform": "schwach",
+      "komparativ": "schwächer",
+      "superlativ": "am schwächsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schwarz",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سیاه",
+    "example": "Die Katze ist schwarz.",
+    "adjective": {
+      "grundform": "schwarz",
+      "komparativ": "schwarzer",
+      "superlativ": "am schwärzesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schwer",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سنگین",
+    "example": "Der Koffer ist schwer.",
+    "adjective": {
+      "grundform": "schwer",
+      "komparativ": "schwerer",
+      "superlativ": "am schwersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "schön",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زیبا",
+    "example": "Die Blume ist schön.",
+    "adjective": {
+      "grundform": "schön",
+      "komparativ": "schöner",
+      "superlativ": "am schönsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "selten",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "کمیاب",
+    "example": "Das Wetter ist selten so gut.",
+    "adjective": {
+      "grundform": "selten",
+      "komparativ": "seltener",
+      "superlativ": "am seltensten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "sicher",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ایمن",
+    "example": "Das Haus ist sicher.",
+    "adjective": {
+      "grundform": "sicher",
+      "komparativ": "sicherer",
+      "superlativ": "am sichersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "spitz",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "نوک‌تیز",
+    "example": "Der Bleistift ist spitz.",
+    "adjective": {
+      "grundform": "spitz",
+      "komparativ": "spitzer",
+      "superlativ": "am spitzesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "spät",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "دیر",
+    "example": "Er kommt heute spät.",
+    "adjective": {
+      "grundform": "spät",
+      "komparativ": "später",
+      "superlativ": "am spätesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "stark",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "قوی",
+    "example": "Der Mann ist stark.",
+    "adjective": {
+      "grundform": "stark",
+      "komparativ": "stärker",
+      "superlativ": "am stärksten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "steil",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "تند (شیب)",
+    "example": "Der Berg ist steil.",
+    "adjective": {
+      "grundform": "steil",
+      "komparativ": "steiler",
+      "superlativ": "am steilsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "stolz",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مغرور",
+    "example": "Er ist stolz auf seine Arbeit.",
+    "adjective": {
+      "grundform": "stolz",
+      "komparativ": "stolzer",
+      "superlativ": "am stolzesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "süß",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "شیرین",
+    "example": "Der Zucker ist süß.",
+    "adjective": {
+      "grundform": "süß",
+      "komparativ": "süßer",
+      "superlativ": "am süßesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "teuer",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "گران",
+    "example": "Das Hotel ist teuer.",
+    "adjective": {
+      "grundform": "teuer",
+      "komparativ": "teurer",
+      "superlativ": "am teuersten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "tief",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "عمیق",
+    "example": "Der See ist tief.",
+    "adjective": {
+      "grundform": "tief",
+      "komparativ": "tiefer",
+      "superlativ": "am tiefsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "tot",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مرده",
+    "example": "Der Baum ist tot.",
+    "adjective": {
+      "grundform": "tot",
+      "komparativ": "toter",
+      "superlativ": "am totesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "traurig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "غمگین",
+    "example": "Sie ist heute traurig.",
+    "adjective": {
+      "grundform": "traurig",
+      "komparativ": "trauriger",
+      "superlativ": "am traurigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "trocken",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خشک",
+    "example": "Das Tuch ist trocken.",
+    "adjective": {
+      "grundform": "trocken",
+      "komparativ": "trockener",
+      "superlativ": "am trockensten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "unmöglich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "غیرممکن",
+    "example": "Das ist unmöglich.",
+    "adjective": {
+      "grundform": "unmöglich",
+      "komparativ": "unmöglicher",
+      "superlativ": "am unmöglichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "unwichtig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بی‌اهمیت",
+    "example": "Das Detail ist unwichtig.",
+    "adjective": {
+      "grundform": "unwichtig",
+      "komparativ": "unwichtiger",
+      "superlativ": "am unwichtigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "verboten",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "ممنوع",
+    "example": "Parken ist verboten.",
+    "adjective": {
+      "grundform": "verboten",
+      "komparativ": "verbotener",
+      "superlativ": "am verbotensten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "verschieden",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "متفاوت",
+    "example": "Die Meinungen sind verschieden.",
+    "adjective": {
+      "grundform": "verschieden",
+      "komparativ": "verschiedener",
+      "superlativ": "am verschiedensten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "voll",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "پر",
+    "example": "Der Korb ist voll.",
+    "adjective": {
+      "grundform": "voll",
+      "komparativ": "voller",
+      "superlativ": "am vollsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wach",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بیدار",
+    "example": "Ich bin noch wach.",
+    "adjective": {
+      "grundform": "wach",
+      "komparativ": "wacher",
+      "superlativ": "am wachsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "warm",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "گرم",
+    "example": "Die Suppe ist warm.",
+    "adjective": {
+      "grundform": "warm",
+      "komparativ": "wärmer",
+      "superlativ": "am wärmsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "weich",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "نرم",
+    "example": "Das Kissen ist weich.",
+    "adjective": {
+      "grundform": "weich",
+      "komparativ": "weicher",
+      "superlativ": "am weichsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "weiß",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "سفید",
+    "example": "Die Wand ist weiß.",
+    "adjective": {
+      "grundform": "weiß",
+      "komparativ": "weißer",
+      "superlativ": "am weißesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wichtig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "مهم",
+    "example": "Die Gesundheit ist wichtig.",
+    "adjective": {
+      "grundform": "wichtig",
+      "komparativ": "wichtiger",
+      "superlativ": "am wichtigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "wild",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "وحشی",
+    "example": "Das Pferd ist wild.",
+    "adjective": {
+      "grundform": "wild",
+      "komparativ": "wilder",
+      "superlativ": "am wildesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zahm",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "رام",
+    "example": "Der Hund ist zahm.",
+    "adjective": {
+      "grundform": "zahm",
+      "komparativ": "zahmer",
+      "superlativ": "am zahmsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zu",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "بسته",
+    "example": "Das Fenster ist zu.",
+    "adjective": {
+      "grundform": "zu",
+      "komparativ": "zuer",
+      "superlativ": "am zuesten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zu viel",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "زیادی",
+    "example": "Das ist zu viel Arbeit.",
+    "adjective": {
+      "grundform": "zu viel",
+      "komparativ": "zu vieler",
+      "superlativ": "am zu vielsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zu wenig",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "خیلی کم",
+    "example": "Zeit ist zu wenig.",
+    "adjective": {
+      "grundform": "zu wenig",
+      "komparativ": "zu weniger",
+      "superlativ": "am zu wenigsten"
+    },
+    "_persianReview": true
+  },
+  {
+    "id": "zufrieden",
+    "wordType": "adjective",
+    "topic": null,
+    "persian": "راضی",
+    "example": "Ich bin zufrieden mit dem Ergebnis.",
+    "adjective": {
+      "grundform": "zufrieden",
+      "komparativ": "zufriedener",
+      "superlativ": "am zufriedensten"
+    },
+    "_persianReview": true
+  }
+]
