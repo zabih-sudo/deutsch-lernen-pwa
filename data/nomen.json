@@ -996,7 +996,7 @@
     }
   },
   {
-    "id": "unternehmen",
+    "id": "das-unternehmen",
     "wordType": "noun",
     "topic": "wirtschaft",
     "persian": "شرکت",
@@ -1077,6 +1077,435 @@
       "artikel": "die",
       "singular": "Lieferkette",
       "plural": "Lieferketten"
+    }
+  },
+  {
+    "id": "anforderung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "نیاز / الزام",
+    "definition": "Das, was man für eine Aufgabe unbedingt können oder haben muss.",
+    "example": "Die fachlichen Anforderungen an diese Stelle sind sehr hoch.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Anforderung",
+      "plural": "Anforderungen"
+    }
+  },
+  {
+    "id": "anregung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "پیشنهاد / انگیزه",
+    "definition": "Ein Vorschlag oder Gedanke, der jemanden zu etwas Neuem bringt.",
+    "example": "Vielen Dank für die wertvolle Anregung in der Besprechung.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Anregung",
+      "plural": "Anregungen"
+    }
+  },
+  {
+    "id": "anstalt",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "مؤسسه (عمومی/دولتی)",
+    "definition": "Eine staatliche Einrichtung mit einer bestimmten Aufgabe, zum Beispiel Pflege oder Bildung.",
+    "example": "Er arbeitet seit mehreren Jahren in einer öffentlichen Anstalt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Anstalt",
+      "plural": "Anstalten"
+    }
+  },
+  {
+    "id": "antrag",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "درخواست رسمی",
+    "definition": "Ein offizielles Gesuch an eine Behörde oder Firma. Man möchte damit etwas bekommen, zum Beispiel eine Genehmigung.",
+    "example": "Ich habe den Antrag auf Verlängerung meines Visums eingereicht.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Antrag",
+      "plural": "Anträge"
+    }
+  },
+  {
+    "id": "auseinandersetzung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "بحث و جدل / کشمکش",
+    "definition": "Ein intensives Gespräch oder ein Streit zwischen zwei Parteien.",
+    "example": "Nach langer Auseinandersetzung fanden sie eine gemeinsame Lösung.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Auseinandersetzung",
+      "plural": "Auseinandersetzungen"
+    }
+  },
+  {
+    "id": "beitrag",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "سهم / کمک مالی",
+    "definition": "Das, was man selbst zu einer gemeinsamen Sache gibt. Oder: Geld, das man regelmäßig an eine Organisation zahlt.",
+    "example": "Jeder Mitarbeiter kann einen wichtigen Beitrag zum Gesamterfolg leisten.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Beitrag",
+      "plural": "Beiträge"
+    }
+  },
+  {
+    "id": "bedenken",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "نگرانی / تردید",
+    "definition": "Eine Sorge oder ein Zweifel gegenüber einer Entscheidung.",
+    "example": "Der Experte äußerte schwere Bedenken hinsichtlich der Sicherheit.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Bedenken",
+      "plural": "Bedenken"
+    }
+  },
+  {
+    "id": "beeintraechtigung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "اختلال / آسیب",
+    "definition": "Etwas funktioniert dadurch schlechter oder nicht mehr richtig.",
+    "example": "Die Großbaustelle führt zu Beeinträchtigungen im Schienenverkehr.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Beeinträchtigung",
+      "plural": "Beeinträchtigungen"
+    }
+  },
+  {
+    "id": "betrug",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "کلاهبرداری",
+    "definition": "Man täuscht andere Menschen absichtlich. So verschafft man sich einen Vorteil, der einem nicht zusteht.",
+    "example": "Die verdächtige E-Mail stellte sich schnell als Betrug heraus.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Betrug",
+      "plural": "Betrüge"
+    }
+  },
+  {
+    "id": "dienstleistung",
+    "wordType": "noun",
+    "topic": "wirtschaft",
+    "persian": "خدمات",
+    "definition": "Ein Angebot, bei dem man keine Ware bekommt, sondern eine Arbeit.",
+    "example": "Das IT-Unternehmen bietet digitale Dienstleistungen für Firmen an.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Dienstleistung",
+      "plural": "Dienstleistungen"
+    }
+  },
+  {
+    "id": "fortschritt",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "پیشرفت",
+    "definition": "Eine Sache wird mit der Zeit besser oder weiterentwickelt.",
+    "example": "Das Projekt macht dank guter Teamarbeit hervorragende Fortschritte.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Fortschritt",
+      "plural": "Fortschritte"
+    }
+  },
+  {
+    "id": "frist",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "مهلت",
+    "definition": "Ein fester Zeitpunkt, bis zu dem etwas fertig sein muss.",
+    "example": "Die Frist für die Abgabe der Dokumente endet diesen Freitag.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Frist",
+      "plural": "Fristen"
+    }
+  },
+  {
+    "id": "gesetz",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "قانون",
+    "definition": "Eine Regel, die der Staat beschließt. Alle Bürger müssen sich daran halten.",
+    "example": "Alle Bürger und Unternehmen müssen sich an das Gesetz halten.",
+    "noun": {
+      "artikel": "das",
+      "singular": "Gesetz",
+      "plural": "Gesetze"
+    }
+  },
+  {
+    "id": "grundlage",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "پایه / اساس",
+    "definition": "Das Wichtigste, worauf weiteres Wissen oder ein Plan aufbaut.",
+    "example": "Gegenseitiges Vertrauen ist die Basis und Grundlage jeder Partnerschaft.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Grundlage",
+      "plural": "Grundlagen"
+    }
+  },
+  {
+    "id": "herausforderung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "چالش",
+    "definition": "Eine schwierige Aufgabe, die viel Einsatz und Können braucht.",
+    "example": "Der Wechsel in ein neues Berufsfeld ist eine große Herausforderung.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Herausforderung",
+      "plural": "Herausforderungen"
+    }
+  },
+  {
+    "id": "huerde",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "مانع",
+    "definition": "Ein Hindernis, das man auf dem Weg zum Ziel überwinden muss.",
+    "example": "Die strenge Bürokratie ist oft eine hohe Hürde für Gründer.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Hürde",
+      "plural": "Hürden"
+    }
+  },
+  {
+    "id": "kompromiss",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "سازش / مصالحه",
+    "definition": "Eine Lösung für einen Streit. Beide Seiten geben dabei etwas nach.",
+    "example": "Nach stundenlanger Debatte erzielten die Parteien einen Kompromiss.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Kompromiss",
+      "plural": "Kompromisse"
+    }
+  },
+  {
+    "id": "konsequenz",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "پیامد / عاقبت",
+    "definition": "Die Folge, die sich aus einer Handlung oder Entscheidung ergibt.",
+    "example": "Unbedachte Entscheidungen ziehen oft negative Konsequenzen nach sich.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Konsequenz",
+      "plural": "Konsequenzen"
+    }
+  },
+  {
+    "id": "lage",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "وضعیت / موقعیت",
+    "definition": "Die aktuelle Situation, in der sich jemand oder etwas befindet.",
+    "example": "Die wirtschaftliche Lage des Unternehmens ist derzeit äußerst stabil.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Lage",
+      "plural": "Lagen"
+    }
+  },
+  {
+    "id": "nachteil",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "نقطه ضعف / عیب",
+    "definition": "Ein Aspekt, der eine Sache schlechter macht oder ihre Chancen verringert.",
+    "example": "Der hohe Anschaffungspreis ist der einzige Nachteil dieses Geräts.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Nachteil",
+      "plural": "Nachteile"
+    }
+  },
+  {
+    "id": "pflicht",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "وظیفه",
+    "definition": "Eine Aufgabe, die man aus moralischen oder rechtlichen Gründen erfüllen muss.",
+    "example": "Es ist meine Pflicht als Leiter, Sie über Risiken aufzuklären.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Pflicht",
+      "plural": "Pflichten"
+    }
+  },
+  {
+    "id": "rahmendaten",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "اطلاعات پایه / چارچوب کلی",
+    "definition": "Die wichtigsten festen Fakten zu einer Planung oder einem Vertrag.",
+    "example": "Die Rahmendaten des Projekts wurden im Kick-off-Meeting festgelegt.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Rahmendaten",
+      "plural": null
+    }
+  },
+  {
+    "id": "rueckmeldung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "بازخورد",
+    "definition": "Eine Antwort, in der jemand eine Leistung oder Arbeit bewertet.",
+    "example": "Ich habe vom Auftraggeber noch keine Rückmeldung erhalten.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Rückmeldung",
+      "plural": "Rückmeldungen"
+    }
+  },
+  {
+    "id": "schwerpunkt",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "نقطه تمرکز / محور اصلی",
+    "definition": "Das wichtigste Thema einer Arbeit oder Diskussion.",
+    "example": "Der Schwerpunkt der heutigen Schulung liegt auf Netzwerksicherheit.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Schwerpunkt",
+      "plural": "Schwerpunkte"
+    }
+  },
+  {
+    "id": "steigerung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "افزایش",
+    "definition": "Ein Wert wird über die Zeit größer oder besser.",
+    "example": "Das Unternehmen verzeichnete eine Steigerung der Produktivität.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Steigerung",
+      "plural": "Steigerungen"
+    }
+  },
+  {
+    "id": "ursache",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "علت",
+    "definition": "Der Grund, warum ein bestimmtes Ereignis passiert.",
+    "example": "Die Ursache für den plötzlichen Systemausfall wird derzeit untersucht.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Ursache",
+      "plural": "Ursachen"
+    }
+  },
+  {
+    "id": "vereinbarung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "توافق‌نامه / قرارداد",
+    "definition": "Eine Abmachung zwischen mehreren Personen. Alle Beteiligten stimmen ihr zu.",
+    "example": "Wir haben eine schriftliche Vereinbarung über die Lieferzeiten getroffen.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Vereinbarung",
+      "plural": "Vereinbarungen"
+    }
+  },
+  {
+    "id": "vorgang",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "روند / فرآیند",
+    "definition": "Ein Prozess, der gerade abläuft oder bearbeitet wird.",
+    "example": "Dieser administrative Vorgang erfordert die Freigabe der Leitung.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Vorgang",
+      "plural": "Vorgänge"
+    }
+  },
+  {
+    "id": "voraussetzung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "پیش‌شرط",
+    "definition": "Eine Bedingung, die zuerst erfüllt sein muss, bevor etwas beginnen kann.",
+    "example": "Das B1-Zertifikat ist eine wichtige Voraussetzung für diesen Kurs.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Voraussetzung",
+      "plural": "Voraussetzungen"
+    }
+  },
+  {
+    "id": "widerstand",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "مقاومت",
+    "definition": "Eine Gegenwehr gegen eine Maßnahme, eine Meinung oder eine Kraft.",
+    "example": "Der neue Entwurf stieß im Team auf unerwarteten Widerstand.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Widerstand",
+      "plural": "Widerstände"
+    }
+  },
+  {
+    "id": "wirkung",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "تأثیر / اثر",
+    "definition": "Das Ergebnis, das eine Ursache oder Maßnahme auslöst.",
+    "example": "Die ergriffenen Optimierungen zeigten sofort eine positive Wirkung.",
+    "noun": {
+      "artikel": "die",
+      "singular": "Wirkung",
+      "plural": "Wirkungen"
+    }
+  },
+  {
+    "id": "zusammenhang",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "ارتباط / پیوستگی",
+    "definition": "Eine Verbindung zwischen mehreren Ereignissen oder Themen.",
+    "example": "Es besteht ein direkter Zusammenhang zwischen Vorbereitung und Erfolg.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Zusammenhang",
+      "plural": "Zusammenhänge"
+    }
+  },
+  {
+    "id": "zustand",
+    "wordType": "noun",
+    "topic": null,
+    "persian": "وضعیت / حالت",
+    "definition": "So, wie sich eine Sache oder Person gerade befindet.",
+    "example": "Das System befindet sich nach dem Update in einem stabilen Zustand.",
+    "noun": {
+      "artikel": "der",
+      "singular": "Zustand",
+      "plural": "Zustände"
     }
   }
 ]

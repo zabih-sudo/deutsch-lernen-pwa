@@ -1156,6 +1156,7 @@
     "wordType": "verb",
     "topic": null,
     "persian": "اجتناب کردن",
+    "definition": "Man handelt so, dass etwas Schlechtes gar nicht erst passiert.",
     "example": "Er vermied den großen Konflikt mit seinem Kollegen, weil er den Frieden wollte.",
     "verb": {
       "infinitiv": "vermeiden",
@@ -1312,10 +1313,10 @@
     "wordType": "verb",
     "topic": null,
     "persian": "استعفا دادن",
-    "example": "Der alte König abdankte im Jahr 1918 und übergab die Macht dem Parlament.",
+    "example": "Der alte König dankte im Jahr 1918 ab und übergab die Macht dem Parlament.",
     "verb": {
       "infinitiv": "abdanken",
-      "praeteritum": "abdankte",
+      "praeteritum": "dankte ab",
       "partizip2": "abgedankt"
     }
   },
@@ -1384,6 +1385,7 @@
     "wordType": "verb",
     "topic": null,
     "persian": "رای دادن / هماهنگ کردن",
+    "definition": "Mehrere Personen stimmen ab. So treffen sie gemeinsam eine Entscheidung.",
     "example": "Das gesamte Parlament stimmte über den neuen Gesetzentwurf in der Sitzung ab.",
     "verb": {
       "infinitiv": "abstimmen",
@@ -1804,6 +1806,7 @@
     "wordType": "verb",
     "topic": null,
     "persian": "مختل کردن / آسیب زدن",
+    "definition": "Etwas wird dadurch schlechter, zum Beispiel die Qualität oder die Gesundheit.",
     "example": "Der laute Straßenlärm beeinträchtigte die Konzentration der Studenten während der Prüfung.",
     "verb": {
       "infinitiv": "beeinträchtigen",
@@ -1936,6 +1939,7 @@
     "wordType": "verb",
     "topic": null,
     "persian": "در نظر گرفتن",
+    "definition": "Man denkt bei einer Planung bewusst an bestimmte Fakten oder Wünsche.",
     "example": "Die verantwortliche Kommission berücksichtigte bei der Planung alle möglichen Risiken.",
     "verb": {
       "infinitiv": "berücksichtigen",
@@ -2596,6 +2600,7 @@
     "wordType": "verb",
     "topic": null,
     "persian": "فراهم کردن",
+    "definition": "Man schafft die Bedingungen dafür, dass etwas passieren kann.",
     "example": "Die neue Technik ermöglichte völlig neue Wege der digitalen Kommunikation.",
     "verb": {
       "infinitiv": "ermöglichen",
@@ -3316,6 +3321,7 @@
     "wordType": "verb",
     "topic": null,
     "persian": "اندازه گرفتن",
+    "definition": "Man bestimmt einen genauen Wert oder eine Größe mit Zahlen.",
     "example": "Der Arzt maß den Blutdruck des Patienten vor der wichtigen Untersuchung.",
     "verb": {
       "infinitiv": "messen",
@@ -3849,6 +3855,565 @@
       "infinitiv": "verschwinden",
       "praeteritum": "verschwand",
       "partizip2": "verschwunden"
+    }
+  },
+  {
+    "id": "ablehnen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "رد کردن",
+    "definition": "Man nimmt ein Angebot oder eine Idee nicht an. Man sagt Nein dazu.",
+    "example": "Er musste das Angebot aus zeitlichen Gründen leider ablehnen.",
+    "verb": {
+      "infinitiv": "ablehnen",
+      "praeteritum": "lehnte ab",
+      "partizip2": "abgelehnt"
+    }
+  },
+  {
+    "id": "anzweifeln",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "زیر سؤال بردن / تردید کردن",
+    "definition": "Man glaubt nicht, dass etwas wahr oder richtig ist.",
+    "example": "Niemand im Team möchte deine fachliche Kompetenz anzweifeln.",
+    "verb": {
+      "infinitiv": "anzweifeln",
+      "praeteritum": "zweifelte an",
+      "partizip2": "angezweifelt"
+    }
+  },
+  {
+    "id": "ausgehen-von",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "فرض کردن / بر مبنای چیزی در نظر گرفتن",
+    "definition": "Man nimmt etwas als sicher an und denkt von dort aus weiter.",
+    "example": "Wir gehen von einer weiterhin positiven Entwicklung aus.",
+    "verb": {
+      "infinitiv": "ausgehen von",
+      "praeteritum": "ging aus",
+      "partizip2": "ausgegangen"
+    }
+  },
+  {
+    "id": "ausschliessen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "منتفی دانستن / مستثنی کردن",
+    "definition": "Man macht etwas unmöglich oder lässt es gar nicht erst zu.",
+    "example": "Technische Fehler können wir im Vorfeld nie ganz ausschließen.",
+    "verb": {
+      "infinitiv": "ausschließen",
+      "praeteritum": "schloss aus",
+      "partizip2": "ausgeschlossen"
+    }
+  },
+  {
+    "id": "auswirken",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تأثیر گذاشتن (بر چیزی)",
+    "definition": "Etwas hat spürbare Folgen für eine andere Sache oder Person.",
+    "example": "Die neue Regelung wirkt sich direkt auf unser tägliches Budget aus.",
+    "verb": {
+      "infinitiv": "auswirken",
+      "praeteritum": "wirkte aus",
+      "partizip2": "ausgewirkt"
+    }
+  },
+  {
+    "id": "befuerworten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "طرفداری کردن / حمایت کردن",
+    "definition": "Man findet einen Vorschlag gut und unterstützt ihn aktiv.",
+    "example": "Viele Bürger befürworten den Ausbau des öffentlichen Nahverkehrs.",
+    "verb": {
+      "infinitiv": "befürworten",
+      "praeteritum": "befürwortete",
+      "partizip2": "befürwortet"
+    }
+  },
+  {
+    "id": "begrenzen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "محدود کردن",
+    "definition": "Man setzt eine feste Grenze, damit etwas nicht weiter wächst.",
+    "example": "Wir müssen die Ausgaben im laufenden Monat strikt begrenzen.",
+    "verb": {
+      "infinitiv": "begrenzen",
+      "praeteritum": "begrenzte",
+      "partizip2": "begrenzt"
+    }
+  },
+  {
+    "id": "beibehalten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "حفظ کردن / ادامه دادن",
+    "definition": "Man führt eine bestehende Methode oder Regel unverändert weiter.",
+    "example": "Wir sollten diesen bewährten Prozess im Betrieb beibehalten.",
+    "verb": {
+      "infinitiv": "beibehalten",
+      "praeteritum": "behielt bei",
+      "partizip2": "beibehalten"
+    }
+  },
+  {
+    "id": "beschleunigen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تسریع کردن / سرعت بخشیدن",
+    "definition": "Man macht einen Ablauf deutlich schneller.",
+    "example": "Neue Software-Tools können die täglichen Arbeitsabläufe beschleunigen.",
+    "verb": {
+      "infinitiv": "beschleunigen",
+      "praeteritum": "beschleunigte",
+      "partizip2": "beschleunigt"
+    }
+  },
+  {
+    "id": "bestehen-auf",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اصرار کردن (بر چیزی)",
+    "definition": "Man verlangt sehr bestimmt, dass etwas genau so erfüllt wird.",
+    "example": "Der Kunde besteht auf einer schriftlichen Bestätigung der Vereinbarung.",
+    "verb": {
+      "infinitiv": "bestehen auf",
+      "praeteritum": "bestand auf",
+      "partizip2": "bestanden auf"
+    }
+  },
+  {
+    "id": "bewaeltigen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "از پس چیزی برآمدن / مدیریت کردن",
+    "definition": "Man schafft eine schwierige Aufgabe oder Krise erfolgreich.",
+    "example": "Gemeinsam können wir auch dieses anspruchsvolle Projekt bewältigen.",
+    "verb": {
+      "infinitiv": "bewältigen",
+      "praeteritum": "bewältigte",
+      "partizip2": "bewältigt"
+    }
+  },
+  {
+    "id": "bezweifeln",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "شک داشتن / تردید داشتن",
+    "definition": "Man ist sich bei etwas unsicher und hält es für unwahrscheinlich.",
+    "example": "Ich bezweifle sehr, dass dieser unvorbereitete Plan funktioniert.",
+    "verb": {
+      "infinitiv": "bezweifeln",
+      "praeteritum": "bezweifelte",
+      "partizip2": "bezweifelt"
+    }
+  },
+  {
+    "id": "begruenden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "دلیل آوردن / توجیه کردن",
+    "definition": "Man nennt Gründe für eine Entscheidung oder Aussage.",
+    "example": "Können Sie Ihre Entscheidung in wenigen Sätzen begründen?",
+    "verb": {
+      "infinitiv": "begründen",
+      "praeteritum": "begründete",
+      "partizip2": "begründet"
+    }
+  },
+  {
+    "id": "beurteilen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ارزیابی کردن / قضاوت کردن",
+    "definition": "Man prüft etwas genau. Danach bildet man sich eine Meinung darüber.",
+    "example": "Der Gutachter muss den Zustand des Gebäudes fachgerecht beurteilen.",
+    "verb": {
+      "infinitiv": "beurteilen",
+      "praeteritum": "beurteilte",
+      "partizip2": "beurteilt"
+    }
+  },
+  {
+    "id": "darlegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "توضیح دادن / شرح دادن",
+    "definition": "Man erklärt schwierige Zusammenhänge Schritt für Schritt und verständlich.",
+    "example": "Der Entwickler legte seine Sicherheitsarchitektur im Detail dar.",
+    "verb": {
+      "infinitiv": "darlegen",
+      "praeteritum": "legte dar",
+      "partizip2": "dargelegt"
+    }
+  },
+  {
+    "id": "durchfuehren",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "انجام دادن / اجرا کردن",
+    "definition": "Man setzt eine geplante Aktion oder Untersuchung praktisch um.",
+    "example": "Das Labor wird die Qualitätsprüfung morgen früh durchführen.",
+    "verb": {
+      "infinitiv": "durchführen",
+      "praeteritum": "führte durch",
+      "partizip2": "durchgeführt"
+    }
+  },
+  {
+    "id": "eingestehen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اعتراف کردن",
+    "definition": "Man gibt offen zu, dass man einen Fehler gemacht hat.",
+    "example": "Er musste sich schließlich eingestehen, dass die Kalkulation falsch war.",
+    "verb": {
+      "infinitiv": "eingestehen",
+      "praeteritum": "gestand ein",
+      "partizip2": "eingestanden"
+    }
+  },
+  {
+    "id": "einschraenken",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "محدود کردن / کاهش دادن",
+    "definition": "Man verringert bewusst die Menge oder die Freiheit von etwas.",
+    "example": "Wir müssen die unnötigen Ausgaben im Betrieb einschränken.",
+    "verb": {
+      "infinitiv": "einschränken",
+      "praeteritum": "schränkte ein",
+      "partizip2": "eingeschränkt"
+    }
+  },
+  {
+    "id": "einschaetzen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ارزیابی کردن / برآورد کردن",
+    "definition": "Man bewertet eine Lage oder ein Risiko aus eigener Erfahrung.",
+    "example": "Es ist im Moment schwer einzuschätzen, wie der Markt reagiert.",
+    "verb": {
+      "infinitiv": "einschätzen",
+      "praeteritum": "schätzte ein",
+      "partizip2": "eingeschätzt"
+    }
+  },
+  {
+    "id": "einwenden",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اعتراض کردن / ایراد گرفتن",
+    "definition": "Man bringt in einer Diskussion ein Gegenargument vor.",
+    "example": "Gegen diesen durchdachten Vorschlag lässt sich kaum etwas einwenden.",
+    "verb": {
+      "infinitiv": "einwenden",
+      "praeteritum": "wandte ein",
+      "partizip2": "eingewandt"
+    }
+  },
+  {
+    "id": "einwilligen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "رضایت دادن / موافقت کردن",
+    "definition": "Offiziell Ja sagen zu einem Plan oder Vertrag.",
+    "example": "Sie hat nach kurzer Bedenkzeit in die Vertragsänderung eingewilligt.",
+    "verb": {
+      "infinitiv": "einwilligen",
+      "praeteritum": "willigte ein",
+      "partizip2": "eingewilligt"
+    }
+  },
+  {
+    "id": "ergaenzen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تکمیل کردن",
+    "definition": "Man macht etwas vollständig, indem man fehlende Teile hinzufügt.",
+    "example": "Möchten Sie diesem Protokoll noch weitere Punkte ergänzen?",
+    "verb": {
+      "infinitiv": "ergänzen",
+      "praeteritum": "ergänzte",
+      "partizip2": "ergänzt"
+    }
+  },
+  {
+    "id": "erwaegen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "در نظر گرفتن / سنجیدن",
+    "definition": "Man denkt gründlich über verschiedene Möglichkeiten nach.",
+    "example": "Wir erwägen derzeit die Anschaffung eines neuen Serversystems.",
+    "verb": {
+      "infinitiv": "erwägen",
+      "praeteritum": "erwog",
+      "partizip2": "erwogen"
+    }
+  },
+  {
+    "id": "erwerben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "به دست آوردن / کسب کردن",
+    "definition": "Man bekommt etwas durch Kauf, Arbeit oder Lernen.",
+    "example": "Er hat im Laufe der Jahre fundierte IT-Kenntnisse erworben.",
+    "verb": {
+      "infinitiv": "erwerben",
+      "praeteritum": "erwarb",
+      "partizip2": "erworben"
+    }
+  },
+  {
+    "id": "gelegen-kommen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "به موقع بودن / مناسب افتادن",
+    "definition": "Etwas passiert genau zum richtigen, günstigen Zeitpunkt.",
+    "example": "Deine Unterstützung bei der Vorbereitung kommt mir sehr gelegen.",
+    "verb": {
+      "infinitiv": "gelegen kommen",
+      "praeteritum": "kam gelegen",
+      "partizip2": "gelegen gekommen"
+    }
+  },
+  {
+    "id": "gewaehrleisten",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "تضمین کردن",
+    "definition": "Man sorgt dafür, dass ein bestimmter Zustand sicher vorhanden ist.",
+    "example": "Die Sicherheitsmaßnahmen gewährleisten den Schutz aller Daten.",
+    "verb": {
+      "infinitiv": "gewährleisten",
+      "praeteritum": "gewährleistete",
+      "partizip2": "gewährleistet"
+    }
+  },
+  {
+    "id": "hervorheben",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "برجسته کردن / تأکید کردن",
+    "definition": "Man betont einen bestimmten Punkt besonders und macht ihn sichtbar.",
+    "example": "Ich möchte diesen zentralen Punkt in der Präsentation hervorheben.",
+    "verb": {
+      "infinitiv": "hervorheben",
+      "praeteritum": "hob hervor",
+      "partizip2": "hervorgehoben"
+    }
+  },
+  {
+    "id": "nachweisen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "ثابت کردن / اثبات کردن",
+    "definition": "Man belegt mit Fakten oder Beweisen, dass eine Aussage stimmt.",
+    "example": "Sie müssen Ihre Qualifikation durch Zeugnisse schriftlich nachweisen.",
+    "verb": {
+      "infinitiv": "nachweisen",
+      "praeteritum": "wies nach",
+      "partizip2": "nachgewiesen"
+    }
+  },
+  {
+    "id": "scheitern",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "شکست خوردن",
+    "definition": "Man erreicht ein Ziel nicht, das man sich vorgenommen hatte.",
+    "example": "Das Verhandlungsprojekt ist leider an zu hohen Forderungen gescheitert.",
+    "verb": {
+      "infinitiv": "scheitern",
+      "praeteritum": "scheiterte",
+      "partizip2": "gescheitert"
+    }
+  },
+  {
+    "id": "sicherstellen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "اطمینان حاصل کردن / تأمین کردن",
+    "definition": "Man sorgt dafür, dass etwas ohne Unterbrechung funktioniert.",
+    "example": "Wir müssen das tägliche Backup aller Daten unbedingt sicherstellen.",
+    "verb": {
+      "infinitiv": "sicherstellen",
+      "praeteritum": "stellte sicher",
+      "partizip2": "sichergestellt"
+    }
+  },
+  {
+    "id": "ueberdenken",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "بازنگری کردن / دوباره فکر کردن",
+    "definition": "Man denkt noch einmal kritisch über eine Entscheidung nach.",
+    "example": "Wir müssen unsere Strategie angesichts der Ereignisse überdenken.",
+    "verb": {
+      "infinitiv": "überdenken",
+      "praeteritum": "überdachte",
+      "partizip2": "überdacht"
+    }
+  },
+  {
+    "id": "uebereinstimmen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "مطابقت داشتن / هم‌خوانی داشتن",
+    "definition": "Zwei Meinungen oder Inhalte sind genau gleich.",
+    "example": "Seine Angaben stimmen exakt mit den vorliegenden Daten überein.",
+    "verb": {
+      "infinitiv": "übereinstimmen",
+      "praeteritum": "stimmte überein",
+      "partizip2": "übereingestimmt"
+    }
+  },
+  {
+    "id": "ueberfordern",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "فراتر از توان بودن",
+    "definition": "Man verlangt mehr, als jemand schaffen kann.",
+    "example": "Zu viele parallele Aufgaben können Mitarbeiter schnell überfordern.",
+    "verb": {
+      "infinitiv": "überfordern",
+      "praeteritum": "überforderte",
+      "partizip2": "überfordert"
+    }
+  },
+  {
+    "id": "umsetzen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "عملی کردن / اجرایی کردن",
+    "definition": "Man macht aus einer Idee oder einem Plan etwas Praktisches.",
+    "example": "Wir möchten die geplanten Prozessverbesserungen sofort umsetzen.",
+    "verb": {
+      "infinitiv": "umsetzen",
+      "praeteritum": "setzte um",
+      "partizip2": "umgesetzt"
+    }
+  },
+  {
+    "id": "verharmlosen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "کم‌اهمیت جلوه دادن / بی‌خطر جلوه دادن",
+    "definition": "Man stellt ein Problem als kleiner dar, als es wirklich ist.",
+    "example": "Man darf die Sicherheitsrisiken im Netzwerk keineswegs verharmlosen.",
+    "verb": {
+      "infinitiv": "verharmlosen",
+      "praeteritum": "verharmloste",
+      "partizip2": "verharmlost"
+    }
+  },
+  {
+    "id": "vernachlaessigen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "نادیده گرفتن / غفلت کردن",
+    "definition": "Man kümmert sich zu wenig um etwas, aus Zeitmangel oder Desinteresse.",
+    "example": "Bei all dem Arbeitsstress sollte man seine Gesundheit nicht vernachlässigen.",
+    "verb": {
+      "infinitiv": "vernachlässigen",
+      "praeteritum": "vernachlässigte",
+      "partizip2": "vernachlässigt"
+    }
+  },
+  {
+    "id": "vereinbaren",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "توافق کردن",
+    "definition": "Man legt nach einem Gespräch einen festen Termin oder feste Bedingungen fest.",
+    "example": "Wir müssen einen neuen Termin für das Beratungsgespräch vereinbaren.",
+    "verb": {
+      "infinitiv": "vereinbaren",
+      "praeteritum": "vereinbarte",
+      "partizip2": "vereinbart"
+    }
+  },
+  {
+    "id": "verfuegen-ueber",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "در اختیار داشتن",
+    "definition": "Man besitzt etwas Wertvolles, zum Beispiel Wissen oder Geld. Man kann frei darüber entscheiden.",
+    "example": "Das Institut verfügt über modernste technische Ausstattungen.",
+    "verb": {
+      "infinitiv": "verfügen über",
+      "praeteritum": "verfügte über",
+      "partizip2": "verfügt über"
+    }
+  },
+  {
+    "id": "verhandeln",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "مذاکره کردن",
+    "definition": "Man führt Gespräche, um sich mit anderen zu einigen.",
+    "example": "Die beiden Firmen verhandeln derzeit über den Verkaufspreis.",
+    "verb": {
+      "infinitiv": "verhandeln",
+      "praeteritum": "verhandelte",
+      "partizip2": "verhandelt"
+    }
+  },
+  {
+    "id": "verzoegern",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "به تأخیر انداختن",
+    "definition": "Man macht, dass ein Ablauf später beginnt oder langsamer wird.",
+    "example": "Lieferschwierigkeiten können die Fertigstellung des Projekts verzögern.",
+    "verb": {
+      "infinitiv": "verzögern",
+      "praeteritum": "verzögerte",
+      "partizip2": "verzögert"
+    }
+  },
+  {
+    "id": "wahrnehmen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "درک کردن / متوجه شدن",
+    "definition": "Man bemerkt etwas bewusst mit den Augen oder Ohren. Oder man nutzt eine Chance oder einen Termin.",
+    "example": "Er hat den vereinbarten Beratungstermin pünktlich wahrgenommen.",
+    "verb": {
+      "infinitiv": "wahrnehmen",
+      "praeteritum": "nahm wahr",
+      "partizip2": "wahrgenommen"
+    }
+  },
+  {
+    "id": "zusammenfassen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "خلاصه کردن",
+    "definition": "Man gibt die wichtigsten Punkte eines Textes in wenigen Sätzen wieder.",
+    "example": "Ich möchte die Kernpunkte des Berichts kurz zusammenfassen.",
+    "verb": {
+      "infinitiv": "zusammenfassen",
+      "praeteritum": "fasste zusammen",
+      "partizip2": "zusammengefasst"
+    }
+  },
+  {
+    "id": "zutreffen",
+    "wordType": "verb",
+    "topic": null,
+    "persian": "صادق بودن / مصداق داشتن",
+    "definition": "Etwas ist wahr und passt genau auf eine Person oder Situation.",
+    "example": "Diese Beschreibung trifft genau auf unser aktuelles Problem zu.",
+    "verb": {
+      "infinitiv": "zutreffen",
+      "praeteritum": "traf zu",
+      "partizip2": "zugetroffen"
     }
   }
 ]

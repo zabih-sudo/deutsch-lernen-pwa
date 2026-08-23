@@ -21,20 +21,24 @@
       <h1>Deutsch Lernen</h1>
       <p class="wordmark-fa">واژه‌نامه آلمانی–فارسی</p>
     </div>
-    <button id="menu-toggle" class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
   </div>
   <div class="motif-divider" aria-hidden="true"></div>
-  <input id="search" type="search" placeholder="Wort suchen (Deutsch oder Farsi) …" autocomplete="off">
+  <div class="search-row">
+    <input id="search" type="search" placeholder="Wort suchen (Deutsch oder Farsi) …" autocomplete="off">
+    <div class="artikel-filter-wrap">
+      <button id="artikel-filter-btn" class="artikel-filter-btn" aria-label="Nach Artikel filtern"></button>
+      <div id="artikel-filter-menu" class="artikel-filter-menu" hidden>
+        <button data-artikel="">Alle</button>
+        <button data-artikel="der">der</button>
+        <button data-artikel="die">die</button>
+        <button data-artikel="das">das</button>
+      </div>
+    </div>
+  </div>
 </header>
 
-<nav id="nav-drawer" class="nav-drawer no-print" aria-hidden="true">
-  <button class="tab-btn active" data-view="dictionary">📖 Wörterbuch</button>
-  <button class="tab-btn" data-view="lessons">🎯 Lektionen</button>
-  <button class="tab-btn" data-view="favorites">♥ Favoriten</button>
-</nav>
-<div id="nav-scrim" class="nav-scrim no-print" hidden></div>
+<div id="az-spine" class="az-spine no-print" hidden></div>
+<div id="az-bubble" class="az-bubble no-print" hidden></div>
 
 <main id="app">
 
@@ -51,8 +55,12 @@
     <p id="favorites-empty" class="hint" hidden>Noch keine Favoriten — auf das Herz-Symbol bei einem Wort tippen.</p>
   </section>
 
+  <section id="view-definitions" class="view">
+    <div id="definitions-list" class="entry-list"></div>
+  </section>
+
   <section id="view-detail" class="view">
-    <button id="back-btn" class="no-print">← Zurück</button>
+    <button id="back-btn" class="no-print" aria-label="Zurück">←</button>
     <div id="detail-content"></div>
   </section>
 
@@ -60,7 +68,20 @@
     <div id="quiz-content"></div>
   </section>
 
+  <section id="view-profile" class="view">
+    <h2 class="profile-title">Dein Fortschritt</h2>
+    <div id="profile-content"></div>
+  </section>
+
 </main>
+
+<nav id="bottom-nav" class="bottom-nav no-print">
+  <button class="tab-btn active" data-view="dictionary"><span class="tab-icon"></span><span class="tab-label">Wörterbuch</span></button>
+  <button class="tab-btn" data-view="lessons"><span class="tab-icon"></span><span class="tab-label">Lektionen</span></button>
+  <button class="tab-btn" data-view="favorites"><span class="tab-icon"></span><span class="tab-label">Favoriten</span></button>
+  <button class="tab-btn" data-view="definitions"><span class="tab-icon"></span><span class="tab-label">Definitionen</span></button>
+  <button class="tab-btn" data-view="profile"><span class="tab-icon"></span><span class="tab-label">Profil</span></button>
+</nav>
 
 <script src="assets/js/app.js"></script>
 </body>
