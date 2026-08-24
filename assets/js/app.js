@@ -443,6 +443,13 @@ function renderFavorites() {
 
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 let spineContainer = null;
+let letterObserver = null;
+
+function setCurrentLetter(letter) {
+  document.querySelectorAll("#az-spine .az-letter").forEach((btn) => {
+    btn.classList.toggle("current", btn.dataset.letter === letter);
+  });
+}
 
 function renderSpine(container) {
   spineContainer = container;
@@ -453,12 +460,17 @@ function renderSpine(container) {
     return `<button class="az-letter${active ? "" : " disabled"}" data-letter="${letter}" ${active ? "" : "disabled"} tabindex="${active ? "0" : "-1"}">${letter}</button>`;
   }).join("");
   spine.hidden = false;
+  setupLetterObserver(container);
   updateCurrentLetter();
 }
 
 function hideSpine() {
   document.getElementById("az-spine").hidden = true;
   spineContainer = null;
+  if (letterObserver) {
+    letterObserver.disconnect();
+    letterObserver = null;
+  }
 }
 
 function jumpToLetter(letter, smooth = true) {
@@ -467,6 +479,8 @@ function jumpToLetter(letter, smooth = true) {
   if (target) target.scrollIntoView({ block: "start", behavior: smooth ? "smooth" : "auto" });
 }
 
+// Setzt den aktiven Buchstaben in der A-Z-Leiste auf den, der gerade
+// unter dem fixen App-Header im Sichtfeld steht.
 function updateCurrentLetter() {
   if (!spineContainer || document.getElementById("az-spine").hidden) return;
   const headerH = document.querySelector(".app-header").getBoundingClientRect().height;
@@ -475,9 +489,28 @@ function updateCurrentLetter() {
     if (h.getBoundingClientRect().top <= headerH + 4) current = h.textContent;
     else break;
   }
-  document.querySelectorAll("#az-spine .az-letter").forEach((btn) => {
-    btn.classList.toggle("current", btn.dataset.letter === current);
-  });
+  if (current) setCurrentLetter(current);
+}
+
+// IntersectionObserver: erkennt flackerfrei, welcher Letter-Header die
+// "aktive Linie" direkt unter dem fixen Header kreuzt - auch waehrend
+// und nach einem Smooth-Scroll.
+function setupLetterObserver(container) {
+  if (letterObserver) letterObserver.disconnect();
+  const headerH = document.querySelector(".app-header").getBoundingClientRect().height;
+  // Aktiver Streifen: direkt unter dem Header bis 70% der Viewport-Hoehe.
+  letterObserver = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((e) => e.isIntersecting)
+        .map((e) => e.target)
+        .sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+      if (visible.length) setCurrentLetter(visible[0].textContent);
+      else updateCurrentLetter();
+    },
+    { rootMargin: `-${headerH + 4}px 0px -70% 0px`, threshold: 0 }
+  );
+  container.querySelectorAll(".letter-header").forEach((h) => letterObserver.observe(h));
 }
 
 function showBubble(letter, y) {
@@ -573,7 +606,12 @@ function initSpine() {
 
   spine.addEventListener("click", (e) => {
     const btn = e.target.closest(".az-letter");
-    if (btn && !btn.disabled) jumpToLetter(btn.dataset.letter);
+    if (btn && !btn.disabled) {
+      // Sofort aktiv markieren, bevor der Smooth-Scroll die alte
+      // Markierung zuruecklaesst (verhindert das G-statt-H-Problem).
+      setCurrentLetter(btn.dataset.letter);
+      jumpToLetter(btn.dataset.letter);
+    }
   });
 
   window.addEventListener("resize", positionSpine);
