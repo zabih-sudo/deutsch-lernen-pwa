@@ -371,9 +371,23 @@ function renderDictionary(filterText = "") {
     const fa = e.persian || "";
     return displayWord(e).toLowerCase().includes(q) || fa.toLowerCase().includes(filterText.trim().toLowerCase());
   });
+  if (q) sortExactFirst(filtered, q);
   const container = document.getElementById("dictionary-list");
   renderGroupedList(container, filtered);
   renderSpine(container);
+}
+
+// Exakter Treffer (exakt == Suchbegriff) steht an Position 1,
+// alle weiteren Treffer danach alphabetisch (de-LOCALE).
+function sortExactFirst(arr, q) {
+  arr.sort((a, b) => {
+    const aw = displayWord(a).toLowerCase();
+    const bw = displayWord(b).toLowerCase();
+    const ae = aw === q ? 0 : 1;
+    const be = bw === q ? 0 : 1;
+    if (ae !== be) return ae - be;
+    return aw.localeCompare(bw, "de");
+  });
 }
 
 function renderDefinitionCard(entry) {
@@ -409,6 +423,7 @@ function renderDefinitionsList(filterText = "") {
     if (!q) return true;
     return displayWord(e).toLowerCase().includes(q);
   });
+  if (q) sortExactFirst(filtered, q);
   const container = document.getElementById("definitions-list");
   renderGroupedList(container, filtered, renderDefinitionCard);
   renderSpine(container);
