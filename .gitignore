@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Import scratch (large raw data, not needed for the app)
+_import/_raw2/
