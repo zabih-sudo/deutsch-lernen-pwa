@@ -27,7 +27,7 @@
       "praeteritum": "antwortete",
       "partizip2": "geantwortet"
     },
-    "definition": "auf eine Frage reagieren. „Ich antworten gerne.“",
+    "definition": "auf eine Frage reagieren. „Ich antworte gerne.“",
     "synonyms": [
       "erwidern",
       "reagieren"
@@ -89,7 +89,7 @@
       "praeteritum": "badete",
       "partizip2": "gebadet"
     },
-    "definition": "sich im Wasser waschen. „Ich baden gerne.“",
+    "definition": "sich im Wasser waschen. „Ich bade gerne.“",
     "synonyms": [
       "sich waschen"
     ]
@@ -221,7 +221,7 @@
       "praeteritum": "brachte",
       "partizip2": "gebracht"
     },
-    "definition": "zu jemandem tragen. „Ich bringen gerne.“",
+    "definition": "zu jemandem tragen. „Ich bringe gerne.“",
     "synonyms": [
       "holen",
       "tragen"
@@ -238,7 +238,7 @@
       "praeteritum": "dachte",
       "partizip2": "gedacht"
     },
-    "definition": "im Kopf überlegen. „Ich denken gerne.“",
+    "definition": "im Kopf überlegen. „Ich denke gerne.“",
     "synonyms": [
       "nachdenken",
       "meinen"
@@ -271,7 +271,7 @@
       "praeteritum": "endete",
       "partizip2": "geendet"
     },
-    "definition": "zu einem Schluss kommen. „Ich enden gerne.“",
+    "definition": "zu einem Schluss kommen. „Ich ende gerne.“",
     "synonyms": [
       "aufhören",
       "schließen"
@@ -288,7 +288,7 @@
       "praeteritum": "entschied",
       "partizip2": "entschieden"
     },
-    "definition": "eine Wahl treffen. „Ich entscheiden gerne.“",
+    "definition": "eine Wahl treffen. „Ich entscheide gerne.“",
     "synonyms": [
       "urteilen",
       "wählen"
@@ -327,7 +327,7 @@
       "genehmigen",
       "gestatten"
     ],
-    "definition": "Gestattung geben. „Ich erlauben gerne.“"
+    "definition": "Gestattung geben. „Ich erlaube gerne.“"
   },
   {
     "id": "erscheinen",
@@ -379,7 +379,7 @@
       "abfahren",
       "führen"
     ],
-    "definition": "sich fortbewegen (Fahrzeug). „Ich fahren gerne.“"
+    "definition": "sich fortbewegen (Fahrzeug). „Ich fahre gerne.“"
   },
   {
     "id": "fallen",
@@ -441,7 +441,7 @@
       "praeteritum": "floh",
       "partizip2": "geflohen"
     },
-    "definition": "vor Gefahr weglaufen. „Ich fliehen gerne.“",
+    "definition": "vor Gefahr weglaufen. „Ich fliehe gerne.“",
     "synonyms": [
       "flüchten",
       "entkommen"
@@ -458,7 +458,7 @@
       "praeteritum": "fragte",
       "partizip2": "gefragt"
     },
-    "definition": "etwas wissen wollen. „Ich fragen gerne.“",
+    "definition": "etwas wissen wollen. „Ich frage gerne.“",
     "synonyms": [
       "erkundigen",
       "nachfragen"
@@ -514,7 +514,7 @@
     "synonyms": [
       "gilden"
     ],
-    "definition": "als gültig angesehen werden. „Ich gelten gerne.“"
+    "definition": "als gültig angesehen werden. „Ich gelte gerne.“"
   },
   {
     "id": "geniessen",
@@ -645,7 +645,7 @@
       "baumeln",
       "henken"
     ],
-    "definition": "an etwas befestigt sein. „Ich hängen gerne.“"
+    "definition": "an etwas befestigt sein. „Ich hänge gerne.“"
   },
   {
     "id": "heben",
@@ -658,7 +658,7 @@
       "praeteritum": "hob",
       "partizip2": "gehoben"
     },
-    "definition": "nach oben bewegen. „Ich heben gerne.“",
+    "definition": "nach oben bewegen. „Ich hebe gerne.“",
     "synonyms": [
       "anheben",
       "aufheben"
@@ -714,7 +714,7 @@
       "praeteritum": "hinterließ",
       "partizip2": "hinterlassen"
     },
-    "definition": "zurücklassen. „Ich hinterlassen gerne.“",
+    "definition": "zurücklassen. „Ich hinterlasse gerne.“",
     "synonyms": [
       "zurücklassen",
       "hinterlegen"
@@ -765,7 +765,7 @@
       "praeteritum": "kam",
       "partizip2": "gekommen"
     },
-    "definition": "sich nähern. „Ich kommen gerne.“",
+    "definition": "sich nähern. „Ich komme gerne.“",
     "synonyms": [
       "heran",
       "nahen"
@@ -804,7 +804,7 @@
       "bekriegen",
       "erhalten"
     ],
-    "definition": "(umg.) bekommen. „Ich kriegen gerne.“"
+    "definition": "(umg.) bekommen. „Ich kriege gerne.“"
   },
   {
     "id": "lachen",
@@ -817,7 +817,7 @@
       "praeteritum": "lachte",
       "partizip2": "gelacht"
     },
-    "definition": "Freude durch Atemgeräusche zeigen. „Ich lachen gerne.“",
+    "definition": "Freude durch Atemgeräusche zeigen. „Ich lache gerne.“",
     "synonyms": [
       "grinsen",
       "kichern"
@@ -858,7 +858,7 @@
       "vollpacken",
       "übertragen"
     ],
-    "definition": "Waren aufnehmen; einladen. „Ich laden gerne.“"
+    "definition": "Waren aufnehmen; einladen. „Ich lade gerne.“"
   },
   {
     "id": "lassen",
@@ -888,7 +888,7 @@
       "praeteritum": "lief",
       "partizip2": "gelaufen"
     },
-    "definition": "sich schnell fortbewegen. „Ich laufen gerne.“",
+    "definition": "sich schnell fortbewegen. „Ich laufe gerne.“",
     "synonyms": [
       "rennen",
       "eilen"
@@ -905,7 +905,7 @@
       "praeteritum": "litt",
       "partizip2": "gelitten"
     },
-    "definition": "Schmerz ertragen. „Ich leiden gerne.“",
+    "definition": "Schmerz ertragen. „Ich leide gerne.“",
     "synonyms": [
       "schmerzen",
       "erdulden"
@@ -940,7 +940,7 @@
       "praeteritum": "las",
       "partizip2": "gelesen"
     },
-    "definition": "Schrift entziffern. „Ich lesen gerne.“",
+    "definition": "Schrift entziffern. „Ich lese gerne.“",
     "synonyms": [
       "studieren",
       "durchlesen"
@@ -957,7 +957,7 @@
       "praeteritum": "lag",
       "partizip2": "gelegen"
     },
-    "definition": "flach ruhen. „Ich liegen gerne.“",
+    "definition": "flach ruhen. „Ich liege gerne.“",
     "synonyms": [
       "ruhen",
       "liegen"
@@ -1015,7 +1015,7 @@
       "heißen",
       "sagen"
     ],
-    "definition": "der Ansicht sein. „Ich meinen gerne.“"
+    "definition": "der Ansicht sein. „Ich meine gerne.“"
   },
   {
     "id": "moegen",
@@ -1031,7 +1031,7 @@
     "synonyms": [
       "vermögen"
     ],
-    "definition": "gerne haben. „Ich mögen gerne.“"
+    "definition": "gerne haben. „Ich mag gerne.“"
   },
   {
     "id": "muessen",
@@ -1061,7 +1061,7 @@
       "praeteritum": "nahm",
       "partizip2": "genommen"
     },
-    "definition": "in die Hand nehmen. „Ich nehmen gerne.“",
+    "definition": "in die Hand nehmen. „Ich nehme gerne.“",
     "synonyms": [
       "greifen",
       "entnehmen"
@@ -1146,7 +1146,7 @@
       "praeteritum": "ritt",
       "partizip2": "geritten"
     },
-    "definition": "auf einem Tier sitzen. „Ich reiten gerne.“",
+    "definition": "auf einem Tier sitzen. „Ich reite gerne.“",
     "synonyms": [
       "reiten"
     ]
@@ -1181,7 +1181,7 @@
       "praeteritum": "sagte",
       "partizip2": "gesagt"
     },
-    "definition": "Worte äußern. „Ich sagen gerne.“",
+    "definition": "Worte äußern. „Ich sage gerne.“",
     "synonyms": [
       "sprechen",
       "äußern"
@@ -1218,7 +1218,7 @@
     "synonyms": [
       "pennen"
     ],
-    "definition": "im Ruhezustand sein. „Ich schlafen gerne.“"
+    "definition": "im Ruhezustand sein. „Ich schlafe gerne.“"
   },
   {
     "id": "schlagen",
@@ -1251,7 +1251,7 @@
     "synonyms": [
       "einschmeißen"
     ],
-    "definition": "(umg.) werfen. „Ich schmeißen gerne.“"
+    "definition": "(umg.) werfen. „Ich schmeiße gerne.“"
   },
   {
     "id": "schneiden",
@@ -1315,7 +1315,7 @@
       "praeteritum": "schwamm",
       "partizip2": "geschwommen"
     },
-    "definition": "sich im Wasser bewegen. „Ich schwimmen gerne.“",
+    "definition": "sich im Wasser bewegen. „Ich schwimme gerne.“",
     "synonyms": [
       "baden",
       "plantschen"
@@ -1337,7 +1337,7 @@
       "kucken",
       "schauen"
     ],
-    "definition": "mit den Augen wahrnehmen. „Ich sehen gerne.“"
+    "definition": "mit den Augen wahrnehmen. „Ich sehe gerne.“"
   },
   {
     "id": "singen",
@@ -1350,7 +1350,7 @@
       "praeteritum": "sang",
       "partizip2": "gesungen"
     },
-    "definition": "Töne mit der Stimme formen. „Ich singen gerne.“",
+    "definition": "Töne mit der Stimme formen. „Ich singe gerne.“",
     "synonyms": [
       "psalmodieren",
       "trällern"
@@ -1367,7 +1367,7 @@
       "praeteritum": "saß",
       "partizip2": "gesessen"
     },
-    "definition": "auf einer Fläche ruhen. „Ich sitzen gerne.“",
+    "definition": "auf einer Fläche ruhen. „Ich sitze gerne.“",
     "synonyms": [
       "hocken",
       "plaatzen"
@@ -1384,7 +1384,7 @@
       "praeteritum": "sollte",
       "partizip2": "gesollt"
     },
-    "definition": "eine Pflicht haben. „Ich sollen gerne.“",
+    "definition": "eine Pflicht haben. „Ich soll gerne.“",
     "synonyms": [
       "müssen",
       "pflichtig sein"
@@ -1421,7 +1421,7 @@
       "eilen",
       "laufen"
     ],
-    "definition": "mit Schwung hüpfen. „Ich springen gerne.“"
+    "definition": "mit Schwung hüpfen. „Ich springe gerne.“"
   },
   {
     "id": "stecken",
@@ -1479,7 +1479,7 @@
       "rauben",
       "stibitzen"
     ],
-    "definition": "heimlich wegnehmen. „Ich stehlen gerne.“"
+    "definition": "heimlich wegnehmen. „Ich stehle gerne.“"
   },
   {
     "id": "steigen",
@@ -1492,7 +1492,7 @@
       "praeteritum": "stieg",
       "partizip2": "gestiegen"
     },
-    "definition": "nach oben gehen. „Ich steigen gerne.“",
+    "definition": "nach oben gehen. „Ich steige gerne.“",
     "synonyms": [
       "aufsteigen",
       "klettern"
@@ -1548,7 +1548,7 @@
       "praeteritum": "stank",
       "partizip2": "gestunken"
     },
-    "definition": "schlecht riechen. „Ich stinken gerne.“",
+    "definition": "schlecht riechen. „Ich stinke gerne.“",
     "synonyms": [
       "muffen",
       "übel riechen"
@@ -1565,7 +1565,7 @@
       "praeteritum": "stieß",
       "partizip2": "gestoßen"
     },
-    "definition": "mit Kraft vorwärts drücken. „Ich stoßen gerne.“",
+    "definition": "mit Kraft vorwärts drücken. „Ich stoße gerne.“",
     "synonyms": [
       "drängen",
       "remplen"
@@ -1599,7 +1599,7 @@
       "praeteritum": "trug",
       "partizip2": "getragen"
     },
-    "definition": "lastend befördern. „Ich tragen gerne.“",
+    "definition": "lastend befördern. „Ich trage gerne.“",
     "synonyms": [
       "befördern",
       "tragen"
@@ -1616,7 +1616,7 @@
       "praeteritum": "traf",
       "partizip2": "getroffen"
     },
-    "definition": "auf jemanden treffen. „Ich treffen gerne.“",
+    "definition": "auf jemanden treffen. „Ich treffe gerne.“",
     "synonyms": [
       "begegnen",
       "antreffen"
@@ -1636,7 +1636,7 @@
     "synonyms": [
       "see Thesaurus:betrinken"
     ],
-    "definition": "Flüssigkeit schlucken. „Ich trinken gerne.“"
+    "definition": "Flüssigkeit schlucken. „Ich trinke gerne.“"
   },
   {
     "id": "tun",
@@ -1676,7 +1676,7 @@
       "praeteritum": "überfiel",
       "partizip2": "überfallen"
     },
-    "definition": "überraschend angreifen. „Ich überfallen gerne.“",
+    "definition": "überraschend angreifen. „Ich überfalle gerne.“",
     "synonyms": [
       "überraschen",
       "angreifen"
@@ -1713,7 +1713,7 @@
     "synonyms": [
       "komparieren"
     ],
-    "definition": "gegenüberstellen. „Ich vergleichen gerne.“"
+    "definition": "gegenüberstellen. „Ich vergleiche gerne.“"
   },
   {
     "id": "verlassen",
@@ -1777,7 +1777,7 @@
       "schwören",
       "verheißen"
     ],
-    "definition": "zusagen. „Ich versprechen gerne.“"
+    "definition": "zusagen. „Ich verspreche gerne.“"
   },
   {
     "id": "verstehen",
@@ -1806,7 +1806,7 @@
       "realisieren",
       "schnallen"
     ],
-    "definition": "begreifen. „Ich verstehen gerne.“"
+    "definition": "begreifen. „Ich verstehe gerne.“"
   },
   {
     "id": "wachsen",
@@ -1857,7 +1857,7 @@
       "funktionieren",
       "klappen"
     ],
-    "definition": "sich verändern zu. „Ich werden gerne.“"
+    "definition": "sich verändern zu. „Ich werde gerne.“"
   },
   {
     "id": "wissen",
@@ -1887,7 +1887,7 @@
       "praeteritum": "wollte",
       "partizip2": "gewollt"
     },
-    "definition": "den Wunsch haben. „Ich wollen gerne.“",
+    "definition": "den Wunsch haben. „Ich will gerne.“",
     "synonyms": [
       "begehren",
       "wünschen"
@@ -1993,7 +1993,7 @@
       "praeteritum": "dankte ab",
       "partizip2": "abgedankt"
     },
-    "definition": "von Amt zurücktreten. „Ich abdanken gerne.“"
+    "definition": "von Amt zurücktreten. „Ich abdanke gerne.“"
   },
   {
     "id": "abdecken",
@@ -2053,7 +2053,7 @@
       "praeteritum": "lief ab",
       "partizip2": "abgelaufen"
     },
-    "definition": "zu Ende laufen. „Ich ablaufen gerne.“"
+    "definition": "zu Ende laufen. „Ich ablaufe gerne.“"
   },
   {
     "id": "abschliessen",
@@ -2066,14 +2066,14 @@
       "praeteritum": "schloss ab",
       "partizip2": "abgeschlossen"
     },
-    "definition": "abgeschlossen beenden. „Ich abschließen gerne.“"
+    "definition": "abgeschlossen beenden. „Ich abschließe gerne.“"
   },
   {
     "id": "abstimmen",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "رای دادن / هماهنگ کردن",
-    "definition": "Mehrere Personen stimmen ab. So treffen sie gemeinsam eine Entscheidung. „Ich abstimmen gerne.“",
+    "definition": "Mehrere Personen stimmen ab. So treffen sie gemeinsam eine Entscheidung. „Ich abstimme gerne.“",
     "example": "Das gesamte Parlament stimmte über den neuen Gesetzentwurf in der Sitzung ab.",
     "verb": {
       "infinitiv": "abstimmen",
@@ -2092,7 +2092,7 @@
       "praeteritum": "bot an",
       "partizip2": "angeboten"
     },
-    "definition": "etwas anbieten. „Ich anbieten gerne.“"
+    "definition": "etwas anbieten. „Ich anbiete gerne.“"
   },
   {
     "id": "anerkennen",
@@ -2162,7 +2162,7 @@
       "einschalten",
       "entzünden"
     ],
-    "definition": "(umg.) anzünden, anschalten. „Ich anmachen gerne.“"
+    "definition": "(umg.) anzünden, anschalten. „Ich anmache gerne.“"
   },
   {
     "id": "anmelden",
@@ -2207,7 +2207,7 @@
       "praeteritum": "schaute an",
       "partizip2": "angeschaut"
     },
-    "definition": "ansehen. „Ich anschauen gerne.“"
+    "definition": "ansehen. „Ich anschaue gerne.“"
   },
   {
     "id": "ansehen",
@@ -2233,7 +2233,7 @@
       "praeteritum": "stieg an",
       "partizip2": "angestiegen"
     },
-    "definition": "höher werden. „Ich ansteigen gerne.“"
+    "definition": "höher werden. „Ich ansteige gerne.“"
   },
   {
     "id": "anwenden",
@@ -2246,7 +2246,7 @@
       "praeteritum": "wandte an",
       "partizip2": "angewendet"
     },
-    "definition": "gebrauchen. „Ich anwenden gerne.“"
+    "definition": "gebrauchen. „Ich anwende gerne.“"
   },
   {
     "id": "anziehen",
@@ -2276,7 +2276,7 @@
       "praeteritum": "baute auf",
       "partizip2": "aufgebaut"
     },
-    "definition": "errichten. „Ich aufbauen gerne.“"
+    "definition": "errichten. „Ich aufbaue gerne.“"
   },
   {
     "id": "aufbleiben",
@@ -2289,7 +2289,7 @@
       "praeteritum": "blieb auf",
       "partizip2": "aufgeblieben"
     },
-    "definition": "wach bleiben. „Ich aufbleiben gerne.“"
+    "definition": "wach bleiben. „Ich aufbleibe gerne.“"
   },
   {
     "id": "aufdecken",
@@ -2302,7 +2302,7 @@
       "praeteritum": "deckte auf",
       "partizip2": "aufgedeckt"
     },
-    "definition": "freilegen. „Ich aufdecken gerne.“"
+    "definition": "freilegen. „Ich aufdecke gerne.“"
   },
   {
     "id": "aufgeben",
@@ -2322,7 +2322,7 @@
       "senden",
       "verschicken"
     ],
-    "definition": "hinlegen; aufhören. „Ich aufgeben gerne.“"
+    "definition": "hinlegen; aufhören. „Ich aufgebe gerne.“"
   },
   {
     "id": "aufhoeren",
@@ -2341,7 +2341,7 @@
       "hinhören",
       "zuhören"
     ],
-    "definition": "enden. „Ich aufhören gerne.“"
+    "definition": "enden. „Ich aufhöre gerne.“"
   },
   {
     "id": "aufladen",
@@ -2386,7 +2386,7 @@
       "praeteritum": "räumte auf",
       "partizip2": "aufgeräumt"
     },
-    "definition": "Ordnung schaffen. „Ich aufräumen gerne.“"
+    "definition": "Ordnung schaffen. „Ich aufräume gerne.“"
   },
   {
     "id": "aufstehen",
@@ -2417,7 +2417,7 @@
       "praeteritum": "tauchte auf",
       "partizip2": "aufgetaucht"
     },
-    "definition": "erscheinen. „Ich auftauchen gerne.“"
+    "definition": "erscheinen. „Ich auftauche gerne.“"
   },
   {
     "id": "aufwachen",
@@ -2447,7 +2447,7 @@
       "praeteritum": "arbeitete aus",
       "partizip2": "ausgearbeitet"
     },
-    "definition": "gestalten. „Ich ausarbeiten gerne.“"
+    "definition": "gestalten. „Ich ausarbeite gerne.“"
   },
   {
     "id": "ausgeben",
@@ -2460,7 +2460,7 @@
       "praeteritum": "gab aus",
       "partizip2": "ausgegeben"
     },
-    "definition": "auszahlen; ausgeben. „Ich ausgeben gerne.“"
+    "definition": "auszahlen; ausgeben. „Ich ausgebe gerne.“"
   },
   {
     "id": "auskommen",
@@ -2480,7 +2480,7 @@
       "glücken",
       "klappen"
     ],
-    "definition": "zurechtkommen. „Ich auskommen gerne.“"
+    "definition": "zurechtkommen. „Ich auskomme gerne.“"
   },
   {
     "id": "ausloesen",
@@ -2519,7 +2519,7 @@
       "praeteritum": "schied aus",
       "partizip2": "ausgeschieden"
     },
-    "definition": "aussortieren. „Ich ausscheiden gerne.“"
+    "definition": "aussortieren. „Ich ausscheide gerne.“"
   },
   {
     "id": "aussehen",
@@ -2535,7 +2535,7 @@
     "synonyms": [
       "ausschauen"
     ],
-    "definition": "wirken. „Ich aussehen gerne.“"
+    "definition": "wirken. „Ich aussehe gerne.“"
   },
   {
     "id": "austauschen",
@@ -2561,7 +2561,7 @@
       "praeteritum": "übte aus",
       "partizip2": "ausgeübt"
     },
-    "definition": "praktisch tun. „Ich ausüben gerne.“"
+    "definition": "praktisch tun. „Ich ausübe gerne.“"
   },
   {
     "id": "auswaehlen",
@@ -2618,7 +2618,7 @@
       "entgegenwirken",
       "reagieren"
     ],
-    "definition": "treffen. „Ich begegnen gerne.“"
+    "definition": "treffen. „Ich begegne gerne.“"
   },
   {
     "id": "beginnen",
@@ -2644,7 +2644,7 @@
       "praeteritum": "begleitete",
       "partizip2": "begleitet"
     },
-    "definition": "mitgehen. „Ich begleiten gerne.“"
+    "definition": "mitgehen. „Ich begleite gerne.“"
   },
   {
     "id": "behandeln",
@@ -2657,7 +2657,7 @@
       "praeteritum": "behandelte",
       "partizip2": "behandelt"
     },
-    "definition": "umgehen mit. „Ich behandeln gerne.“"
+    "definition": "umgehen mit. „Ich behandele gerne.“"
   },
   {
     "id": "behaupten",
@@ -2670,7 +2670,7 @@
       "praeteritum": "behauptete",
       "partizip2": "behauptet"
     },
-    "definition": "feststellen. „Ich behaupten gerne.“"
+    "definition": "feststellen. „Ich behaupte gerne.“"
   },
   {
     "id": "beherrschen",
@@ -2696,7 +2696,7 @@
       "praeteritum": "behinderte",
       "partizip2": "behindert"
     },
-    "definition": "hindern. „Ich behindern gerne.“"
+    "definition": "hindern. „Ich behindere gerne.“"
   },
   {
     "id": "beobachten",
@@ -2709,7 +2709,7 @@
       "praeteritum": "beobachtete",
       "partizip2": "beobachtet"
     },
-    "definition": "beachten. „Ich beobachten gerne.“"
+    "definition": "beachten. „Ich beobachte gerne.“"
   },
   {
     "id": "beraten",
@@ -2722,7 +2722,7 @@
       "praeteritum": "riet",
       "partizip2": "beraten"
     },
-    "definition": "Rat geben. „Ich beraten gerne.“"
+    "definition": "Rat geben. „Ich berate gerne.“"
   },
   {
     "id": "berichten",
@@ -2742,7 +2742,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "در نظر گرفتن",
-    "definition": "Man denkt bei einer Planung bewusst an bestimmte Fakten oder Wünsche. „Ich berücksichtigen gerne.“",
+    "definition": "Man denkt bei einer Planung bewusst an bestimmte Fakten oder Wünsche. „Ich berücksichtige gerne.“",
     "example": "Die verantwortliche Kommission berücksichtigte bei der Planung alle möglichen Risiken.",
     "verb": {
       "infinitiv": "berücksichtigen",
@@ -2796,7 +2796,7 @@
       "praeteritum": "beschrieb",
       "partizip2": "beschrieben"
     },
-    "definition": "wiedergeben. „Ich beschreiben gerne.“"
+    "definition": "wiedergeben. „Ich beschreibe gerne.“"
   },
   {
     "id": "beseitigen",
@@ -2813,7 +2813,7 @@
       "eliminieren",
       "entsorgen"
     ],
-    "definition": "entfernen. „Ich beseitigen gerne.“"
+    "definition": "entfernen. „Ich beseitige gerne.“"
   },
   {
     "id": "besitzen",
@@ -2826,7 +2826,7 @@
       "praeteritum": "besaß",
       "partizip2": "besessen"
     },
-    "definition": "haben. „Ich besitzen gerne.“"
+    "definition": "haben. „Ich besitze gerne.“"
   },
   {
     "id": "besuchen",
@@ -2862,7 +2862,7 @@
       "beregen",
       "stellen"
     ],
-    "definition": "angehen. „Ich betreffen gerne.“"
+    "definition": "angehen. „Ich betreffe gerne.“"
   },
   {
     "id": "betreiben",
@@ -2875,7 +2875,7 @@
       "praeteritum": "betrieb",
       "partizip2": "betrieben"
     },
-    "definition": "führen. „Ich betreiben gerne.“"
+    "definition": "führen. „Ich betreibe gerne.“"
   },
   {
     "id": "betruegen",
@@ -2902,7 +2902,7 @@
       "übers Ohr hauen",
       "übervorteilen"
     ],
-    "definition": "hintergehen. „Ich betrügen gerne.“"
+    "definition": "hintergehen. „Ich betrüge gerne.“"
   },
   {
     "id": "beweisen",
@@ -2919,7 +2919,7 @@
       "hervortun",
       "profilieren"
     ],
-    "definition": "nachweisen. „Ich beweisen gerne.“"
+    "definition": "nachweisen. „Ich beweise gerne.“"
   },
   {
     "id": "bewerten",
@@ -2936,7 +2936,7 @@
       "einschätzen",
       "einstufen"
     ],
-    "definition": "beurteilen. „Ich bewerten gerne.“"
+    "definition": "beurteilen. „Ich bewerte gerne.“"
   },
   {
     "id": "beziehen",
@@ -2957,7 +2957,7 @@
       "sich bewölken",
       "sich zuziehen"
     ],
-    "definition": "beziehen. „Ich beziehen gerne.“"
+    "definition": "beziehen. „Ich beziehe gerne.“"
   },
   {
     "id": "bieten",
@@ -2983,7 +2983,7 @@
       "praeteritum": "band",
       "partizip2": "gebunden"
     },
-    "definition": "festmachen. „Ich binden gerne.“"
+    "definition": "festmachen. „Ich binde gerne.“"
   },
   {
     "id": "bitten",
@@ -2996,7 +2996,7 @@
       "praeteritum": "bat",
       "partizip2": "gebeten"
     },
-    "definition": "ersuchen. „Ich bitten gerne.“"
+    "definition": "ersuchen. „Ich bitte gerne.“"
   },
   {
     "id": "bluehen",
@@ -3061,7 +3061,7 @@
       "leidtun",
       "schmerzen"
     ],
-    "definition": "Zeit in Anspruch nehmen. „Ich dauern gerne.“"
+    "definition": "Zeit in Anspruch nehmen. „Ich dauere gerne.“"
   },
   {
     "id": "decken",
@@ -3074,7 +3074,7 @@
       "praeteritum": "deckte",
       "partizip2": "gedeckt"
     },
-    "definition": "bedecken. „Ich decken gerne.“"
+    "definition": "bedecken. „Ich decke gerne.“"
   },
   {
     "id": "dehnen",
@@ -3090,7 +3090,7 @@
     "synonyms": [
       "strecken"
     ],
-    "definition": "strecken. „Ich dehnen gerne.“"
+    "definition": "strecken. „Ich dehne gerne.“"
   },
   {
     "id": "demonstrieren",
@@ -3129,7 +3129,7 @@
       "praeteritum": "dividierte",
       "partizip2": "dividiert"
     },
-    "definition": "teilen (Mathe). „Ich dividieren gerne.“"
+    "definition": "teilen (Mathe). „Ich dividiere gerne.“"
   },
   {
     "id": "drehen",
@@ -3142,7 +3142,7 @@
       "praeteritum": "drehte",
       "partizip2": "gedreht"
     },
-    "definition": "rotieren. „Ich drehen gerne.“"
+    "definition": "rotieren. „Ich drehe gerne.“"
   },
   {
     "id": "drohen",
@@ -3155,7 +3155,7 @@
       "praeteritum": "drohte",
       "partizip2": "gedroht"
     },
-    "definition": "Gefahr ankündigen. „Ich drohen gerne.“"
+    "definition": "Gefahr ankündigen. „Ich drohe gerne.“"
   },
   {
     "id": "druecken",
@@ -3189,7 +3189,7 @@
     "synonyms": [
       "bedürfen"
     ],
-    "definition": "Erlaubnis haben. „Ich dürfen gerne.“"
+    "definition": "Erlaubnis haben. „Ich darf gerne.“"
   },
   {
     "id": "ehren",
@@ -3202,7 +3202,7 @@
       "praeteritum": "ehrte",
       "partizip2": "geehrt"
     },
-    "definition": "Ehre erweisen. „Ich ehren gerne.“"
+    "definition": "Ehre erweisen. „Ich ehre gerne.“"
   },
   {
     "id": "einladen",
@@ -3228,7 +3228,7 @@
       "praeteritum": "löste ein",
       "partizip2": "eingelöst"
     },
-    "definition": "einlösen. „Ich einlösen gerne.“"
+    "definition": "einlösen. „Ich einlöse gerne.“"
   },
   {
     "id": "einrichten",
@@ -3241,7 +3241,7 @@
       "praeteritum": "richtete ein",
       "partizip2": "eingerichtet"
     },
-    "definition": "einrichten. „Ich einrichten gerne.“"
+    "definition": "einrichten. „Ich einrichte gerne.“"
   },
   {
     "id": "einschalten",
@@ -3360,7 +3360,7 @@
     "synonyms": [
       "offenbaren"
     ],
-    "definition": "finden. „Ich entdecken gerne.“"
+    "definition": "finden. „Ich entdecke gerne.“"
   },
   {
     "id": "entfernen",
@@ -3379,7 +3379,7 @@
       "beseitigen",
       "wegmachen"
     ],
-    "definition": "wegnehmen. „Ich entfernen gerne.“"
+    "definition": "wegnehmen. „Ich entferne gerne.“"
   },
   {
     "id": "enthalten",
@@ -3407,7 +3407,7 @@
       "umfassen",
       "umgreifen"
     ],
-    "definition": "beinhalten. „Ich enthalten gerne.“"
+    "definition": "beinhalten. „Ich enthalte gerne.“"
   },
   {
     "id": "entkommen",
@@ -3446,7 +3446,7 @@
       "praeteritum": "entwickelte",
       "partizip2": "entwickelt"
     },
-    "definition": "entstehen lassen. „Ich entwickeln gerne.“"
+    "definition": "entstehen lassen. „Ich entwickele gerne.“"
   },
   {
     "id": "entziehen",
@@ -3459,7 +3459,7 @@
       "praeteritum": "entzog",
       "partizip2": "entzogen"
     },
-    "definition": "wegnehmen. „Ich entziehen gerne.“"
+    "definition": "wegnehmen. „Ich entziehe gerne.“"
   },
   {
     "id": "erbauen",
@@ -3485,7 +3485,7 @@
       "praeteritum": "erfolgte",
       "partizip2": "erfolgt"
     },
-    "definition": "geschehen. „Ich erfolgen gerne.“"
+    "definition": "geschehen. „Ich erfolge gerne.“"
   },
   {
     "id": "erfahren",
@@ -3524,7 +3524,7 @@
       "praeteritum": "erhielt",
       "partizip2": "erhalten"
     },
-    "definition": "bekommen; bewahren. „Ich erhalten gerne.“"
+    "definition": "bekommen; bewahren. „Ich erhalte gerne.“"
   },
   {
     "id": "erinnern",
@@ -3537,7 +3537,7 @@
       "praeteritum": "erinnerte",
       "partizip2": "erinnert"
     },
-    "definition": "gedenken. „Ich erinnern gerne.“"
+    "definition": "gedenken. „Ich erinnere gerne.“"
   },
   {
     "id": "erkennen",
@@ -3554,7 +3554,7 @@
       "wiedererkennen",
       "wiederkennen"
     ],
-    "definition": "wahrnehmen. „Ich erkennen gerne.“"
+    "definition": "wahrnehmen. „Ich erkenne gerne.“"
   },
   {
     "id": "erleben",
@@ -3580,7 +3580,7 @@
       "praeteritum": "erlernte",
       "partizip2": "erlernt"
     },
-    "definition": "lernen. „Ich erlernen gerne.“"
+    "definition": "lernen. „Ich erlerne gerne.“"
   },
   {
     "id": "ermoeglichen",
@@ -3610,7 +3610,7 @@
       "praeteritum": "ernannte",
       "partizip2": "ernannt"
     },
-    "definition": "ernennen. „Ich ernennen gerne.“"
+    "definition": "ernennen. „Ich ernenne gerne.“"
   },
   {
     "id": "erreichen",
@@ -3636,7 +3636,7 @@
       "praeteritum": "erschuf",
       "partizip2": "erschaffen"
     },
-    "definition": "schaffen. „Ich erschaffen gerne.“"
+    "definition": "schaffen. „Ich erschaffe gerne.“"
   },
   {
     "id": "erschrecken",
@@ -3649,7 +3649,7 @@
       "praeteritum": "erschrak",
       "partizip2": "erschrocken"
     },
-    "definition": "angst machen. „Ich erschrecken gerne.“"
+    "definition": "angst machen. „Ich erschrecke gerne.“"
   },
   {
     "id": "erwarten",
@@ -3688,7 +3688,7 @@
       "praeteritum": "erzählte",
       "partizip2": "erzählt"
     },
-    "definition": "berichten. „Ich erzählen gerne.“"
+    "definition": "berichten. „Ich erzähle gerne.“"
   },
   {
     "id": "existieren",
@@ -3714,7 +3714,7 @@
       "praeteritum": "fing",
       "partizip2": "gefangen"
     },
-    "definition": "greifen. „Ich fangen gerne.“"
+    "definition": "greifen. „Ich fange gerne.“"
   },
   {
     "id": "feiern",
@@ -3730,7 +3730,7 @@
     "synonyms": [
       "abfeiern"
     ],
-    "definition": "festlich begehen. „Ich feiern gerne.“"
+    "definition": "festlich begehen. „Ich feiere gerne.“"
   },
   {
     "id": "fehlen",
@@ -3763,7 +3763,7 @@
       "abonnieren",
       "followen"
     ],
-    "definition": "nachgehen. „Ich folgen gerne.“"
+    "definition": "nachgehen. „Ich folge gerne.“"
   },
   {
     "id": "fordern",
@@ -3776,7 +3776,7 @@
       "praeteritum": "forderte",
       "partizip2": "gefordert"
     },
-    "definition": "verlangen. „Ich fordern gerne.“"
+    "definition": "verlangen. „Ich fordere gerne.“"
   },
   {
     "id": "foerdern",
@@ -3795,7 +3795,7 @@
       "bestärken",
       "unterstützen"
     ],
-    "definition": "unterstützen. „Ich fördern gerne.“"
+    "definition": "unterstützen. „Ich fördere gerne.“"
   },
   {
     "id": "fressen",
@@ -3821,7 +3821,7 @@
       "praeteritum": "freute",
       "partizip2": "gefreut"
     },
-    "definition": "Freude empfinden. „Ich freuen gerne.“"
+    "definition": "Freude empfinden. „Ich freue gerne.“"
   },
   {
     "id": "fuehren",
@@ -3834,7 +3834,7 @@
       "praeteritum": "führte",
       "partizip2": "geführt"
     },
-    "definition": "lenken; führen. „Ich führen gerne.“"
+    "definition": "lenken; führen. „Ich führe gerne.“"
   },
   {
     "id": "fuellen",
@@ -3870,7 +3870,7 @@
       "laufen",
       "sich ausgehen"
     ],
-    "definition": "arbeiten. „Ich funktionieren gerne.“"
+    "definition": "arbeiten. „Ich funktioniere gerne.“"
   },
   {
     "id": "fuerchten",
@@ -3886,7 +3886,7 @@
     "synonyms": [
       "sich ängstigen"
     ],
-    "definition": "Angst haben. „Ich fürchten gerne.“"
+    "definition": "Angst haben. „Ich fürchte gerne.“"
   },
   {
     "id": "gedenken",
@@ -3912,7 +3912,7 @@
       "praeteritum": "gefiel",
       "partizip2": "gefallen"
     },
-    "definition": "gefallen. „Ich gefallen gerne.“"
+    "definition": "gefallen. „Ich gefalle gerne.“"
   },
   {
     "id": "gelangen",
@@ -3970,7 +3970,7 @@
     "synonyms": [
       "passieren"
     ],
-    "definition": "passieren. „Ich geschehen gerne.“"
+    "definition": "passieren. „Ich geschehe gerne.“"
   },
   {
     "id": "gleichen",
@@ -4009,7 +4009,7 @@
       "praeteritum": "grub",
       "partizip2": "gegraben"
     },
-    "definition": "Erde ausheben. „Ich graben gerne.“"
+    "definition": "Erde ausheben. „Ich grabe gerne.“"
   },
   {
     "id": "handeln",
@@ -4102,7 +4102,7 @@
       "produzieren",
       "schaffen"
     ],
-    "definition": "machen. „Ich herstellen gerne.“"
+    "definition": "machen. „Ich herstelle gerne.“"
   },
   {
     "id": "hinausgehen",
@@ -4132,7 +4132,7 @@
       "praeteritum": "hinderte",
       "partizip2": "gehindert"
     },
-    "definition": "verhindern. „Ich hindern gerne.“"
+    "definition": "verhindern. „Ich hindere gerne.“"
   },
   {
     "id": "hineingehen",
@@ -4148,7 +4148,7 @@
     "synonyms": [
       "reingehen"
     ],
-    "definition": "hineingehen. „Ich hineingehen gerne.“"
+    "definition": "hineingehen. „Ich hineingehe gerne.“"
   },
   {
     "id": "hinfahren",
@@ -4218,7 +4218,7 @@
       "praeteritum": "wies hin",
       "partizip2": "hingewiesen"
     },
-    "definition": "verweisen. „Ich hinweisen gerne.“"
+    "definition": "verweisen. „Ich hinweise gerne.“"
   },
   {
     "id": "in-kraft-treten",
@@ -4244,7 +4244,7 @@
       "praeteritum": "interessierte",
       "partizip2": "interessiert"
     },
-    "definition": "interessant sein. „Ich interessieren gerne.“"
+    "definition": "interessant sein. „Ich interessiere gerne.“"
   },
   {
     "id": "jaulen",
@@ -4257,7 +4257,7 @@
       "praeteritum": "jaulten",
       "partizip2": "gejault"
     },
-    "definition": "jammern. „Ich jaulen gerne.“"
+    "definition": "jammern. „Ich jaule gerne.“"
   },
   {
     "id": "kaempfen",
@@ -4304,7 +4304,7 @@
       "läuten",
       "schellen"
     ],
-    "definition": "läuten. „Ich klingeln gerne.“"
+    "definition": "läuten. „Ich klingele gerne.“"
   },
   {
     "id": "kochen",
@@ -4321,7 +4321,7 @@
       "garen",
       "sieden"
     ],
-    "definition": "erhitzen; kochen. „Ich kochen gerne.“"
+    "definition": "erhitzen; kochen. „Ich koche gerne.“"
   },
   {
     "id": "korrigieren",
@@ -4338,7 +4338,7 @@
       "berichtigen",
       "verbessern"
     ],
-    "definition": "berichtigen. „Ich korrigieren gerne.“"
+    "definition": "berichtigen. „Ich korrigiere gerne.“"
   },
   {
     "id": "kosten",
@@ -4370,7 +4370,7 @@
       "praeteritum": "landete",
       "partizip2": "gelandet"
     },
-    "definition": "auftreffen. „Ich landen gerne.“"
+    "definition": "auftreffen. „Ich lande gerne.“"
   },
   {
     "id": "leben",
@@ -4387,7 +4387,7 @@
       "am Leben sein",
       "wohnen"
     ],
-    "definition": "existieren. „Ich leben gerne.“"
+    "definition": "existieren. „Ich lebe gerne.“"
   },
   {
     "id": "leeren",
@@ -4400,7 +4400,7 @@
       "praeteritum": "leerte",
       "partizip2": "geleert"
     },
-    "definition": "leer machen. „Ich leeren gerne.“"
+    "definition": "leer machen. „Ich leere gerne.“"
   },
   {
     "id": "legen",
@@ -4420,7 +4420,7 @@
       "leichten",
       "verschneiden"
     ],
-    "definition": "hinlegen. „Ich legen gerne.“"
+    "definition": "hinlegen. „Ich lege gerne.“"
   },
   {
     "id": "lehnen",
@@ -4456,7 +4456,7 @@
       "sich vorbereiten",
       "üben"
     ],
-    "definition": "wissen erwerben. „Ich lernen gerne.“"
+    "definition": "wissen erwerben. „Ich lerne gerne.“"
   },
   {
     "id": "liefern",
@@ -4469,7 +4469,7 @@
       "praeteritum": "lieferte",
       "partizip2": "geliefert"
     },
-    "definition": "bringen. „Ich liefern gerne.“"
+    "definition": "bringen. „Ich liefere gerne.“"
   },
   {
     "id": "machen",
@@ -4491,7 +4491,7 @@
       "verdienen",
       "vorbereiten"
     ],
-    "definition": "tun. „Ich machen gerne.“"
+    "definition": "tun. „Ich mache gerne.“"
   },
   {
     "id": "malen",
@@ -4514,7 +4514,7 @@
     "wordType": "verb",
     "topic": "bildung",
     "persian": "اندازه گرفتن",
-    "definition": "Man bestimmt einen genauen Wert oder eine Größe mit Zahlen. „Ich messen gerne.“",
+    "definition": "Man bestimmt einen genauen Wert oder eine Größe mit Zahlen. „Ich messe gerne.“",
     "example": "Der Arzt maß den Blutdruck des Patienten vor der wichtigen Untersuchung.",
     "verb": {
       "infinitiv": "messen",
@@ -4536,7 +4536,7 @@
     "synonyms": [
       "aufmachen"
     ],
-    "definition": "aufmachen. „Ich öffnen gerne.“"
+    "definition": "aufmachen. „Ich öffne gerne.“"
   },
   {
     "id": "packen",
@@ -4549,7 +4549,7 @@
       "praeteritum": "packte",
       "partizip2": "gepackt"
     },
-    "definition": "einpacken. „Ich packen gerne.“"
+    "definition": "einpacken. „Ich packe gerne.“"
   },
   {
     "id": "probieren",
@@ -4583,7 +4583,7 @@
       "erzeugen",
       "herstellen"
     ],
-    "definition": "herstellen. „Ich produzieren gerne.“"
+    "definition": "herstellen. „Ich produziere gerne.“"
   },
   {
     "id": "rauchen",
@@ -4671,7 +4671,7 @@
       "praeteritum": "rettete",
       "partizip2": "gerettet"
     },
-    "definition": "retten. „Ich retten gerne.“"
+    "definition": "retten. „Ich rette gerne.“"
   },
   {
     "id": "ringen",
@@ -4697,7 +4697,7 @@
       "praeteritum": "sammelte",
       "partizip2": "gesammelt"
     },
-    "definition": "zusammentragen. „Ich sammeln gerne.“"
+    "definition": "zusammentragen. „Ich sammele gerne.“"
   },
   {
     "id": "schaffen",
@@ -4724,7 +4724,7 @@
       "kreieren",
       "malochen"
     ],
-    "definition": "schaffen; schaffen. „Ich schaffen gerne.“"
+    "definition": "schaffen; schaffen. „Ich schaffe gerne.“"
   },
   {
     "id": "schiessen",
@@ -4737,7 +4737,7 @@
       "praeteritum": "schoss",
       "partizip2": "geschossen"
     },
-    "definition": "feuern. „Ich schießen gerne.“"
+    "definition": "feuern. „Ich schieße gerne.“"
   },
   {
     "id": "schmecken",
@@ -4779,7 +4779,7 @@
       "praeteritum": "sorgte",
       "partizip2": "gesorgt"
     },
-    "definition": "achten. „Ich sorgen gerne.“"
+    "definition": "achten. „Ich sorge gerne.“"
   },
   {
     "id": "sparen",
@@ -4795,7 +4795,7 @@
     "synonyms": [
       "ersparen"
     ],
-    "definition": "behalten. „Ich sparen gerne.“"
+    "definition": "behalten. „Ich spare gerne.“"
   },
   {
     "id": "spielen",
@@ -4821,7 +4821,7 @@
       "praeteritum": "störte",
       "partizip2": "gestört"
     },
-    "definition": "stören. „Ich stören gerne.“"
+    "definition": "stören. „Ich störe gerne.“"
   },
   {
     "id": "studieren",
@@ -4856,7 +4856,7 @@
       "streben",
       "versuchen"
     ],
-    "definition": "suchen. „Ich suchen gerne.“"
+    "definition": "suchen. „Ich suche gerne.“"
   },
   {
     "id": "tanzen",
@@ -4869,7 +4869,7 @@
       "praeteritum": "tanzte",
       "partizip2": "getanzt"
     },
-    "definition": "tanzen. „Ich tanzen gerne.“"
+    "definition": "tanzen. „Ich tanze gerne.“"
   },
   {
     "id": "teilen",
@@ -4895,7 +4895,7 @@
       "praeteritum": "tötete",
       "partizip2": "getötet"
     },
-    "definition": "umbringen. „Ich töten gerne.“"
+    "definition": "umbringen. „Ich töte gerne.“"
   },
   {
     "id": "ueberlegen",
@@ -4911,7 +4911,7 @@
     "synonyms": [
       "nachdenken"
     ],
-    "definition": "nachdenken. „Ich überlegen gerne.“"
+    "definition": "nachdenken. „Ich überlege gerne.“"
   },
   {
     "id": "uebernehmen",
@@ -4924,7 +4924,7 @@
       "praeteritum": "übernahm",
       "partizip2": "übernommen"
     },
-    "definition": "übernehmen. „Ich übernehmen gerne.“"
+    "definition": "übernehmen. „Ich übernehme gerne.“"
   },
   {
     "id": "ueberraschen",
@@ -4937,7 +4937,7 @@
       "praeteritum": "überraschte",
       "partizip2": "überrascht"
     },
-    "definition": "überraschen. „Ich überraschen gerne.“"
+    "definition": "überraschen. „Ich überrasche gerne.“"
   },
   {
     "id": "ueberzeugen",
@@ -5018,7 +5018,7 @@
       "überschreiben",
       "übertragen"
     ],
-    "definition": "neu schreiben. „Ich umschreiben gerne.“"
+    "definition": "neu schreiben. „Ich umschreibe gerne.“"
   },
   {
     "id": "unterbrechen",
@@ -5031,7 +5031,7 @@
       "praeteritum": "unterbrach",
       "partizip2": "unterbrochen"
     },
-    "definition": "stoppen. „Ich unterbrechen gerne.“"
+    "definition": "stoppen. „Ich unterbreche gerne.“"
   },
   {
     "id": "unternehmen",
@@ -5056,7 +5056,7 @@
       "durchführen",
       "veranstalten"
     ],
-    "definition": "tun. „Ich unternehmen gerne.“"
+    "definition": "tun. „Ich unternehme gerne.“"
   },
   {
     "id": "unterscheiden",
@@ -5069,7 +5069,7 @@
       "praeteritum": "unterschied",
       "partizip2": "unterschieden"
     },
-    "definition": "unterscheiden. „Ich unterscheiden gerne.“"
+    "definition": "unterscheiden. „Ich unterscheide gerne.“"
   },
   {
     "id": "unterstuetzen",
@@ -5108,7 +5108,7 @@
       "praeteritum": "urteilte",
       "partizip2": "geurteilt"
     },
-    "definition": "beurteilen. „Ich urteilen gerne.“"
+    "definition": "beurteilen. „Ich urteile gerne.“"
   },
   {
     "id": "verabschieden",
@@ -5121,7 +5121,7 @@
       "praeteritum": "verabschiedete",
       "partizip2": "verabschiedet"
     },
-    "definition": "verabschieden. „Ich verabschieden gerne.“"
+    "definition": "verabschieden. „Ich verabschiede gerne.“"
   },
   {
     "id": "verbinden",
@@ -5147,7 +5147,7 @@
       "praeteritum": "verhinderte",
       "partizip2": "verhindert"
     },
-    "definition": "hindern. „Ich verhindern gerne.“"
+    "definition": "hindern. „Ich verhindere gerne.“"
   },
   {
     "id": "versammeln",
@@ -5193,7 +5193,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "زیر سؤال بردن / تردید کردن",
-    "definition": "Man glaubt nicht, dass etwas wahr oder richtig ist. „Ich anzweifeln gerne.“",
+    "definition": "Man glaubt nicht, dass etwas wahr oder richtig ist. „Ich anzweifele gerne.“",
     "example": "Niemand im Team möchte deine fachliche Kompetenz anzweifeln.",
     "verb": {
       "infinitiv": "anzweifeln",
@@ -5224,7 +5224,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "منتفی دانستن / مستثنی کردن",
-    "definition": "Man macht etwas unmöglich oder lässt es gar nicht erst zu. „Ich ausschließen gerne.“",
+    "definition": "Man macht etwas unmöglich oder lässt es gar nicht erst zu. „Ich ausschließe gerne.“",
     "example": "Technische Fehler können wir im Vorfeld nie ganz ausschließen.",
     "verb": {
       "infinitiv": "ausschließen",
@@ -5237,7 +5237,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تأثیر گذاشتن (بر چیزی)",
-    "definition": "Etwas hat spürbare Folgen für eine andere Sache oder Person. „Ich auswirken gerne.“",
+    "definition": "Etwas hat spürbare Folgen für eine andere Sache oder Person. „Ich auswirke gerne.“",
     "example": "Die neue Regelung wirkt sich direkt auf unser tägliches Budget aus.",
     "verb": {
       "infinitiv": "auswirken",
@@ -5254,7 +5254,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "طرفداری کردن / حمایت کردن",
-    "definition": "Man findet einen Vorschlag gut und unterstützt ihn aktiv. „Ich befürworten gerne.“",
+    "definition": "Man findet einen Vorschlag gut und unterstützt ihn aktiv. „Ich befürworte gerne.“",
     "example": "Viele Bürger befürworten den Ausbau des öffentlichen Nahverkehrs.",
     "verb": {
       "infinitiv": "befürworten",
@@ -5319,7 +5319,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "از پس چیزی برآمدن / مدیریت کردن",
-    "definition": "Man schafft eine schwierige Aufgabe oder Krise erfolgreich. „Ich bewältigen gerne.“",
+    "definition": "Man schafft eine schwierige Aufgabe oder Krise erfolgreich. „Ich bewältige gerne.“",
     "example": "Gemeinsam können wir auch dieses anspruchsvolle Projekt bewältigen.",
     "verb": {
       "infinitiv": "bewältigen",
@@ -5332,7 +5332,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "شک داشتن / تردید داشتن",
-    "definition": "Man ist sich bei etwas unsicher und hält es für unwahrscheinlich. „Ich bezweifeln gerne.“",
+    "definition": "Man ist sich bei etwas unsicher und hält es für unwahrscheinlich. „Ich bezweifele gerne.“",
     "example": "Ich bezweifle sehr, dass dieser unvorbereitete Plan funktioniert.",
     "verb": {
       "infinitiv": "bezweifeln",
@@ -5433,7 +5433,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "ارزیابی کردن / برآورد کردن",
-    "definition": "Man bewertet eine Lage oder ein Risiko aus eigener Erfahrung. „Ich einschätzen gerne.“",
+    "definition": "Man bewertet eine Lage oder ein Risiko aus eigener Erfahrung. „Ich einschätze gerne.“",
     "example": "Es ist im Moment schwer einzuschätzen, wie der Markt reagiert.",
     "verb": {
       "infinitiv": "einschätzen",
@@ -5449,7 +5449,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "اعتراض کردن / ایراد گرفتن",
-    "definition": "Man bringt in einer Diskussion ein Gegenargument vor. „Ich einwenden gerne.“",
+    "definition": "Man bringt in einer Diskussion ein Gegenargument vor. „Ich einwende gerne.“",
     "example": "Gegen diesen durchdachten Vorschlag lässt sich kaum etwas einwenden.",
     "verb": {
       "infinitiv": "einwenden",
@@ -5462,7 +5462,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "رضایت دادن / موافقت کردن",
-    "definition": "Offiziell Ja sagen zu einem Plan oder Vertrag. „Ich einwilligen gerne.“",
+    "definition": "Offiziell Ja sagen zu einem Plan oder Vertrag. „Ich einwillige gerne.“",
     "example": "Sie hat nach kurzer Bedenkzeit in die Vertragsänderung eingewilligt.",
     "verb": {
       "infinitiv": "einwilligen",
@@ -5488,7 +5488,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "در نظر گرفتن / سنجیدن",
-    "definition": "Man denkt gründlich über verschiedene Möglichkeiten nach. „Ich erwägen gerne.“",
+    "definition": "Man denkt gründlich über verschiedene Möglichkeiten nach. „Ich erwäge gerne.“",
     "example": "Wir erwägen derzeit die Anschaffung eines neuen Serversystems.",
     "verb": {
       "infinitiv": "erwägen",
@@ -5504,7 +5504,7 @@
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "به دست آوردن / کسب کردن",
-    "definition": "Man bekommt etwas durch Kauf, Arbeit oder Lernen. „Ich erwerben gerne.“",
+    "definition": "Man bekommt etwas durch Kauf, Arbeit oder Lernen. „Ich erwerbe gerne.“",
     "example": "Er hat im Laufe der Jahre fundierte IT-Kenntnisse erworben.",
     "verb": {
       "infinitiv": "erwerben",
@@ -5563,7 +5563,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "ثابت کردن / اثبات کردن",
-    "definition": "Man belegt mit Fakten oder Beweisen, dass eine Aussage stimmt. „Ich nachweisen gerne.“",
+    "definition": "Man belegt mit Fakten oder Beweisen, dass eine Aussage stimmt. „Ich nachweise gerne.“",
     "example": "Sie müssen Ihre Qualifikation durch Zeugnisse schriftlich nachweisen.",
     "verb": {
       "infinitiv": "nachweisen",
@@ -5576,7 +5576,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "شکست خوردن",
-    "definition": "Man erreicht ein Ziel nicht, das man sich vorgenommen hatte. „Ich scheitern gerne.“",
+    "definition": "Man erreicht ein Ziel nicht, das man sich vorgenommen hatte. „Ich scheitere gerne.“",
     "example": "Das Verhandlungsprojekt ist leider an zu hohen Forderungen gescheitert.",
     "verb": {
       "infinitiv": "scheitern",
@@ -5594,7 +5594,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "اطمینان حاصل کردن / تأمین کردن",
-    "definition": "Man sorgt dafür, dass etwas ohne Unterbrechung funktioniert. „Ich sicherstellen gerne.“",
+    "definition": "Man sorgt dafür, dass etwas ohne Unterbrechung funktioniert. „Ich sicherstelle gerne.“",
     "example": "Wir müssen das tägliche Backup aller Daten unbedingt sicherstellen.",
     "verb": {
       "infinitiv": "sicherstellen",
@@ -5607,7 +5607,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بازنگری کردن / دوباره فکر کردن",
-    "definition": "Man denkt noch einmal kritisch über eine Entscheidung nach. „Ich überdenken gerne.“",
+    "definition": "Man denkt noch einmal kritisch über eine Entscheidung nach. „Ich überdenke gerne.“",
     "example": "Wir müssen unsere Strategie angesichts der Ereignisse überdenken.",
     "verb": {
       "infinitiv": "überdenken",
@@ -5620,7 +5620,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "مطابقت داشتن / هم‌خوانی داشتن",
-    "definition": "Zwei Meinungen oder Inhalte sind genau gleich. „Ich übereinstimmen gerne.“",
+    "definition": "Zwei Meinungen oder Inhalte sind genau gleich. „Ich übereinstimme gerne.“",
     "example": "Seine Angaben stimmen exakt mit den vorliegenden Daten überein.",
     "verb": {
       "infinitiv": "übereinstimmen",
@@ -5633,7 +5633,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "فراتر از توان بودن",
-    "definition": "Man verlangt mehr, als jemand schaffen kann. „Ich überfordern gerne.“",
+    "definition": "Man verlangt mehr, als jemand schaffen kann. „Ich überfordere gerne.“",
     "example": "Zu viele parallele Aufgaben können Mitarbeiter schnell überfordern.",
     "verb": {
       "infinitiv": "überfordern",
@@ -5676,7 +5676,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "نادیده گرفتن / غفلت کردن",
-    "definition": "Man kümmert sich zu wenig um etwas, aus Zeitmangel oder Desinteresse. „Ich vernachlässigen gerne.“",
+    "definition": "Man kümmert sich zu wenig um etwas, aus Zeitmangel oder Desinteresse. „Ich vernachlässige gerne.“",
     "example": "Bei all dem Arbeitsstress sollte man seine Gesundheit nicht vernachlässigen.",
     "verb": {
       "infinitiv": "vernachlässigen",
@@ -5689,7 +5689,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "توافق کردن",
-    "definition": "Man legt nach einem Gespräch einen festen Termin oder feste Bedingungen fest. „Ich vereinbaren gerne.“",
+    "definition": "Man legt nach einem Gespräch einen festen Termin oder feste Bedingungen fest. „Ich vereinbare gerne.“",
     "example": "Wir müssen einen neuen Termin für das Beratungsgespräch vereinbaren.",
     "verb": {
       "infinitiv": "vereinbaren",
@@ -5715,7 +5715,7 @@
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "مذاکره کردن",
-    "definition": "Man führt Gespräche, um sich mit anderen zu einigen. „Ich verhandeln gerne.“",
+    "definition": "Man führt Gespräche, um sich mit anderen zu einigen. „Ich verhandele gerne.“",
     "example": "Die beiden Firmen verhandeln derzeit über den Verkaufspreis.",
     "verb": {
       "infinitiv": "verhandeln",
@@ -5744,7 +5744,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "درک کردن / متوجه شدن",
-    "definition": "Man bemerkt etwas bewusst mit den Augen oder Ohren. Oder man nutzt eine Chance oder einen Termin. „Ich wahrnehmen gerne.“",
+    "definition": "Man bemerkt etwas bewusst mit den Augen oder Ohren. Oder man nutzt eine Chance oder einen Termin. „Ich wahrnehme gerne.“",
     "example": "Er hat den vereinbarten Beratungstermin pünktlich wahrgenommen.",
     "verb": {
       "infinitiv": "wahrnehmen",
@@ -5798,7 +5798,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "Wasser in Tropfen aus den Wolken fallen lassen. „Ich regnen gerne.“"
+    "definition": "Wasser in Tropfen aus den Wolken fallen lassen. „Ich regne gerne.“"
   },
   {
     "id": "k156",
@@ -5820,7 +5820,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "über jemanden hereingebrochen, befallen (Partizip). „Ich befallen gerne.“"
+    "definition": "über jemanden hereingebrochen, befallen (Partizip). „Ich befalle gerne.“"
   },
   {
     "id": "k196",
@@ -6033,7 +6033,7 @@
       "nasführen",
       "verarschen"
     ],
-    "definition": "einen Setzling in die Erde setzen. „Ich pflanzen gerne.“"
+    "definition": "einen Setzling in die Erde setzen. „Ich pflanze gerne.“"
   },
   {
     "id": "k475",
@@ -6104,7 +6104,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "Aas fressen. „Ich aasen gerne.“"
+    "definition": "Aas fressen. „Ich aase gerne.“"
   },
   {
     "id": "k517",
@@ -6246,7 +6246,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "etwas völlig kaputt machen. „Ich zerstören gerne.“"
+    "definition": "etwas völlig kaputt machen. „Ich zerstöre gerne.“"
   },
   {
     "id": "k562",
@@ -6405,7 +6405,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "achtend anerkennen. „Ich würdigen gerne.“"
+    "definition": "achtend anerkennen. „Ich würdige gerne.“"
   },
   {
     "id": "k707",
@@ -6456,7 +6456,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit Klebstoff verbinden. „Ich kleben gerne.“"
+    "definition": "mit Klebstoff verbinden. „Ich klebe gerne.“"
   },
   {
     "id": "k756",
@@ -6478,7 +6478,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "zwei Teile mit Klebstoff verbinden. „Ich zusammenkleben gerne.“"
+    "definition": "zwei Teile mit Klebstoff verbinden. „Ich zusammenklebe gerne.“"
   },
   {
     "id": "k766",
@@ -6500,7 +6500,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "(veraltet) regte, regen (Präteritum). „Ich regen gerne.“"
+    "definition": "(veraltet) regte, regen (Präteritum). „Ich rege gerne.“"
   },
   {
     "id": "k926",
@@ -6544,7 +6544,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden tief herabwürdigen. „Ich verachten gerne.“"
+    "definition": "jemanden tief herabwürdigen. „Ich verachte gerne.“"
   },
   {
     "id": "k937",
@@ -6566,7 +6566,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden/etwas zutiefst hassen. „Ich verabscheuen gerne.“"
+    "definition": "jemanden/etwas zutiefst hassen. „Ich verabscheue gerne.“"
   },
   {
     "id": "k942",
@@ -6588,7 +6588,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "den Hunger stillen. „Ich sättigen gerne.“"
+    "definition": "den Hunger stillen. „Ich sättige gerne.“"
   },
   {
     "id": "k991",
@@ -6610,7 +6610,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "vorhanden sein, existieren. „Ich dasein gerne.“"
+    "definition": "vorhanden sein, existieren. „Ich daseie gerne.“"
   },
   {
     "id": "k1055",
@@ -6632,7 +6632,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden innig mögen. „Ich lieben gerne.“"
+    "definition": "jemanden innig mögen. „Ich liebe gerne.“"
   },
   {
     "id": "k1070",
@@ -6728,7 +6728,7 @@
       "schuften",
       "werkeln"
     ],
-    "definition": "arbeiten, werken. „Ich werken gerne.“"
+    "definition": "arbeiten, werken. „Ich werke gerne.“"
   },
   {
     "id": "k1101",
@@ -6775,7 +6775,7 @@
     "synonyms": [
       "klettern"
     ],
-    "definition": "(veraltet) klimmen, klettern. „Ich klimmen gerne.“"
+    "definition": "(veraltet) klimmen, klettern. „Ich klimme gerne.“"
   },
   {
     "id": "k1103",
@@ -6797,7 +6797,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden quälen, belasten. „Ich plagen gerne.“"
+    "definition": "jemanden quälen, belasten. „Ich plage gerne.“"
   },
   {
     "id": "k1104",
@@ -6823,7 +6823,7 @@
       "bangen",
       "zögern"
     ],
-    "definition": "verzagt sein, zögern. „Ich zagen gerne.“"
+    "definition": "verzagt sein, zögern. „Ich zage gerne.“"
   },
   {
     "id": "k1105",
@@ -6933,7 +6933,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "sich an etwas hochbewegen. „Ich klettern gerne.“"
+    "definition": "sich an etwas hochbewegen. „Ich klettere gerne.“"
   },
   {
     "id": "k1226",
@@ -6955,7 +6955,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "gegen Zahlung nutzen. „Ich mieten gerne.“"
+    "definition": "gegen Zahlung nutzen. „Ich miete gerne.“"
   },
   {
     "id": "k1281",
@@ -7027,7 +7027,7 @@
     "synonyms": [
       "entstehen"
     ],
-    "definition": "aus dem Kindesalter herauswachsen. „Ich erwachsen gerne.“"
+    "definition": "aus dem Kindesalter herauswachsen. „Ich erwachse gerne.“"
   },
   {
     "id": "k1291",
@@ -7055,7 +7055,7 @@
       "sich entwickeln [zu]",
       "sich normalisieren"
     ],
-    "definition": "aufhören zu wachsen. „Ich auswachsen gerne.“"
+    "definition": "aufhören zu wachsen. „Ich auswachse gerne.“"
   },
   {
     "id": "k1292",
@@ -7142,7 +7142,7 @@
       "sterben",
       "verscheiden"
     ],
-    "definition": "(gehoben) sterben. „Ich versterben gerne.“"
+    "definition": "(gehoben) sterben. „Ich versterbe gerne.“"
   },
   {
     "id": "k1382",
@@ -7171,7 +7171,7 @@
       "kreischen",
       "wimmern"
     ],
-    "definition": "Tränen vergießen. „Ich weinen gerne.“"
+    "definition": "Tränen vergießen. „Ich weine gerne.“"
   },
   {
     "id": "k1383",
@@ -7193,7 +7193,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "laut rufen. „Ich schreien gerne.“"
+    "definition": "laut rufen. „Ich schreie gerne.“"
   },
   {
     "id": "k1385",
@@ -7218,7 +7218,7 @@
     "synonyms": [
       "sprechen"
     ],
-    "definition": "sprechen, sich äußern. „Ich reden gerne.“"
+    "definition": "sprechen, sich äußern. „Ich rede gerne.“"
   },
   {
     "id": "k1465",
@@ -7269,7 +7269,7 @@
     "synonyms": [
       "bestrafen"
     ],
-    "definition": "eine Strafe auferlegen. „Ich strafen gerne.“"
+    "definition": "eine Strafe auferlegen. „Ich strafe gerne.“"
   },
   {
     "id": "k1484",
@@ -7319,7 +7319,7 @@
     "synonyms": [
       "vor sich gehen"
     ],
-    "definition": "schrittweise vorgehen. „Ich vorgehen gerne.“"
+    "definition": "schrittweise vorgehen. „Ich vorgehe gerne.“"
   },
   {
     "id": "k1522",
@@ -7453,7 +7453,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "einschließen, enthalten. „Ich umfassen gerne.“"
+    "definition": "einschließen, enthalten. „Ich umfasse gerne.“"
   },
   {
     "id": "k1543",
@@ -7475,7 +7475,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "notwendig machen. „Ich erfordern gerne.“"
+    "definition": "notwendig machen. „Ich erfordere gerne.“"
   },
   {
     "id": "k1544",
@@ -7519,7 +7519,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit einem Kranz/Ehre versehen. „Ich krönen gerne.“"
+    "definition": "mit einem Kranz/Ehre versehen. „Ich kröne gerne.“"
   },
   {
     "id": "k1550",
@@ -7566,7 +7566,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "(veraltet) tafelte, tafeln (Präteritum). „Ich tafeln gerne.“"
+    "definition": "(veraltet) tafelte, tafeln (Präteritum). „Ich tafele gerne.“"
   },
   {
     "id": "k1613",
@@ -7588,7 +7588,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "unsicher gehen. „Ich tappen gerne.“"
+    "definition": "unsicher gehen. „Ich tappe gerne.“"
   },
   {
     "id": "kaufen",
