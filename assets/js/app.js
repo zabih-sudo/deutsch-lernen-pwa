@@ -277,6 +277,7 @@ function conjugatePraesens(entry) {
     for (const k of Object.keys(forms)) forms[k] += ` ${prefix}`;
   }
   if (irregular) {
+    if (irregular.ich) forms.ich = irregular.ich;
     forms.du = irregular.du;
     forms.er = irregular.er;
   }
