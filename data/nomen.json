@@ -2381,19 +2381,6 @@
     "definition": "Gerät zur Zeitmessung. „Über Uhr kann man sprechen.“"
   },
   {
-    "id": "k54",
-    "wordType": "noun",
-    "topic": "",
-    "persian": "آا",
-    "example": "",
-    "noun": {
-      "singular": "AA",
-      "artikel": "der",
-      "plural": ""
-    },
-    "definition": "(Abk.) diverser Gebrauch. „Über AA kann man sprechen.“"
-  },
-  {
     "id": "k59",
     "wordType": "noun",
     "topic": "",
@@ -7546,23 +7533,6 @@
     "synonyms": [
       "Spannung",
       "Bogen"
-    ]
-  },
-  {
-    "id": "k913",
-    "wordType": "noun",
-    "topic": "",
-    "persian": "ا",
-    "example": "",
-    "noun": {
-      "singular": "ä",
-      "artikel": "das",
-      "plural": "ä"
-    },
-    "definition": "(Abk.) oder. „Ich kenne das Wort ä.“",
-    "synonyms": [
-      "ä",
-      "oder"
     ]
   },
   {

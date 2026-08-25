@@ -21,6 +21,10 @@
       <h1>Deutsch Lernen</h1>
       <p class="wordmark-fa">واژه‌نامه آلمانی–فارسی</p>
     </div>
+    <div class="global-coin-counter" aria-label="Münzen">
+      <img src="assets/ui/coin-counter-frame.png" alt="" aria-hidden="true">
+      <strong data-coin-value>0</strong>
+    </div>
   </div>
   <div class="motif-divider" aria-hidden="true"></div>
   <div class="search-row" id="search-row-dictionary">
@@ -51,6 +55,7 @@
   </section>
 
   <section id="view-favorites" class="view">
+    <button class="lessons-back no-print" id="favorites-back">← Profil</button>
     <div id="favorites-list" class="entry-list"></div>
     <p id="favorites-empty" class="hint" hidden>Noch keine Favoriten — auf das Herz-Symbol bei einem Wort tippen.</p>
   </section>
@@ -85,7 +90,6 @@
 <nav id="bottom-nav" class="bottom-nav no-print">
   <button class="tab-btn active" data-view="dictionary"><span class="tab-icon"></span><span class="tab-label">Wörterbuch</span></button>
   <button class="tab-btn" data-view="lessons"><span class="tab-icon"></span><span class="tab-label">Lektionen</span></button>
-  <button class="tab-btn" data-view="favorites"><span class="tab-icon"></span><span class="tab-label">Favoriten</span></button>
   <button class="tab-btn" data-view="definitions"><span class="tab-icon"></span><span class="tab-label">Definitionen</span></button>
   <button class="tab-btn" data-view="synonyms"><span class="tab-icon"></span><span class="tab-label">Synonyme</span></button>
   <button class="tab-btn" data-view="profile"><span class="tab-icon"></span><span class="tab-label">Profil</span></button>

@@ -1,4 +1,4 @@
-const CACHE_NAME = "deutsch-lernen-v2";
+const CACHE_NAME = "deutsch-lernen-v5";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -9,9 +9,10 @@ const CORE_ASSETS = [
   "./data/nomen.json",
   "./data/adjektive.json",
   "./data/verben_praesens_irregular.json",
-  "./data/synonyme.json",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
+  "./assets/ui/coin-counter-frame.png",
+  "./assets/ui/level-progress-frame.png",
 ];
 
 // Beim Installieren nur Kern-Assets vor-cachen; der Rest läuft Network-First.

@@ -54,7 +54,7 @@ let favorites = loadFavorites();
 
 const STATS_KEY = "deutsch-lernen:stats";
 function loadStats() {
-  const defaults = { points: 0, streak: 0, lastActive: null, mastery: {}, coins: 0, avatar: "user", unlocked: ["user", "leaf"] };
+  const defaults = { points: 0, mastery: {}, coins: 0, avatar: "user", unlocked: ["user", "leaf"], learningDays: [] };
   try {
     return { ...defaults, ...JSON.parse(localStorage.getItem(STATS_KEY) || "{}") };
   } catch {
@@ -66,17 +66,20 @@ function saveStats() {
 }
 let stats = loadStats();
 
+function updateCoinDisplays() {
+  document.querySelectorAll("[data-coin-value]").forEach((value) => {
+    value.textContent = stats.coins.toLocaleString("de-DE");
+  });
+}
+
 function todayStr() {
   return new Date().toISOString().slice(0, 10);
 }
 
-function touchStreak() {
+function recordLearningDay() {
   const today = todayStr();
-  if (stats.lastActive === today) return;
-  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-  stats.streak = stats.lastActive === yesterday ? stats.streak + 1 : 1;
-  stats.lastActive = today;
-  saveStats();
+  if (!Array.isArray(stats.learningDays)) stats.learningDays = [];
+  if (!stats.learningDays.includes(today)) stats.learningDays.push(today);
 }
 
 function masteredCount() {
@@ -84,6 +87,7 @@ function masteredCount() {
 }
 
 function recordAnswer(entryId, correct) {
+  recordLearningDay();
   if (correct) {
     stats.points += 10;
     stats.coins += 1;
@@ -92,6 +96,7 @@ function recordAnswer(entryId, correct) {
     stats.mastery[entryId] = 0;
   }
   saveStats();
+  updateCoinDisplays();
   // Pro-Lektions-Statistik (richtig/falsch) — kumuliert über alle Durchläufe, pro Wort einmal.
   const title = state.currentLesson && state.currentLesson.title;
   if (title) {
@@ -140,10 +145,20 @@ function renderProfile() {
   const total = state.entries.length;
   const pct = total ? Math.round((mastered / total) * 100) : 0;
   const avatar = currentAvatar();
+  const level = Math.floor(stats.points / 100) + 1;
+  const levelEnd = level * 100;
+  const levelXp = stats.points - ((level - 1) * 100);
+  const levelPct = Math.min(100, levelXp);
+  const levelFillPct = levelPct * 0.78;
   el.innerHTML = `
     <div class="profile-avatar-header">
       <button class="profile-avatar" id="profile-avatar-btn" style="--tile-color:${avatar.color}">${avatar.icon}</button>
-      <div class="profile-greeting">Weiter so mit dem Deutschlernen!</div>
+      <div class="profile-level-widget" aria-label="Level ${level}: ${levelXp} von 100 Punkten">
+        <img src="assets/ui/level-progress-frame.png" alt="" aria-hidden="true">
+        <strong class="profile-level-number">${level}</strong>
+        <span class="profile-level-fill" style="width:${levelFillPct}%"></span>
+        <span class="profile-level-xp">${stats.points} / ${levelEnd}</span>
+      </div>
     </div>
     <div class="avatar-picker" id="avatar-picker" ${avatarPickerOpen ? "" : "hidden"}>
       ${AVATAR_OPTIONS.map(avatarTileHtml).join("")}
@@ -161,8 +176,8 @@ function renderProfile() {
       </div>
       <div class="profile-stat-card" style="--tile-color:#C05B41">
         <span class="profile-stat-icon">${ICONS.flame}</span>
-        <div class="profile-stat-value">${stats.streak}</div>
-        <div class="profile-stat-label">Tage-Streak</div>
+        <div class="profile-stat-value">${stats.learningDays.length}</div>
+        <div class="profile-stat-label">Lerntage</div>
       </div>
       <div class="profile-stat-card" style="--tile-color:#8B6BA8">
         <span class="profile-stat-icon">${ICONS.award}</span>
@@ -177,15 +192,20 @@ function renderProfile() {
       </div>
       <div class="profile-progress-track"><div class="profile-progress-fill" style="width:${pct}%"></div></div>
     </div>
-    <div class="profile-row-card">
+    <button class="profile-row-card" id="profile-favorites" type="button">
       <span class="profile-row-icon">${heartIcon(true)}</span>
       <span class="profile-row-label">Favoriten</span>
       <span class="profile-row-value">${favorites.size}</span>
-    </div>
+      <span class="profile-row-chevron" aria-hidden="true">›</span>
+    </button>
   `;
   document.getElementById("profile-avatar-btn").addEventListener("click", () => {
     avatarPickerOpen = !avatarPickerOpen;
     renderProfile();
+  });
+  document.getElementById("profile-favorites").addEventListener("click", () => {
+    switchView("favorites");
+    renderFavorites();
   });
   el.querySelectorAll(".avatar-tile").forEach((tile) => {
     tile.addEventListener("click", () => {
@@ -201,6 +221,7 @@ function renderProfile() {
         return;
       }
       saveStats();
+      updateCoinDisplays();
       renderProfile();
     });
   });
@@ -727,7 +748,25 @@ function renderSynonyms(filterText = "") {
   list.innerHTML = "";
 
   if (!q) {
-    list.innerHTML = '<p class="hint">Gib ein deutsches Wort ein, um Synonyme zu finden (z. B. „Auto”, „schön”, „gehen”).</p>';
+    const preview = state.entries
+      .filter((entry) => Array.isArray(entry.synonyms) && entry.synonyms.length > 0)
+      .sort((a, b) => displayWord(a).localeCompare(displayWord(b), "de"))
+      .slice(0, 12);
+    list.innerHTML = `
+      <div class="synonym-preview-intro">
+        <strong>Synonyme entdecken</strong>
+        <span>Tippe auf ein Wort oder suche oben nach einem Begriff.</span>
+      </div>
+      <div class="synonym-preview-grid"></div>`;
+    const grid = list.querySelector(".synonym-preview-grid");
+    preview.forEach((entry) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "synonym-preview-card";
+      card.innerHTML = `<strong>${displayWord(entry)}</strong><span>${entry.synonyms.slice(0, 3).join(" · ")}</span>`;
+      card.addEventListener("click", () => openDetail(entry.id, "synonyms"));
+      grid.appendChild(card);
+    });
     return;
   }
 
@@ -845,23 +884,34 @@ function topicCounts() {
   return { counts, untagged };
 }
 
-function masteredInScope(key) {
-  const entries = key === "__grundwortschatz"
+function entriesInScope(key) {
+  return key === "__grundwortschatz"
     ? state.entries.filter((e) => !e.topic)
     : state.entries.filter((e) => e.topic === key);
+}
+
+function masteredInScope(key) {
+  const entries = entriesInScope(key);
   return entries.filter((e) => (stats.mastery[e.id] || 0) >= 2).length;
 }
 
 function tileHtml(key, meta, count) {
   const mastered = masteredInScope(key);
   const pct = count ? Math.round((mastered / count) * 100) : 0;
+  const entries = entriesInScope(key);
+  const hasDefQuiz = definitionCount(entries) >= 4;
+  const actions = key === "__grundwortschatz"
+    ? `<button class="topic-quiz-action topic-open-action" data-topic="${key}" data-mode="open">Lektionen öffnen</button>`
+    : `<button class="topic-quiz-action" data-topic="${key}" data-mode="translate">Wörter-Quiz</button>
+       ${hasDefQuiz ? `<button class="topic-quiz-action topic-quiz-action-alt" data-topic="${key}" data-mode="definition">Definitions-Quiz</button>` : ""}`;
   return `
-    <button class="topic-tile" data-topic="${key}" style="--tile-color:${meta.color}">
+    <article class="topic-tile" data-topic="${key}" style="--tile-color:${meta.color}">
       <span class="topic-icon">${meta.icon}</span>
       <span class="topic-label">${meta.label}</span>
       <span class="topic-count">${mastered}/${count} Wörter</span>
       <span class="topic-progress-track"><span class="topic-progress-fill" style="width:${pct}%"></span></span>
-    </button>`;
+      <span class="topic-quiz-actions">${actions}</span>
+    </article>`;
 }
 
 function renderLessons() {
@@ -871,11 +921,15 @@ function renderLessons() {
     .map(([key, meta]) => tileHtml(key, meta, counts[key] || 0))
     .join("");
   container.innerHTML = `<div class="topics-grid">${tiles}${tileHtml("__grundwortschatz", GRUNDWORTSCHATZ_META, untagged)}</div>`;
-  container.querySelectorAll(".topic-tile").forEach((btn) => {
+  container.querySelectorAll(".topic-quiz-action").forEach((btn) => {
     btn.addEventListener("click", () => {
       const topic = btn.dataset.topic;
-      if (topic === "__grundwortschatz") renderGrundwortschatzList();
-      else renderTopicPreview(topic);
+      if (btn.dataset.mode === "open") {
+        renderGrundwortschatzList();
+        return;
+      }
+      const meta = TOPIC_META[topic];
+      startQuiz({ title: meta.label, entries: entriesInScope(topic) }, btn.dataset.mode);
     });
   });
 }
@@ -976,6 +1030,7 @@ function startQuiz(lesson, mode = "translate") {
     index: 0,
     correct: 0,
     mode,
+    unlockedExplanations: new Set(),
   };
   switchView("quiz");
   renderQuizQuestion();
@@ -1020,6 +1075,8 @@ function renderQuizQuestion() {
   const questionHtml = isDefMode
     ? `<div class="quiz-question quiz-def-question">„${entry.definition}"</div><div class="quiz-question-sub">Welche Bedeutung passt zu dieser Definition?</div>`
     : `<div class="quiz-question">${promptWord}</div>`;
+  const explanation = entry.definition || entry.example || "";
+  const explanationUnlocked = q.unlockedExplanations.has(entry.id);
 
   content.innerHTML = `
     <div class="quiz-bg"></div>
@@ -1031,10 +1088,30 @@ function renderQuizQuestion() {
       ${questionHtml}
       <div class="quiz-options"></div>
       <div class="quiz-feedback" id="quiz-feedback" hidden></div>
-      <div class="quiz-explain-panel" id="quiz-explain-panel" hidden></div>
+    </div>
+    <aside class="quiz-explain-drawer${explanationUnlocked ? " open" : ""}" id="quiz-explain-drawer" aria-live="polite">
+      <div class="quiz-explain-drawer-head">
+        <span>${ICONS.lightbulb}<strong>Erklärung</strong></span>
+        <button id="quiz-explain-close" aria-label="Erklärung schließen">${ICONS.x}</button>
+      </div>
+      <p>${explanation}</p>
+    </aside>
+    <div class="quiz-cost-modal" id="quiz-cost-modal" aria-hidden="true">
+      <div class="quiz-cost-backdrop"></div>
+      <div class="quiz-cost-card" role="dialog" aria-modal="true" aria-labelledby="quiz-cost-title">
+        <div class="quiz-cost-icon">${ICONS.lightbulb}</div>
+        <h3 id="quiz-cost-title">Erklärung freischalten?</h3>
+        <p>Ein kleiner Hinweis für diese Frage kostet <strong>5 Münzen</strong>.</p>
+        <div class="quiz-cost-balance">${ICONS.coin}<span>Dein Guthaben: <strong id="quiz-cost-balance-value">${stats.coins}</strong></span></div>
+        <p class="quiz-cost-short" id="quiz-cost-short" ${stats.coins >= 5 ? "hidden" : ""}>Dir fehlen noch ${Math.max(0, 5 - stats.coins)} Münzen.</p>
+        <div class="quiz-cost-actions">
+          <button class="quiz-cost-cancel" id="quiz-cost-cancel">Nicht jetzt</button>
+          <button class="quiz-cost-confirm" id="quiz-cost-confirm" ${stats.coins < 5 ? "disabled" : ""}>${ICONS.coin}5 ausgeben</button>
+        </div>
+      </div>
     </div>
     <div class="quiz-actionbar">
-      <button id="quiz-explain" class="quiz-action-btn quiz-action-ghost">${ICONS.lightbulb}<span>Erklärung</span></button>
+      <button id="quiz-explain" class="quiz-action-btn quiz-action-ghost" ${explanation ? "" : "disabled"}>${ICONS.lightbulb}<span>${explanationUnlocked ? "Erklärung" : "Erklärung · 5"}</span></button>
       <button id="quiz-next" class="quiz-action-btn quiz-action-primary" disabled><span>Weiter</span>${ICONS.arrowRight}</button>
       <button id="quiz-skip" class="quiz-action-btn quiz-action-ghost">${ICONS.skipForward}<span>Überspringen</span></button>
     </div>
@@ -1084,10 +1161,42 @@ function renderQuizQuestion() {
     switchView("lessons");
     renderLessons();
   });
+  const drawer = document.getElementById("quiz-explain-drawer");
+  const modal = document.getElementById("quiz-cost-modal");
+  const confirmCost = document.getElementById("quiz-cost-confirm");
+  const updateCostModal = () => {
+    document.getElementById("quiz-cost-balance-value").textContent = stats.coins;
+    const short = document.getElementById("quiz-cost-short");
+    short.hidden = stats.coins >= 5;
+    short.textContent = `Dir fehlen noch ${Math.max(0, 5 - stats.coins)} Münzen.`;
+    confirmCost.disabled = stats.coins < 5;
+  };
+  const openDrawer = () => drawer.classList.add("open");
+  const closeModal = () => {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+  };
   document.getElementById("quiz-explain").addEventListener("click", () => {
-    const panel = document.getElementById("quiz-explain-panel");
-    panel.hidden = !panel.hidden;
-    panel.textContent = entry.definition || entry.example;
+    if (q.unlockedExplanations.has(entry.id)) {
+      drawer.classList.toggle("open");
+      return;
+    }
+    updateCostModal();
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+  });
+  document.getElementById("quiz-explain-close").addEventListener("click", () => drawer.classList.remove("open"));
+  document.getElementById("quiz-cost-cancel").addEventListener("click", closeModal);
+  modal.querySelector(".quiz-cost-backdrop").addEventListener("click", closeModal);
+  confirmCost.addEventListener("click", () => {
+    if (stats.coins < 5 || q.unlockedExplanations.has(entry.id)) return;
+    stats.coins -= 5;
+    q.unlockedExplanations.add(entry.id);
+    saveStats();
+    updateCoinDisplays();
+    document.querySelector("#quiz-explain span").textContent = "Erklärung";
+    closeModal();
+    openDrawer();
   });
 }
 
@@ -1107,6 +1216,10 @@ function initNav() {
     });
   });
   document.getElementById("back-btn").addEventListener("click", () => goBack());
+  document.getElementById("favorites-back").addEventListener("click", () => {
+    switchView("profile");
+    renderProfile();
+  });
   document.getElementById("search").addEventListener("input", (e) => {
     const active = document.querySelector(".view.active")?.id;
     if (active === "view-definitions") renderDefinitionsList(e.target.value);
@@ -1147,10 +1260,10 @@ function initNav() {
 
 async function init() {
   await loadData();
+  updateCoinDisplays();
   initNav();
   initSpine();
   positionSpine();
-  touchStreak();
   renderProfile();
   renderDictionary();
 
