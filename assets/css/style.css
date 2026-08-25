@@ -474,11 +474,11 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
 .profile-level-number {
   position: absolute;
   z-index: 4;
-  left: 7.2%;
-  top: 49%;
+  left: 8%;
+  top: 50%;
   transform: translate(-50%, -50%);
   color: #fff;
-  font: 800 16px var(--font-display);
+  font: 800 22px var(--font-display);
   text-shadow: 0 2px 0 #172d6b;
 }
 .profile-level-fill {
@@ -495,11 +495,13 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
 .profile-level-xp {
   position: absolute;
   z-index: 4;
-  right: 7%;
+  left: 17%;
+  right: 4%;
   top: 50%;
   transform: translateY(-50%);
+  text-align: center;
   color: #fff;
-  font: 800 11px var(--font-body);
+  font: 800 16px var(--font-body);
   text-shadow: 0 2px 0 #07152e;
 }
 
@@ -1008,7 +1010,12 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
   font-size: 15px;
   box-shadow: 0 6px 16px rgba(226,166,59,0.4);
 }
-.quiz-action-primary:disabled { opacity: 0.5; cursor: default; box-shadow: none; }
+.quiz-action-primary:disabled {
+  background: var(--saffron-wash);
+  color: #a67c2e;
+  cursor: default;
+  box-shadow: none;
+}
 .quiz-action-primary:not(:disabled):hover { background: #d0952f; }
 
 .quiz-result {
@@ -1047,12 +1054,13 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
   top: var(--header-h, 118px);
   right: 0;
   bottom: var(--bottomnav-h, 62px);
-  width: 18px;
+  width: 32px;
   z-index: 15;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-between;
   align-items: flex-end;
+  padding: 4px 0;
   touch-action: none;
 }
 .az-spine[hidden] { display: none; }
@@ -1060,29 +1068,31 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
   background: var(--paper-raised);
   border: 1px solid var(--border);
   border-right: none;
-  border-radius: 5px 0 0 5px;
-  width: 14px;
+  border-radius: 8px 0 0 8px;
+  width: 26px;
+  flex: 1 1 auto;
+  min-height: 0;
   margin: -1px 0 0;
   font-family: var(--font-body);
-  font-size: 8.5px;
+  font-size: 15px;
   font-weight: 700;
   line-height: 1.4;
   color: var(--firoze-deep);
-  padding: 1px 3px;
+  padding: 1px 5px;
   cursor: pointer;
   box-shadow: -1px 1px 3px rgba(43,36,32,0.10);
   transition: width 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 .az-letter.disabled { color: var(--ink-muted); background: var(--paper-raised); border-color: var(--border); opacity: 0.45; cursor: default; }
 .az-letter.current {
-  width: 20px;
+  width: 34px;
   background: var(--firoze-wash);
   border-color: var(--firoze);
   color: var(--firoze-deep);
   font-weight: 800;
 }
 .az-letter.touching {
-  width: 28px;
+  width: 46px;
   background: var(--firoze);
   border-color: var(--firoze-deep);
   color: #fff;

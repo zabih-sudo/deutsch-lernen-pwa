@@ -68,7 +68,7 @@ let stats = loadStats();
 
 function updateCoinDisplays() {
   document.querySelectorAll("[data-coin-value]").forEach((value) => {
-    value.textContent = stats.coins.toLocaleString("de-DE");
+    value.textContent = masteredCount().toLocaleString("de-DE");
   });
 }
 
@@ -497,7 +497,15 @@ function hideSpine() {
 function jumpToLetter(letter, smooth = true) {
   if (!spineContainer) return;
   const target = [...spineContainer.querySelectorAll(".letter-header")].find((h) => h.textContent === letter);
-  if (target) target.scrollIntoView({ block: "start", behavior: smooth ? "smooth" : "auto" });
+  if (!target) return;
+  // scrollIntoView({block:"start"}) richtet sich nach dem Scroll-Container, nicht
+  // nach dem fixen App-Header — der Letter-Header landet hinter dem Header, und
+  // der naechste Eintrag erscheint faelschlich als erster sichtbarer Treffer.
+  // Deshalb hier die Ziel-Position manuell um die Headerhoehe versetzen (gleicher
+  // Offset wie updateCurrentLetter() fuer die "aktive Linie" verwendet).
+  const headerH = document.querySelector(".app-header").getBoundingClientRect().height;
+  const targetTop = target.getBoundingClientRect().top + window.scrollY - headerH - 4;
+  window.scrollTo({ top: Math.max(0, targetTop), behavior: smooth ? "smooth" : "auto" });
 }
 
 // Setzt den aktiven Buchstaben in der A-Z-Leiste auf den, der gerade
@@ -628,10 +636,12 @@ function initSpine() {
   spine.addEventListener("click", (e) => {
     const btn = e.target.closest(".az-letter");
     if (btn && !btn.disabled) {
-      // Sofort aktiv markieren, bevor der Smooth-Scroll die alte
-      // Markierung zuruecklaesst (verhindert das G-statt-H-Problem).
+      // Der vorausgehende mousedown hat bereits ueber move()/jumpToLetter
+      // gescrollt (fuer Drag-Scrubbing gebraucht). Hier nur noch die
+      // Markierung nachziehen, sonst startet ein zweiter jumpToLetter()
+      // mitten in der laufenden Smooth-Scroll-Animation des ersten und
+      // die Zielposition wird verfaelscht.
       setCurrentLetter(btn.dataset.letter);
-      jumpToLetter(btn.dataset.letter);
     }
   });
 
@@ -750,8 +760,7 @@ function renderSynonyms(filterText = "") {
   if (!q) {
     const preview = state.entries
       .filter((entry) => Array.isArray(entry.synonyms) && entry.synonyms.length > 0)
-      .sort((a, b) => displayWord(a).localeCompare(displayWord(b), "de"))
-      .slice(0, 12);
+      .sort((a, b) => displayWord(a).localeCompare(displayWord(b), "de"));
     list.innerHTML = `
       <div class="synonym-preview-intro">
         <strong>Synonyme entdecken</strong>
@@ -1111,7 +1120,7 @@ function renderQuizQuestion() {
       </div>
     </div>
     <div class="quiz-actionbar">
-      <button id="quiz-explain" class="quiz-action-btn quiz-action-ghost" ${explanation ? "" : "disabled"}>${ICONS.lightbulb}<span>${explanationUnlocked ? "Erklärung" : "Erklärung · 5"}</span></button>
+      <button id="quiz-explain" class="quiz-action-btn quiz-action-ghost" ${explanation ? "" : "disabled"}>${ICONS.lightbulb}<span>Erklärung</span></button>
       <button id="quiz-next" class="quiz-action-btn quiz-action-primary" disabled><span>Weiter</span>${ICONS.arrowRight}</button>
       <button id="quiz-skip" class="quiz-action-btn quiz-action-ghost">${ICONS.skipForward}<span>Überspringen</span></button>
     </div>
@@ -1120,6 +1129,14 @@ function renderQuizQuestion() {
   const optionsEl = content.querySelector(".quiz-options");
   const nextBtn = document.getElementById("quiz-next");
   let answered = false;
+  let advanced = false;
+
+  function goNext() {
+    if (advanced) return;
+    advanced = true;
+    q.index++;
+    renderQuizQuestion();
+  }
 
   function showFeedback(isCorrect) {
     const fb = document.getElementById("quiz-feedback");
@@ -1145,18 +1162,15 @@ function renderQuizQuestion() {
       optionsEl.querySelectorAll(".quiz-option-row").forEach((b) => (b.disabled = true));
       showFeedback(isCorrect);
       nextBtn.disabled = false;
+      // Bei richtiger Antwort automatisch weiter — bei falscher Antwort bleibt es
+      // manuell, damit Zeit bleibt, die markierte richtige Antwort zu sehen.
+      if (isCorrect) setTimeout(goNext, 900);
     });
     optionsEl.appendChild(btn);
   });
 
-  nextBtn.addEventListener("click", () => {
-    q.index++;
-    renderQuizQuestion();
-  });
-  document.getElementById("quiz-skip").addEventListener("click", () => {
-    q.index++;
-    renderQuizQuestion();
-  });
+  nextBtn.addEventListener("click", goNext);
+  document.getElementById("quiz-skip").addEventListener("click", goNext);
   document.getElementById("quiz-close").addEventListener("click", () => {
     switchView("lessons");
     renderLessons();
