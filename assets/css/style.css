@@ -115,7 +115,7 @@ body {
 .stat-pill .stat-icon { font-size: 13px; }
 
 .search-row { display: flex; gap: 8px; margin-top: 12px; }
-#search, #synonym-search {
+#search {
   flex: 1;
   min-width: 0;
   padding: 11px 14px;
@@ -126,8 +126,8 @@ body {
   background: rgba(255,255,255,0.92);
   color: var(--ink);
 }
-#search::placeholder, #synonym-search::placeholder { color: var(--ink-muted); }
-#search:focus, #synonym-search:focus { outline: 3px solid var(--saffron); outline-offset: 1px; }
+#search::placeholder { color: var(--ink-muted); }
+#search:focus { outline: 3px solid var(--saffron); outline-offset: 1px; }
 
 .artikel-filter-wrap { position: relative; flex-shrink: 0; }
 .artikel-filter-btn {
@@ -593,32 +593,6 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
 .profile-row-value { margin-left: auto; font-family: var(--font-display); font-weight: 700; color: var(--ink); }
 .profile-row-chevron { color: var(--ink-muted); font-size: 22px; line-height: 1; }
 
-/* ---------- Synonym preview ---------- */
-.synonym-preview-intro {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin: 6px 2px 14px;
-  color: var(--ink-muted);
-}
-.synonym-preview-intro strong { color: var(--ink); font-family: var(--font-display); font-size: 19px; }
-.synonym-preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.synonym-preview-card {
-  min-width: 0;
-  padding: 14px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: var(--paper-raised);
-  color: var(--ink);
-  font-family: var(--font-body);
-  text-align: left;
-  cursor: pointer;
-}
-.synonym-preview-card:hover { border-color: var(--firoze); background: var(--firoze-wash); }
-.synonym-preview-card strong,
-.synonym-preview-card span { display: block; overflow: hidden; text-overflow: ellipsis; }
-.synonym-preview-card strong { font-family: var(--font-display); font-size: 16px; white-space: nowrap; }
-.synonym-preview-card span { margin-top: 5px; color: var(--ink-muted); font-size: 12px; line-height: 1.35; }
 
 #back-btn {
   display: block;
@@ -1054,7 +1028,7 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
   top: var(--header-h, 118px);
   right: 0;
   bottom: var(--bottomnav-h, 62px);
-  width: 32px;
+  width: 22px;
   z-index: 15;
   display: flex;
   flex-direction: column;
@@ -1069,30 +1043,30 @@ button.print-btn:hover { background: var(--saffron-wash); border-color: var(--sa
   border: 1px solid var(--border);
   border-right: none;
   border-radius: 8px 0 0 8px;
-  width: 26px;
+  width: 18px;
   flex: 1 1 auto;
   min-height: 0;
   margin: -1px 0 0;
   font-family: var(--font-body);
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 700;
   line-height: 1.4;
   color: var(--firoze-deep);
-  padding: 1px 5px;
+  padding: 1px 3px;
   cursor: pointer;
   box-shadow: -1px 1px 3px rgba(43,36,32,0.10);
   transition: width 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 .az-letter.disabled { color: var(--ink-muted); background: var(--paper-raised); border-color: var(--border); opacity: 0.45; cursor: default; }
 .az-letter.current {
-  width: 34px;
+  width: 26px;
   background: var(--firoze-wash);
   border-color: var(--firoze);
   color: var(--firoze-deep);
   font-weight: 800;
 }
 .az-letter.touching {
-  width: 46px;
+  width: 34px;
   background: var(--firoze);
   border-color: var(--firoze-deep);
   color: #fff;

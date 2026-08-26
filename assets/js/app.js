@@ -305,13 +305,18 @@ function switchView(name, restoreScroll = false) {
   document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
   const tabBtn = document.querySelector(`.tab-btn[data-view="${name}"]`);
   if (tabBtn) tabBtn.classList.add("active");
-  // Header-Suchzeile: Wörterbuch-Suche sichtbar nur bei dictionary/definitions.
+  // Header-Suchzeile: eine einzige Suchleiste fuer Woerterbuch/Definitionen/Synonyme,
+  // Placeholder + Wert wechseln je nach aktiver View.
   const dictRow = document.getElementById("search-row-dictionary");
-  if (dictRow) dictRow.style.display = (name === "dictionary" || name === "definitions") ? "" : "none";
-  // Synonym-Suche liegt physisch in der Synonyme-Sektion (nicht im Header) -> kann nie
-  // auf der Wörterbuch-Seite erscheinen.
+  const searchInput = document.getElementById("search");
+  const showSearch = name === "dictionary" || name === "definitions" || name === "synonyms";
+  if (dictRow) dictRow.style.display = showSearch ? "" : "none";
+  if (searchInput && showSearch) {
+    searchInput.placeholder = name === "synonyms" ? "Synonym suchen (Deutsch) …" : "Wort suchen (Deutsch oder Farsi) …";
+    searchInput.value = name === "synonyms" ? state.synonymFilter : state.searchFilter;
+  }
   document.getElementById("bottom-nav").style.display = name === "quiz" ? "none" : "";
-  if (name !== "dictionary" && name !== "favorites" && name !== "definitions") hideSpine();
+  if (name !== "dictionary" && name !== "favorites" && name !== "definitions" && name !== "synonyms") hideSpine();
   positionSpine();
 
   if (restoreScroll && state.scrollPositions[name] !== undefined) {
@@ -582,6 +587,22 @@ function initSpine() {
     if (touchingBtn) touchingBtn.classList.add("touching");
   };
 
+  // Sofort ausgefuehrt (kein rAF) fuer den ersten Touch/Klick: ein rAF-verzoegerter
+  // Sprung kann von stop()'s cancelAnimationFrame() gekillt werden, wenn mouseup vor
+  // dem naechsten Frame kommt (bei einem normalen schnellen Klick der Normalfall) -
+  // dann passiert scheinbar gar nichts.
+  const jumpNow = (x, y) => {
+    const btn = buttonFromPoint(x, y);
+    setTouching(btn);
+    if (!btn) return;
+    const letter = btn.dataset.letter;
+    showBubble(letter, y);
+    lastLetter = letter;
+    setCurrentLetter(letter);
+    jumpToLetter(letter);
+  };
+
+  // rAF-gedrosselt fuers fortlaufende Drag-Scrubbing (viele Events pro Sekunde).
   const move = (x, y) => {
     if (raf) return;
     raf = requestAnimationFrame(() => {
@@ -612,7 +633,7 @@ function initSpine() {
   spine.addEventListener("touchstart", (e) => {
     dragging = true;
     const t = e.touches[0];
-    move(t.clientX, t.clientY);
+    jumpNow(t.clientX, t.clientY);
   }, { passive: true });
   spine.addEventListener("touchmove", (e) => {
     if (!dragging) return;
@@ -623,7 +644,7 @@ function initSpine() {
 
   spine.addEventListener("mousedown", (e) => {
     dragging = true;
-    move(e.clientX, e.clientY);
+    jumpNow(e.clientX, e.clientY);
   });
   window.addEventListener("mousemove", (e) => {
     if (!dragging) return;
@@ -706,7 +727,7 @@ function openDetail(id) {
   state.returnView = active ? active.id.replace("view-", "") : "dictionary";
   if (state.returnView === "dictionary") state.searchFilter = document.getElementById("search").value;
   else if (state.returnView === "definitions") state.searchFilter = document.getElementById("search").value;
-  else if (state.returnView === "synonyms") state.synonymFilter = document.getElementById("synonym-search").value;
+  else if (state.returnView === "synonyms") state.synonymFilter = document.getElementById("search").value;
   const word = displayWord(entry);
   const forms = formLabel(entry)
     .map(([label, value]) => `<div><span class="label">${label}:</span> ${value}</div>`)
@@ -758,61 +779,49 @@ function renderSynonyms(filterText = "") {
   const list = document.getElementById("synonym-list");
   list.innerHTML = "";
 
-  if (!q) {
-    const preview = state.entries
-      .filter((entry) => Array.isArray(entry.synonyms) && entry.synonyms.length > 0)
-      .sort((a, b) => displayWord(a).localeCompare(displayWord(b), "de"));
-    list.innerHTML = `
-      <div class="synonym-preview-intro">
-        <strong>Synonyme entdecken</strong>
-        <span>Tippe auf ein Wort oder suche oben nach einem Begriff.</span>
-      </div>
-      <div class="synonym-preview-grid"></div>`;
-    const grid = list.querySelector(".synonym-preview-grid");
-    preview.forEach((entry) => {
-      const card = document.createElement("button");
-      card.type = "button";
-      card.className = "synonym-preview-card";
-      card.innerHTML = `<strong>${displayWord(entry)}</strong><span>${entry.synonyms.slice(0, 3).join(" · ")}</span>`;
-      card.addEventListener("click", () => openDetail(entry.id, "synonyms"));
-      grid.appendChild(card);
-    });
+  // Ohne Suchbegriff: alle Woerter mit hinterlegten Synonymen, A-Z sortiert.
+  // Mit Suchbegriff: strikt Woerterbuch-Treffer (Wort enthaelt die Eingabe).
+  const source = (q
+    ? state.entries.filter((e) => displayWord(e).toLowerCase().includes(q))
+    : state.entries.filter((e) => Array.isArray(e.synonyms) && e.synonyms.length > 0)
+  ).filter(matchesArtikelFilter);
+
+  if (q) sortExactFirst(source, q);
+  else source.sort((a, b) => displayWord(a).localeCompare(displayWord(b), "de"));
+
+  if (!source.length) {
+    list.innerHTML = q
+      ? '<p class="hint">Kein Wort im Wörterbuch gefunden, das auf „' + filterText.trim() + '” passt.</p>'
+      : '<p class="hint">Keine Synonyme hinterlegt.</p>';
+    hideSpine();
     return;
   }
 
-  // Strikt: nur Wörterbuch-Daten. Treffer = Wort beginnt mit der Eingabe.
-  const matches = state.entries.filter(e =>
-    displayWord(e).toLowerCase().includes(q)
-  );
-
-  if (matches.length === 0) {
-    list.innerHTML = '<p class="hint">Kein Wort im Wörterbuch gefunden, das auf „' + filterText.trim() + '” passt.</p>';
-    return;
-  }
-
-  matches.forEach(entry => {
-    const word = displayWord(entry);
-    const syns = entry.synonyms || [];
-    const header = document.createElement("div");
-    header.className = "letter-header";
-    header.textContent = word;
-    list.appendChild(header);
-
-    // Wort selbst
+  let lastLetter = null;
+  source.forEach((entry) => {
+    const letter = displayWord(entry)[0].toUpperCase();
+    if (letter !== lastLetter) {
+      const h = document.createElement("div");
+      h.className = "letter-header";
+      h.textContent = letter;
+      list.appendChild(h);
+      lastLetter = letter;
+    }
     list.appendChild(renderEntryRow(entry));
 
     // Echte Synonyme aus dem Wörterbuch-Datensatz (keine externen/KI-Daten)
+    const syns = entry.synonyms || [];
     if (syns.length > 0) {
       const note = document.createElement("p");
       note.className = "hint";
       note.style.marginTop = "2px";
       note.textContent = "Synonyme: " + syns.join(", ");
       list.appendChild(note);
-      syns.forEach(syn => {
-        const synEntries = state.entries.filter(e => displayWord(e).toLowerCase() === syn.toLowerCase());
-        synEntries.forEach(se => list.appendChild(renderEntryRow(se)));
+      syns.forEach((syn) => {
+        const synEntries = state.entries.filter((e) => displayWord(e).toLowerCase() === syn.toLowerCase());
+        synEntries.forEach((se) => list.appendChild(renderEntryRow(se)));
       });
-    } else {
+    } else if (q) {
       const note = document.createElement("p");
       note.className = "hint";
       note.style.marginTop = "2px";
@@ -820,6 +829,7 @@ function renderSynonyms(filterText = "") {
       list.appendChild(note);
     }
   });
+  renderSpine(list);
 }
 
 const ICONS = {
@@ -1227,7 +1237,7 @@ function initNav() {
       if (view === "lessons") renderLessons();
       if (view === "profile") renderProfile();
       if (view === "definitions") renderDefinitionsList(document.getElementById("search").value);
-      if (view === "synonyms") renderSynonyms(document.getElementById("synonym-search").value);
+      if (view === "synonyms") renderSynonyms(document.getElementById("search").value);
     });
   });
   document.getElementById("back-btn").addEventListener("click", () => goBack());
@@ -1238,11 +1248,10 @@ function initNav() {
   document.getElementById("search").addEventListener("input", (e) => {
     const active = document.querySelector(".view.active")?.id;
     if (active === "view-definitions") renderDefinitionsList(e.target.value);
-    else renderDictionary(e.target.value);
-  });
-  document.getElementById("synonym-search").addEventListener("input", (e) => {
-    state.synonymFilter = e.target.value;
-    renderSynonyms(e.target.value);
+    else if (active === "view-synonyms") {
+      state.synonymFilter = e.target.value;
+      renderSynonyms(e.target.value);
+    } else renderDictionary(e.target.value);
   });
 
   const iconFor = { dictionary: ICONS.bookOpen, lessons: ICONS.crosshair, favorites: ICONS.heart, profile: ICONS.user, definitions: ICONS.bookMarked, synonyms: ICONS.stack };
@@ -1265,6 +1274,7 @@ function initNav() {
       filterBtn.classList.toggle("active", !!artikelFilter);
       const active = document.querySelector(".view.active")?.id;
       if (active === "view-definitions") renderDefinitionsList(document.getElementById("search").value);
+      else if (active === "view-synonyms") renderSynonyms(document.getElementById("search").value);
       else renderDictionary(document.getElementById("search").value);
     });
   });
