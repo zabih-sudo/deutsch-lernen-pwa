@@ -14,7 +14,7 @@
       "beginnen",
       "starten"
     ],
-    "definition": "den Beginn machen, starten. „Er fing damit an, jeden Morgen eine halbe Stunde zu lesen.\""
+    "definition": "den Beginn machen, starten."
   },
   {
     "id": "antworten",
@@ -27,7 +27,7 @@
       "praeteritum": "antwortete",
       "partizip2": "geantwortet"
     },
-    "definition": "auf eine Frage reagieren. „Ich antworte gerne.“",
+    "definition": "auf eine Frage reagieren.",
     "synonyms": [
       "erwidern",
       "reagieren"
@@ -60,7 +60,7 @@
       "werken",
       "wullacken"
     ],
-    "definition": "eine Tätigkeit ausführen, um etwas zu schaffen oder Geld zu verdienen. „Sie arbeitet seit zehn Jahren in derselben Firma.\""
+    "definition": "eine Tätigkeit ausführen, um etwas zu schaffen oder Geld zu verdienen."
   },
   {
     "id": "backen",
@@ -76,7 +76,7 @@
     "synonyms": [
       "ankleben"
     ],
-    "definition": "Teig durch Hitze garen. „Man kann backen.“"
+    "definition": "Teig durch Hitze garen."
   },
   {
     "id": "baden",
@@ -89,7 +89,7 @@
       "praeteritum": "badete",
       "partizip2": "gebadet"
     },
-    "definition": "sich im Wasser waschen. „Ich bade gerne.“",
+    "definition": "sich im Wasser waschen.",
     "synonyms": [
       "sich waschen"
     ]
@@ -109,7 +109,7 @@
       "beenden",
       "entscheiden"
     ],
-    "definition": "einen Entschluss fassen. „Man kann beschließen.“"
+    "definition": "einen Entschluss fassen."
   },
   {
     "id": "bestehen",
@@ -126,7 +126,7 @@
       "existieren",
       "insistieren"
     ],
-    "definition": "erfolgreich abschließen; vorhanden sein. „Man kann bestehen.“"
+    "definition": "erfolgreich abschließen; vorhanden sein."
   },
   {
     "id": "betrachten",
@@ -172,7 +172,7 @@
       "urteilen",
       "werten"
     ],
-    "definition": "genau ansehen. „Man kann betrachten.“"
+    "definition": "genau ansehen."
   },
   {
     "id": "bewegen",
@@ -191,7 +191,7 @@
       "veranlassen",
       "vermögen"
     ],
-    "definition": "in Bewegung setzen. „Man kann bewegen.“"
+    "definition": "in Bewegung setzen."
   },
   {
     "id": "bleiben",
@@ -204,7 +204,7 @@
       "praeteritum": "blieb",
       "partizip2": "geblieben"
     },
-    "definition": "an einem Ort verharren. „Man kann bleiben.“",
+    "definition": "an einem Ort verharren.",
     "synonyms": [
       "verweilen",
       "wohnen"
@@ -221,7 +221,7 @@
       "praeteritum": "brachte",
       "partizip2": "gebracht"
     },
-    "definition": "zu jemandem tragen. „Ich bringe gerne.“",
+    "definition": "zu jemandem tragen.",
     "synonyms": [
       "holen",
       "tragen"
@@ -238,7 +238,7 @@
       "praeteritum": "dachte",
       "partizip2": "gedacht"
     },
-    "definition": "im Kopf überlegen. „Ich denke gerne.“",
+    "definition": "im Kopf überlegen.",
     "synonyms": [
       "nachdenken",
       "meinen"
@@ -258,7 +258,7 @@
     "synonyms": [
       "verabschieden"
     ],
-    "definition": "raten, etwas zu tun. „Man kann empfehlen.“"
+    "definition": "raten, etwas zu tun."
   },
   {
     "id": "enden",
@@ -271,7 +271,7 @@
       "praeteritum": "endete",
       "partizip2": "geendet"
     },
-    "definition": "zu einem Schluss kommen. „Ich ende gerne.“",
+    "definition": "zu einem Schluss kommen.",
     "synonyms": [
       "aufhören",
       "schließen"
@@ -288,7 +288,7 @@
       "praeteritum": "entschied",
       "partizip2": "entschieden"
     },
-    "definition": "eine Wahl treffen. „Ich entscheide gerne.“",
+    "definition": "eine Wahl treffen.",
     "synonyms": [
       "urteilen",
       "wählen"
@@ -305,7 +305,7 @@
       "praeteritum": "erklärte",
       "partizip2": "erklärt"
     },
-    "definition": "verständlich machen. „Man kann erklären.“",
+    "definition": "verständlich machen.",
     "synonyms": [
       "darlegen",
       "erläutern"
@@ -327,7 +327,7 @@
       "genehmigen",
       "gestatten"
     ],
-    "definition": "Gestattung geben. „Ich erlaube gerne.“"
+    "definition": "Gestattung geben."
   },
   {
     "id": "erscheinen",
@@ -340,7 +340,7 @@
       "praeteritum": "erschien",
       "partizip2": "erschienen"
     },
-    "definition": "sichtbar werden. „Man kann erscheinen.“",
+    "definition": "sichtbar werden.",
     "synonyms": [
       "auftauchen",
       "sichtbar werden"
@@ -362,7 +362,7 @@
       "genießen",
       "speisen"
     ],
-    "definition": "Nahrung zu sich nehmen, um sich zu ernähren. „Wir essen das Abendbrot meistens um sieben Uhr.\""
+    "definition": "Nahrung zu sich nehmen, um sich zu ernähren."
   },
   {
     "id": "fahren",
@@ -379,7 +379,7 @@
       "abfahren",
       "führen"
     ],
-    "definition": "sich fortbewegen (Fahrzeug). „Ich fahre gerne.“"
+    "definition": "sich fortbewegen (Fahrzeug)."
   },
   {
     "id": "fallen",
@@ -395,7 +395,7 @@
     "synonyms": [
       "im Feld bleiben"
     ],
-    "definition": "nach unten stürzen. „Man kann fallen.“"
+    "definition": "nach unten stürzen."
   },
   {
     "id": "finden",
@@ -408,7 +408,7 @@
       "praeteritum": "fand",
       "partizip2": "gefunden"
     },
-    "definition": "entdecken, vorfinden. „Man kann finden.“",
+    "definition": "entdecken, vorfinden.",
     "synonyms": [
       "entdecken",
       "auffinden"
@@ -425,7 +425,7 @@
       "praeteritum": "flog",
       "partizip2": "geflogen"
     },
-    "definition": "sich durch die Luft bewegen. „Man kann fliegen.“",
+    "definition": "sich durch die Luft bewegen.",
     "synonyms": [
       "fliegen"
     ]
@@ -441,7 +441,7 @@
       "praeteritum": "floh",
       "partizip2": "geflohen"
     },
-    "definition": "vor Gefahr weglaufen. „Ich fliehe gerne.“",
+    "definition": "vor Gefahr weglaufen.",
     "synonyms": [
       "flüchten",
       "entkommen"
@@ -458,7 +458,7 @@
       "praeteritum": "fragte",
       "partizip2": "gefragt"
     },
-    "definition": "etwas wissen wollen. „Ich frage gerne.“",
+    "definition": "etwas wissen wollen.",
     "synonyms": [
       "erkundigen",
       "nachfragen"
@@ -479,7 +479,7 @@
       "ergeben",
       "schenken"
     ],
-    "definition": "überreichen, gewähren. „Man kann geben.“"
+    "definition": "überreichen, gewähren."
   },
   {
     "id": "gehen",
@@ -498,7 +498,7 @@
       "fahren",
       "funktionieren"
     ],
-    "definition": "sich zu Fuß fortbewegen. „Man kann gehen.“"
+    "definition": "sich zu Fuß fortbewegen."
   },
   {
     "id": "gelten",
@@ -514,7 +514,7 @@
     "synonyms": [
       "gilden"
     ],
-    "definition": "als gültig angesehen werden. „Ich gelte gerne.“"
+    "definition": "als gültig angesehen werden."
   },
   {
     "id": "geniessen",
@@ -527,7 +527,7 @@
       "praeteritum": "genoss",
       "partizip2": "genossen"
     },
-    "definition": "mit Freude wahrnehmen. „Man kann genießen.“",
+    "definition": "mit Freude wahrnehmen.",
     "synonyms": [
       "schätzen",
       "kosten"
@@ -559,7 +559,7 @@
       "siegreich sein/bleiben",
       "überzeugen"
     ],
-    "definition": "einen Erfolg erringen. „Man kann gewinnen.“"
+    "definition": "einen Erfolg erringen."
   },
   {
     "id": "glauben",
@@ -575,7 +575,7 @@
     "synonyms": [
       "denken"
     ],
-    "definition": "für wahr halten. „Man kann glauben.“"
+    "definition": "für wahr halten."
   },
   {
     "id": "greifen",
@@ -593,7 +593,7 @@
       "fassen",
       "schnappen"
     ],
-    "definition": "mit der Hand fassen. „Man kann greifen.“"
+    "definition": "mit der Hand fassen."
   },
   {
     "id": "haben",
@@ -606,7 +606,7 @@
       "praeteritum": "hatte",
       "partizip2": "gehabt"
     },
-    "definition": "besitzen, verfügen über. „Man kann haben.“",
+    "definition": "besitzen, verfügen über.",
     "synonyms": [
       "besitzen",
       "verfügen"
@@ -623,7 +623,7 @@
       "praeteritum": "hielt",
       "partizip2": "gehalten"
     },
-    "definition": "festhalten, aufrecht erhalten. „Man kann halten.“",
+    "definition": "festhalten, aufrecht erhalten.",
     "synonyms": [
       "festhalten",
       "aufrechterhalten"
@@ -645,7 +645,7 @@
       "baumeln",
       "henken"
     ],
-    "definition": "an etwas befestigt sein. „Ich hänge gerne.“"
+    "definition": "an etwas befestigt sein."
   },
   {
     "id": "heben",
@@ -658,7 +658,7 @@
       "praeteritum": "hob",
       "partizip2": "gehoben"
     },
-    "definition": "nach oben bewegen. „Ich hebe gerne.“",
+    "definition": "nach oben bewegen.",
     "synonyms": [
       "anheben",
       "aufheben"
@@ -684,7 +684,7 @@
       "nennen",
       "sagen"
     ],
-    "definition": "benannt werden. „Man kann heißen.“"
+    "definition": "benannt werden."
   },
   {
     "id": "helfen",
@@ -697,7 +697,7 @@
       "praeteritum": "half",
       "partizip2": "geholfen"
     },
-    "definition": "Unterstützung leisten. „Man kann helfen.“",
+    "definition": "Unterstützung leisten.",
     "synonyms": [
       "beistehen",
       "unterstützen"
@@ -714,7 +714,7 @@
       "praeteritum": "hinterließ",
       "partizip2": "hinterlassen"
     },
-    "definition": "zurücklassen. „Ich hinterlasse gerne.“",
+    "definition": "zurücklassen.",
     "synonyms": [
       "zurücklassen",
       "hinterlegen"
@@ -731,7 +731,7 @@
       "praeteritum": "hoffte",
       "partizip2": "gehofft"
     },
-    "definition": "auf etwas Positives warten. „Man kann hoffen.“",
+    "definition": "auf etwas Positives warten.",
     "synonyms": [
       "erwarten",
       "wünschen"
@@ -748,7 +748,7 @@
       "praeteritum": "kannte",
       "partizip2": "gekannt"
     },
-    "definition": "wissen, was etwas ist. „Man kann kennen.“",
+    "definition": "wissen, was etwas ist.",
     "synonyms": [
       "wissen",
       "vertraut sein"
@@ -765,7 +765,7 @@
       "praeteritum": "kam",
       "partizip2": "gekommen"
     },
-    "definition": "sich nähern. „Ich komme gerne.“",
+    "definition": "sich nähern.",
     "synonyms": [
       "heran",
       "nahen"
@@ -786,7 +786,7 @@
       "dafürkönnen",
       "dürfen"
     ],
-    "definition": "imstande sein. „Man kann können.“"
+    "definition": "imstande sein."
   },
   {
     "id": "kriegen",
@@ -804,7 +804,7 @@
       "bekriegen",
       "erhalten"
     ],
-    "definition": "(umg.) bekommen. „Ich kriege gerne.“"
+    "definition": "(umg.) bekommen."
   },
   {
     "id": "lachen",
@@ -817,7 +817,7 @@
       "praeteritum": "lachte",
       "partizip2": "gelacht"
     },
-    "definition": "Freude durch Atemgeräusche zeigen. „Ich lache gerne.“",
+    "definition": "Freude durch Atemgeräusche zeigen.",
     "synonyms": [
       "grinsen",
       "kichern"
@@ -858,7 +858,7 @@
       "vollpacken",
       "übertragen"
     ],
-    "definition": "Waren aufnehmen; einladen. „Ich lade gerne.“"
+    "definition": "Waren aufnehmen; einladen."
   },
   {
     "id": "lassen",
@@ -871,7 +871,7 @@
       "praeteritum": "ließ",
       "partizip2": "gelassen"
     },
-    "definition": "zulassen, tun machen. „Man kann lassen.“",
+    "definition": "zulassen, tun machen.",
     "synonyms": [
       "zulassen",
       "gewähren"
@@ -888,7 +888,7 @@
       "praeteritum": "lief",
       "partizip2": "gelaufen"
     },
-    "definition": "sich schnell fortbewegen. „Ich laufe gerne.“",
+    "definition": "sich schnell fortbewegen.",
     "synonyms": [
       "rennen",
       "eilen"
@@ -905,7 +905,7 @@
       "praeteritum": "litt",
       "partizip2": "gelitten"
     },
-    "definition": "Schmerz ertragen. „Ich leide gerne.“",
+    "definition": "Schmerz ertragen.",
     "synonyms": [
       "schmerzen",
       "erdulden"
@@ -927,7 +927,7 @@
       "borgen",
       "verleihen"
     ],
-    "definition": "vorübergehend überlassen. „Man kann leihen.“"
+    "definition": "vorübergehend überlassen."
   },
   {
     "id": "lesen",
@@ -940,7 +940,7 @@
       "praeteritum": "las",
       "partizip2": "gelesen"
     },
-    "definition": "Schrift entziffern. „Ich lese gerne.“",
+    "definition": "Schrift entziffern.",
     "synonyms": [
       "studieren",
       "durchlesen"
@@ -957,7 +957,7 @@
       "praeteritum": "lag",
       "partizip2": "gelegen"
     },
-    "definition": "flach ruhen. „Ich liege gerne.“",
+    "definition": "flach ruhen.",
     "synonyms": [
       "ruhen",
       "liegen"
@@ -974,7 +974,7 @@
       "praeteritum": "log",
       "partizip2": "gelogen"
     },
-    "definition": "unwahre Aussagen machen. „Man kann lügen.“",
+    "definition": "unwahre Aussagen machen.",
     "synonyms": [
       "fabeln",
       "unwahr sein"
@@ -991,7 +991,7 @@
       "praeteritum": "mahlte",
       "partizip2": "gemahlen"
     },
-    "definition": "körnig zerkleinern. „Man kann mahlen.“",
+    "definition": "körnig zerkleinern.",
     "synonyms": [
       "zerkleinern",
       "mahlen"
@@ -1015,7 +1015,7 @@
       "heißen",
       "sagen"
     ],
-    "definition": "der Ansicht sein. „Ich meine gerne.“"
+    "definition": "der Ansicht sein."
   },
   {
     "id": "moegen",
@@ -1031,7 +1031,7 @@
     "synonyms": [
       "vermögen"
     ],
-    "definition": "gerne haben. „Ich mag gerne.“"
+    "definition": "gerne haben."
   },
   {
     "id": "muessen",
@@ -1044,7 +1044,7 @@
       "praeteritum": "musste",
       "partizip2": "gemusst"
     },
-    "definition": "gezwungen sein. „Man kann müssen.“",
+    "definition": "gezwungen sein.",
     "synonyms": [
       "gezwungen sein",
       "sollen"
@@ -1061,7 +1061,7 @@
       "praeteritum": "nahm",
       "partizip2": "genommen"
     },
-    "definition": "in die Hand nehmen. „Ich nehme gerne.“",
+    "definition": "in die Hand nehmen.",
     "synonyms": [
       "greifen",
       "entnehmen"
@@ -1078,7 +1078,7 @@
       "praeteritum": "nannte",
       "partizip2": "genannt"
     },
-    "definition": "benennen. „Man kann nennen.“",
+    "definition": "benennen.",
     "synonyms": [
       "bezeichnen",
       "nenenn"
@@ -1095,7 +1095,7 @@
       "praeteritum": "riet",
       "partizip2": "geraten"
     },
-    "definition": "einen Rat geben; erraten. „Man kann raten.“",
+    "definition": "einen Rat geben; erraten.",
     "synonyms": [
       "empfehlen",
       "schätzen"
@@ -1112,7 +1112,7 @@
       "praeteritum": "rieb",
       "partizip2": "gerieben"
     },
-    "definition": "fest aufeinander bewegen. „Man kann reiben.“",
+    "definition": "fest aufeinander bewegen.",
     "synonyms": [
       "scheuern",
       "reiben"
@@ -1129,7 +1129,7 @@
       "praeteritum": "riss",
       "partizip2": "gerissen"
     },
-    "definition": "mit Kraft trennen. „Man kann reißen.“",
+    "definition": "mit Kraft trennen.",
     "synonyms": [
       "zerren",
       "trennen"
@@ -1146,7 +1146,7 @@
       "praeteritum": "ritt",
       "partizip2": "geritten"
     },
-    "definition": "auf einem Tier sitzen. „Ich reite gerne.“",
+    "definition": "auf einem Tier sitzen.",
     "synonyms": [
       "reiten"
     ]
@@ -1168,7 +1168,7 @@
       "schreien",
       "warten"
     ],
-    "definition": "laut rufen. „Man kann rufen.“"
+    "definition": "laut rufen."
   },
   {
     "id": "sagen",
@@ -1181,7 +1181,7 @@
       "praeteritum": "sagte",
       "partizip2": "gesagt"
     },
-    "definition": "Worte äußern. „Ich sage gerne.“",
+    "definition": "Worte äußern.",
     "synonyms": [
       "sprechen",
       "äußern"
@@ -1198,7 +1198,7 @@
       "praeteritum": "schien",
       "partizip2": "geschienen"
     },
-    "definition": "Licht aussenden. „Man kann scheinen.“",
+    "definition": "Licht aussenden.",
     "synonyms": [
       "leuchten",
       "strahlen"
@@ -1218,7 +1218,7 @@
     "synonyms": [
       "pennen"
     ],
-    "definition": "im Ruhezustand sein. „Ich schlafe gerne.“"
+    "definition": "im Ruhezustand sein."
   },
   {
     "id": "schlagen",
@@ -1231,7 +1231,7 @@
       "praeteritum": "schlug",
       "partizip2": "geschlagen"
     },
-    "definition": "mit Wucht treffen. „Man kann schlagen.“",
+    "definition": "mit Wucht treffen.",
     "synonyms": [
       "hauen",
       "klopfen"
@@ -1251,7 +1251,7 @@
     "synonyms": [
       "einschmeißen"
     ],
-    "definition": "(umg.) werfen. „Ich schmeiße gerne.“"
+    "definition": "(umg.) werfen."
   },
   {
     "id": "schneiden",
@@ -1264,7 +1264,7 @@
       "praeteritum": "schnitt",
       "partizip2": "geschnitten"
     },
-    "definition": "mit scharfem Werkzeug trennen. „Man kann schneiden.“",
+    "definition": "mit scharfem Werkzeug trennen.",
     "synonyms": [
       "trennen",
       "scheiden"
@@ -1281,7 +1281,7 @@
       "praeteritum": "schrieb",
       "partizip2": "geschrieben"
     },
-    "definition": "Schriftzeichen erzeugen. „Man kann schreiben.“",
+    "definition": "Schriftzeichen erzeugen.",
     "synonyms": [
       "verfassen",
       "notieren"
@@ -1298,7 +1298,7 @@
       "praeteritum": "schwieg",
       "partizip2": "geschwiegen"
     },
-    "definition": "kein Wort sagen. „Man kann schweigen.“",
+    "definition": "kein Wort sagen.",
     "synonyms": [
       "still sein",
       "verstummen"
@@ -1315,7 +1315,7 @@
       "praeteritum": "schwamm",
       "partizip2": "geschwommen"
     },
-    "definition": "sich im Wasser bewegen. „Ich schwimme gerne.“",
+    "definition": "sich im Wasser bewegen.",
     "synonyms": [
       "baden",
       "plantschen"
@@ -1337,7 +1337,7 @@
       "kucken",
       "schauen"
     ],
-    "definition": "mit den Augen wahrnehmen. „Ich sehe gerne.“"
+    "definition": "mit den Augen wahrnehmen."
   },
   {
     "id": "singen",
@@ -1350,7 +1350,7 @@
       "praeteritum": "sang",
       "partizip2": "gesungen"
     },
-    "definition": "Töne mit der Stimme formen. „Ich singe gerne.“",
+    "definition": "Töne mit der Stimme formen.",
     "synonyms": [
       "psalmodieren",
       "trällern"
@@ -1367,7 +1367,7 @@
       "praeteritum": "saß",
       "partizip2": "gesessen"
     },
-    "definition": "auf einer Fläche ruhen. „Ich sitze gerne.“",
+    "definition": "auf einer Fläche ruhen.",
     "synonyms": [
       "hocken",
       "plaatzen"
@@ -1384,7 +1384,7 @@
       "praeteritum": "sollte",
       "partizip2": "gesollt"
     },
-    "definition": "eine Pflicht haben. „Ich soll gerne.“",
+    "definition": "eine Pflicht haben.",
     "synonyms": [
       "müssen",
       "pflichtig sein"
@@ -1404,7 +1404,7 @@
     "synonyms": [
       "reden"
     ],
-    "definition": "sich mündlich äußern. „Man kann sprechen.“"
+    "definition": "sich mündlich äußern."
   },
   {
     "id": "springen",
@@ -1421,7 +1421,7 @@
       "eilen",
       "laufen"
     ],
-    "definition": "mit Schwung hüpfen. „Ich springe gerne.“"
+    "definition": "mit Schwung hüpfen."
   },
   {
     "id": "stecken",
@@ -1438,7 +1438,7 @@
       "mitteilen",
       "zustecken"
     ],
-    "definition": "innen befinden. „Man kann stecken.“"
+    "definition": "innen befinden."
   },
   {
     "id": "stehen",
@@ -1454,7 +1454,7 @@
     "synonyms": [
       "sich stellen"
     ],
-    "definition": "aufrecht ruhen. „Man kann stehen.“"
+    "definition": "aufrecht ruhen."
   },
   {
     "id": "stehlen",
@@ -1479,7 +1479,7 @@
       "rauben",
       "stibitzen"
     ],
-    "definition": "heimlich wegnehmen. „Ich stehle gerne.“"
+    "definition": "heimlich wegnehmen."
   },
   {
     "id": "steigen",
@@ -1492,7 +1492,7 @@
       "praeteritum": "stieg",
       "partizip2": "gestiegen"
     },
-    "definition": "nach oben gehen. „Ich steige gerne.“",
+    "definition": "nach oben gehen.",
     "synonyms": [
       "aufsteigen",
       "klettern"
@@ -1535,7 +1535,7 @@
       "versterben",
       "vor den Schöpfer treten"
     ],
-    "definition": "das Leben verlieren. „Man kann sterben.“"
+    "definition": "das Leben verlieren."
   },
   {
     "id": "stinken",
@@ -1548,7 +1548,7 @@
       "praeteritum": "stank",
       "partizip2": "gestunken"
     },
-    "definition": "schlecht riechen. „Ich stinke gerne.“",
+    "definition": "schlecht riechen.",
     "synonyms": [
       "muffen",
       "übel riechen"
@@ -1565,7 +1565,7 @@
       "praeteritum": "stieß",
       "partizip2": "gestoßen"
     },
-    "definition": "mit Kraft vorwärts drücken. „Ich stoße gerne.“",
+    "definition": "mit Kraft vorwärts drücken.",
     "synonyms": [
       "drängen",
       "remplen"
@@ -1582,7 +1582,7 @@
       "praeteritum": "stritt",
       "partizip2": "gestritten"
     },
-    "definition": "sich zanken. „Man kann streiten.“",
+    "definition": "sich zanken.",
     "synonyms": [
       "zanken",
       "hadern"
@@ -1599,7 +1599,7 @@
       "praeteritum": "trug",
       "partizip2": "getragen"
     },
-    "definition": "lastend befördern. „Ich trage gerne.“",
+    "definition": "lastend befördern.",
     "synonyms": [
       "befördern",
       "tragen"
@@ -1616,7 +1616,7 @@
       "praeteritum": "traf",
       "partizip2": "getroffen"
     },
-    "definition": "auf jemanden treffen. „Ich treffe gerne.“",
+    "definition": "auf jemanden treffen.",
     "synonyms": [
       "begegnen",
       "antreffen"
@@ -1636,7 +1636,7 @@
     "synonyms": [
       "see Thesaurus:betrinken"
     ],
-    "definition": "Flüssigkeit schlucken. „Ich trinke gerne.“"
+    "definition": "Flüssigkeit schlucken."
   },
   {
     "id": "tun",
@@ -1663,7 +1663,7 @@
       "vorgeben",
       "vortäuschen"
     ],
-    "definition": "eine Handlung ausführen. „Man kann tun.“"
+    "definition": "eine Handlung ausführen."
   },
   {
     "id": "ueberfallen",
@@ -1676,7 +1676,7 @@
       "praeteritum": "überfiel",
       "partizip2": "überfallen"
     },
-    "definition": "überraschend angreifen. „Ich überfalle gerne.“",
+    "definition": "überraschend angreifen.",
     "synonyms": [
       "überraschen",
       "angreifen"
@@ -1693,7 +1693,7 @@
       "praeteritum": "verbot",
       "partizip2": "verboten"
     },
-    "definition": "untersagen. „Man kann verbieten.“",
+    "definition": "untersagen.",
     "synonyms": [
       "untersagen",
       "verbieten"
@@ -1713,7 +1713,7 @@
     "synonyms": [
       "komparieren"
     ],
-    "definition": "gegenüberstellen. „Ich vergleiche gerne.“"
+    "definition": "gegenüberstellen."
   },
   {
     "id": "verlassen",
@@ -1729,7 +1729,7 @@
     "synonyms": [
       "schließen"
     ],
-    "definition": "weggehen von. „Man kann verlassen.“"
+    "definition": "weggehen von."
   },
   {
     "id": "verlieren",
@@ -1742,7 +1742,7 @@
       "praeteritum": "verlor",
       "partizip2": "verloren"
     },
-    "definition": "nicht behalten. „Man kann verlieren.“",
+    "definition": "nicht behalten.",
     "synonyms": [
       "einbüßen",
       "verlieren"
@@ -1753,7 +1753,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "اجتناب کردن",
-    "definition": "Man handelt so, dass etwas Schlechtes gar nicht erst passiert. „Man kann vermeiden.“",
+    "definition": "Man handelt so, dass etwas Schlechtes gar nicht erst passiert.",
     "example": "Er vermied den großen Konflikt mit seinem Kollegen, weil er den Frieden wollte.",
     "verb": {
       "infinitiv": "vermeiden",
@@ -1777,7 +1777,7 @@
       "schwören",
       "verheißen"
     ],
-    "definition": "zusagen. „Ich verspreche gerne.“"
+    "definition": "zusagen."
   },
   {
     "id": "verstehen",
@@ -1806,7 +1806,7 @@
       "realisieren",
       "schnallen"
     ],
-    "definition": "begreifen. „Ich verstehe gerne.“"
+    "definition": "begreifen."
   },
   {
     "id": "wachsen",
@@ -1819,7 +1819,7 @@
       "praeteritum": "wuchs",
       "partizip2": "gewachsen"
     },
-    "definition": "größer werden. „Man kann wachsen.“",
+    "definition": "größer werden.",
     "synonyms": [
       "wachsen",
       "größer werden"
@@ -1836,7 +1836,7 @@
       "praeteritum": "wusch",
       "partizip2": "gewaschen"
     },
-    "definition": "reinigen mit Wasser. „Man kann waschen.“",
+    "definition": "reinigen mit Wasser.",
     "synonyms": [
       "reinigen",
       "waschen"
@@ -1857,7 +1857,7 @@
       "funktionieren",
       "klappen"
     ],
-    "definition": "sich verändern zu. „Ich werde gerne.“"
+    "definition": "sich verändern zu."
   },
   {
     "id": "wissen",
@@ -1870,7 +1870,7 @@
       "praeteritum": "wusste",
       "partizip2": "gewusst"
     },
-    "definition": "im Kopf bewahren. „Man kann wissen.“",
+    "definition": "im Kopf bewahren.",
     "synonyms": [
       "kennen",
       "im Kopf haben"
@@ -1887,7 +1887,7 @@
       "praeteritum": "wollte",
       "partizip2": "gewollt"
     },
-    "definition": "den Wunsch haben. „Ich will gerne.“",
+    "definition": "den Wunsch haben.",
     "synonyms": [
       "begehren",
       "wünschen"
@@ -1904,7 +1904,7 @@
       "praeteritum": "zeichnete",
       "partizip2": "gezeichnet"
     },
-    "definition": "Linien auf Papier machen. „Man kann zeichnen.“",
+    "definition": "Linien auf Papier machen.",
     "synonyms": [
       "malen",
       "skizzieren"
@@ -1929,7 +1929,7 @@
       "vormachen",
       "weisen"
     ],
-    "definition": "sichtbar machen. „Man kann zeigen.“"
+    "definition": "sichtbar machen."
   },
   {
     "id": "ziehen",
@@ -1942,7 +1942,7 @@
       "praeteritum": "zog",
       "partizip2": "gezogen"
     },
-    "definition": "bewegend fortbewegen. „Man kann ziehen.“",
+    "definition": "bewegend fortbewegen.",
     "synonyms": [
       "zerren",
       "bewegen"
@@ -1959,7 +1959,7 @@
       "praeteritum": "zitterte",
       "partizip2": "gezittert"
     },
-    "definition": "unwillkürlich beben. „Man kann zittern.“",
+    "definition": "unwillkürlich beben.",
     "synonyms": [
       "beben",
       "zagen"
@@ -1976,7 +1976,7 @@
       "praeteritum": "zwang",
       "partizip2": "gezwungen"
     },
-    "definition": "nötigen. „Man kann zwingen.“",
+    "definition": "nötigen.",
     "synonyms": [
       "nötigen",
       "zwingen"
@@ -1993,7 +1993,7 @@
       "praeteritum": "dankte ab",
       "partizip2": "abgedankt"
     },
-    "definition": "von Amt zurücktreten. „Ich abdanke gerne.“"
+    "definition": "von Amt zurücktreten."
   },
   {
     "id": "abdecken",
@@ -2010,7 +2010,7 @@
       "bedecken",
       "zudecken"
     ],
-    "definition": "die Decke entfernen. „Man kann abdecken.“"
+    "definition": "die Decke entfernen."
   },
   {
     "id": "abfahren",
@@ -2027,7 +2027,7 @@
       "abreisen",
       "auf etw. stehen"
     ],
-    "definition": "losfahren. „Man kann abfahren.“"
+    "definition": "losfahren."
   },
   {
     "id": "abholen",
@@ -2040,7 +2040,7 @@
       "praeteritum": "holte ab",
       "partizip2": "abgeholt"
     },
-    "definition": "jemanden abholen. „Man kann abholen.“"
+    "definition": "jemanden abholen."
   },
   {
     "id": "ablaufen",
@@ -2053,7 +2053,7 @@
       "praeteritum": "lief ab",
       "partizip2": "abgelaufen"
     },
-    "definition": "zu Ende laufen. „Ich ablaufe gerne.“"
+    "definition": "zu Ende laufen."
   },
   {
     "id": "abschliessen",
@@ -2066,14 +2066,14 @@
       "praeteritum": "schloss ab",
       "partizip2": "abgeschlossen"
     },
-    "definition": "abgeschlossen beenden. „Ich abschließe gerne.“"
+    "definition": "abgeschlossen beenden."
   },
   {
     "id": "abstimmen",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "رای دادن / هماهنگ کردن",
-    "definition": "Mehrere Personen stimmen ab. So treffen sie gemeinsam eine Entscheidung. „Ich abstimme gerne.“",
+    "definition": "Mehrere Personen stimmen ab. So treffen sie gemeinsam eine Entscheidung.",
     "example": "Das gesamte Parlament stimmte über den neuen Gesetzentwurf in der Sitzung ab.",
     "verb": {
       "infinitiv": "abstimmen",
@@ -2092,7 +2092,7 @@
       "praeteritum": "bot an",
       "partizip2": "angeboten"
     },
-    "definition": "etwas anbieten. „Ich anbiete gerne.“"
+    "definition": "etwas anbieten."
   },
   {
     "id": "anerkennen",
@@ -2105,7 +2105,7 @@
       "praeteritum": "erkannte an",
       "partizip2": "anerkannt"
     },
-    "definition": "anerkennend akzeptieren. „Man kann anerkennen.“"
+    "definition": "anerkennend akzeptieren."
   },
   {
     "id": "anhoeren",
@@ -2121,7 +2121,7 @@
     "synonyms": [
       "klingen"
     ],
-    "definition": "zuhören. „Man kann anhören.“"
+    "definition": "zuhören."
   },
   {
     "id": "ankommen",
@@ -2138,7 +2138,7 @@
       "abhängen",
       "eintreffen"
     ],
-    "definition": "eintreffen. „Man kann ankommen.“"
+    "definition": "eintreffen."
   },
   {
     "id": "anmachen",
@@ -2162,7 +2162,7 @@
       "einschalten",
       "entzünden"
     ],
-    "definition": "(umg.) anzünden, anschalten. „Ich anmache gerne.“"
+    "definition": "(umg.) anzünden, anschalten."
   },
   {
     "id": "anmelden",
@@ -2178,7 +2178,7 @@
     "synonyms": [
       "einloggen"
     ],
-    "definition": "sich registrieren. „Man kann anmelden.“"
+    "definition": "sich registrieren."
   },
   {
     "id": "anrufen",
@@ -2194,7 +2194,7 @@
     "synonyms": [
       "antelefonieren"
     ],
-    "definition": "telefonieren. „Man kann anrufen.“"
+    "definition": "telefonieren."
   },
   {
     "id": "anschauen",
@@ -2207,7 +2207,7 @@
       "praeteritum": "schaute an",
       "partizip2": "angeschaut"
     },
-    "definition": "ansehen. „Ich anschaue gerne.“"
+    "definition": "ansehen."
   },
   {
     "id": "ansehen",
@@ -2220,7 +2220,7 @@
       "praeteritum": "sah an",
       "partizip2": "angesehen"
     },
-    "definition": "betrachten. „Man kann ansehen.“"
+    "definition": "betrachten."
   },
   {
     "id": "ansteigen",
@@ -2233,7 +2233,7 @@
       "praeteritum": "stieg an",
       "partizip2": "angestiegen"
     },
-    "definition": "höher werden. „Ich ansteige gerne.“"
+    "definition": "höher werden."
   },
   {
     "id": "anwenden",
@@ -2246,7 +2246,7 @@
       "praeteritum": "wandte an",
       "partizip2": "angewendet"
     },
-    "definition": "gebrauchen. „Ich anwende gerne.“"
+    "definition": "gebrauchen."
   },
   {
     "id": "anziehen",
@@ -2263,7 +2263,7 @@
       "anlegen",
       "annehmen"
     ],
-    "definition": "Kleidung anlegen. „Man kann anziehen.“"
+    "definition": "Kleidung anlegen."
   },
   {
     "id": "aufbauen",
@@ -2276,7 +2276,7 @@
       "praeteritum": "baute auf",
       "partizip2": "aufgebaut"
     },
-    "definition": "errichten. „Ich aufbaue gerne.“"
+    "definition": "errichten."
   },
   {
     "id": "aufbleiben",
@@ -2289,7 +2289,7 @@
       "praeteritum": "blieb auf",
       "partizip2": "aufgeblieben"
     },
-    "definition": "wach bleiben. „Ich aufbleibe gerne.“"
+    "definition": "wach bleiben."
   },
   {
     "id": "aufdecken",
@@ -2302,7 +2302,7 @@
       "praeteritum": "deckte auf",
       "partizip2": "aufgedeckt"
     },
-    "definition": "freilegen. „Ich aufdecke gerne.“"
+    "definition": "freilegen."
   },
   {
     "id": "aufgeben",
@@ -2322,7 +2322,7 @@
       "senden",
       "verschicken"
     ],
-    "definition": "hinlegen; aufhören. „Ich aufgebe gerne.“"
+    "definition": "hinlegen; aufhören."
   },
   {
     "id": "aufhoeren",
@@ -2341,7 +2341,7 @@
       "hinhören",
       "zuhören"
     ],
-    "definition": "enden. „Ich aufhöre gerne.“"
+    "definition": "enden."
   },
   {
     "id": "aufladen",
@@ -2360,7 +2360,7 @@
       "beladen",
       "laden"
     ],
-    "definition": "laden auf. „Man kann aufladen.“"
+    "definition": "laden auf."
   },
   {
     "id": "aufloesen",
@@ -2373,7 +2373,7 @@
       "praeteritum": "löste auf",
       "partizip2": "aufgelöst"
     },
-    "definition": "auftrennen. „Man kann auflösen.“"
+    "definition": "auftrennen."
   },
   {
     "id": "aufraeumen",
@@ -2386,7 +2386,7 @@
       "praeteritum": "räumte auf",
       "partizip2": "aufgeräumt"
     },
-    "definition": "Ordnung schaffen. „Ich aufräume gerne.“"
+    "definition": "Ordnung schaffen."
   },
   {
     "id": "aufstehen",
@@ -2404,7 +2404,7 @@
       "sich aufrichten",
       "sich erheben"
     ],
-    "definition": "sich erheben. „Man kann aufstehen.“"
+    "definition": "sich erheben."
   },
   {
     "id": "auftauchen",
@@ -2417,7 +2417,7 @@
       "praeteritum": "tauchte auf",
       "partizip2": "aufgetaucht"
     },
-    "definition": "erscheinen. „Ich auftauche gerne.“"
+    "definition": "erscheinen."
   },
   {
     "id": "aufwachen",
@@ -2434,7 +2434,7 @@
       "erwachen",
       "wach werden"
     ],
-    "definition": "wach werden. „Man kann aufwachen.“"
+    "definition": "wach werden."
   },
   {
     "id": "ausarbeiten",
@@ -2447,7 +2447,7 @@
       "praeteritum": "arbeitete aus",
       "partizip2": "ausgearbeitet"
     },
-    "definition": "gestalten. „Ich ausarbeite gerne.“"
+    "definition": "gestalten."
   },
   {
     "id": "ausgeben",
@@ -2460,7 +2460,7 @@
       "praeteritum": "gab aus",
       "partizip2": "ausgegeben"
     },
-    "definition": "auszahlen; ausgeben. „Ich ausgebe gerne.“"
+    "definition": "auszahlen; ausgeben."
   },
   {
     "id": "auskommen",
@@ -2480,7 +2480,7 @@
       "glücken",
       "klappen"
     ],
-    "definition": "zurechtkommen. „Ich auskomme gerne.“"
+    "definition": "zurechtkommen."
   },
   {
     "id": "ausloesen",
@@ -2493,7 +2493,7 @@
       "praeteritum": "löste aus",
       "partizip2": "ausgelöst"
     },
-    "definition": "verursachen. „Man kann auslösen.“"
+    "definition": "verursachen."
   },
   {
     "id": "ausreichen",
@@ -2506,7 +2506,7 @@
       "praeteritum": "reichte aus",
       "partizip2": "ausgereicht"
     },
-    "definition": "genügen. „Man kann ausreichen.“"
+    "definition": "genügen."
   },
   {
     "id": "ausscheiden",
@@ -2519,7 +2519,7 @@
       "praeteritum": "schied aus",
       "partizip2": "ausgeschieden"
     },
-    "definition": "aussortieren. „Ich ausscheide gerne.“"
+    "definition": "aussortieren."
   },
   {
     "id": "aussehen",
@@ -2535,7 +2535,7 @@
     "synonyms": [
       "ausschauen"
     ],
-    "definition": "wirken. „Ich aussehe gerne.“"
+    "definition": "wirken."
   },
   {
     "id": "austauschen",
@@ -2548,7 +2548,7 @@
       "praeteritum": "tauschte aus",
       "partizip2": "ausgetauscht"
     },
-    "definition": "tauschen. „Man kann austauschen.“"
+    "definition": "tauschen."
   },
   {
     "id": "ausueben",
@@ -2561,7 +2561,7 @@
       "praeteritum": "übte aus",
       "partizip2": "ausgeübt"
     },
-    "definition": "praktisch tun. „Ich ausübe gerne.“"
+    "definition": "praktisch tun."
   },
   {
     "id": "auswaehlen",
@@ -2574,7 +2574,7 @@
       "praeteritum": "wählte aus",
       "partizip2": "ausgewählt"
     },
-    "definition": "wählen. „Man kann auswählen.“"
+    "definition": "wählen."
   },
   {
     "id": "beeinflussen",
@@ -2587,14 +2587,14 @@
       "praeteritum": "beeinflusste",
       "partizip2": "beeinflusst"
     },
-    "definition": "Einfluss nehmen. „Man kann beeinflussen.“"
+    "definition": "Einfluss nehmen."
   },
   {
     "id": "beeintraechtigen",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "مختل کردن / آسیب زدن",
-    "definition": "Etwas wird dadurch schlechter, zum Beispiel die Qualität oder die Gesundheit. „Man kann beeinträchtigen.“",
+    "definition": "Etwas wird dadurch schlechter, zum Beispiel die Qualität oder die Gesundheit.",
     "example": "Der laute Straßenlärm beeinträchtigte die Konzentration der Studenten während der Prüfung.",
     "verb": {
       "infinitiv": "beeinträchtigen",
@@ -2618,7 +2618,7 @@
       "entgegenwirken",
       "reagieren"
     ],
-    "definition": "treffen. „Ich begegne gerne.“"
+    "definition": "treffen."
   },
   {
     "id": "beginnen",
@@ -2631,7 +2631,7 @@
       "praeteritum": "begann",
       "partizip2": "begonnen"
     },
-    "definition": "anfangen. „Man kann beginnen.“"
+    "definition": "anfangen."
   },
   {
     "id": "begleiten",
@@ -2644,7 +2644,7 @@
       "praeteritum": "begleitete",
       "partizip2": "begleitet"
     },
-    "definition": "mitgehen. „Ich begleite gerne.“"
+    "definition": "mitgehen."
   },
   {
     "id": "behandeln",
@@ -2657,7 +2657,7 @@
       "praeteritum": "behandelte",
       "partizip2": "behandelt"
     },
-    "definition": "umgehen mit. „Ich behandele gerne.“"
+    "definition": "umgehen mit."
   },
   {
     "id": "behaupten",
@@ -2670,7 +2670,7 @@
       "praeteritum": "behauptete",
       "partizip2": "behauptet"
     },
-    "definition": "feststellen. „Ich behaupte gerne.“"
+    "definition": "feststellen."
   },
   {
     "id": "beherrschen",
@@ -2683,7 +2683,7 @@
       "praeteritum": "beherrschte",
       "partizip2": "beherrscht"
     },
-    "definition": "kontrollieren. „Man kann beherrschen.“"
+    "definition": "kontrollieren."
   },
   {
     "id": "behindern",
@@ -2696,7 +2696,7 @@
       "praeteritum": "behinderte",
       "partizip2": "behindert"
     },
-    "definition": "hindern. „Ich behindere gerne.“"
+    "definition": "hindern."
   },
   {
     "id": "beobachten",
@@ -2709,7 +2709,7 @@
       "praeteritum": "beobachtete",
       "partizip2": "beobachtet"
     },
-    "definition": "beachten. „Ich beobachte gerne.“"
+    "definition": "beachten."
   },
   {
     "id": "beraten",
@@ -2722,7 +2722,7 @@
       "praeteritum": "riet",
       "partizip2": "beraten"
     },
-    "definition": "Rat geben. „Ich berate gerne.“"
+    "definition": "Rat geben."
   },
   {
     "id": "berichten",
@@ -2735,14 +2735,14 @@
       "praeteritum": "berichtete",
       "partizip2": "berichtet"
     },
-    "definition": "mitteilen. „Man kann berichten.“"
+    "definition": "mitteilen."
   },
   {
     "id": "beruecksichtigen",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "در نظر گرفتن",
-    "definition": "Man denkt bei einer Planung bewusst an bestimmte Fakten oder Wünsche. „Ich berücksichtige gerne.“",
+    "definition": "Man denkt bei einer Planung bewusst an bestimmte Fakten oder Wünsche.",
     "example": "Die verantwortliche Kommission berücksichtigte bei der Planung alle möglichen Risiken.",
     "verb": {
       "infinitiv": "berücksichtigen",
@@ -2761,7 +2761,7 @@
       "praeteritum": "beschädigte",
       "partizip2": "beschädigt"
     },
-    "definition": "kaputt machen. „Man kann beschädigen.“"
+    "definition": "kaputt machen."
   },
   {
     "id": "beschaeftigen",
@@ -2783,7 +2783,7 @@
       "eine Beschäftigung bieten",
       "widmen"
     ],
-    "definition": "arbeiten lassen. „Man kann beschäftigen.“"
+    "definition": "arbeiten lassen."
   },
   {
     "id": "beschreiben",
@@ -2796,7 +2796,7 @@
       "praeteritum": "beschrieb",
       "partizip2": "beschrieben"
     },
-    "definition": "wiedergeben. „Ich beschreibe gerne.“"
+    "definition": "wiedergeben."
   },
   {
     "id": "beseitigen",
@@ -2813,7 +2813,7 @@
       "eliminieren",
       "entsorgen"
     ],
-    "definition": "entfernen. „Ich beseitige gerne.“"
+    "definition": "entfernen."
   },
   {
     "id": "besitzen",
@@ -2826,7 +2826,7 @@
       "praeteritum": "besaß",
       "partizip2": "besessen"
     },
-    "definition": "haben. „Ich besitze gerne.“"
+    "definition": "haben."
   },
   {
     "id": "besuchen",
@@ -2842,7 +2842,7 @@
     "synonyms": [
       "aufsuchen"
     ],
-    "definition": "vorbeikommen. „Man kann besuchen.“"
+    "definition": "vorbeikommen."
   },
   {
     "id": "betreffen",
@@ -2862,7 +2862,7 @@
       "beregen",
       "stellen"
     ],
-    "definition": "angehen. „Ich betreffe gerne.“"
+    "definition": "angehen."
   },
   {
     "id": "betreiben",
@@ -2875,7 +2875,7 @@
       "praeteritum": "betrieb",
       "partizip2": "betrieben"
     },
-    "definition": "führen. „Ich betreibe gerne.“"
+    "definition": "führen."
   },
   {
     "id": "betruegen",
@@ -2902,7 +2902,7 @@
       "übers Ohr hauen",
       "übervorteilen"
     ],
-    "definition": "hintergehen. „Ich betrüge gerne.“"
+    "definition": "hintergehen."
   },
   {
     "id": "beweisen",
@@ -2919,7 +2919,7 @@
       "hervortun",
       "profilieren"
     ],
-    "definition": "nachweisen. „Ich beweise gerne.“"
+    "definition": "nachweisen."
   },
   {
     "id": "bewerten",
@@ -2936,7 +2936,7 @@
       "einschätzen",
       "einstufen"
     ],
-    "definition": "beurteilen. „Ich bewerte gerne.“"
+    "definition": "beurteilen."
   },
   {
     "id": "beziehen",
@@ -2957,7 +2957,7 @@
       "sich bewölken",
       "sich zuziehen"
     ],
-    "definition": "beziehen. „Ich beziehe gerne.“"
+    "definition": "beziehen."
   },
   {
     "id": "bieten",
@@ -2970,7 +2970,7 @@
       "praeteritum": "bot",
       "partizip2": "geboten"
     },
-    "definition": "anbieten. „Man kann bieten.“"
+    "definition": "anbieten."
   },
   {
     "id": "binden",
@@ -2983,7 +2983,7 @@
       "praeteritum": "band",
       "partizip2": "gebunden"
     },
-    "definition": "festmachen. „Ich binde gerne.“"
+    "definition": "festmachen."
   },
   {
     "id": "bitten",
@@ -2996,7 +2996,7 @@
       "praeteritum": "bat",
       "partizip2": "gebeten"
     },
-    "definition": "ersuchen. „Ich bitte gerne.“"
+    "definition": "ersuchen."
   },
   {
     "id": "bluehen",
@@ -3009,7 +3009,7 @@
       "praeteritum": "blühte",
       "partizip2": "geblüht"
     },
-    "definition": "blühen. „Man kann blühen.“"
+    "definition": "blühen."
   },
   {
     "id": "brennen",
@@ -3031,7 +3031,7 @@
       "pecken",
       "zahlen"
     ],
-    "definition": "Feuer fangen. „Man kann brennen.“"
+    "definition": "Feuer fangen."
   },
   {
     "id": "buchen",
@@ -3044,7 +3044,7 @@
       "praeteritum": "buchte",
       "partizip2": "gebucht"
     },
-    "definition": "reservieren. „Man kann buchen.“"
+    "definition": "reservieren."
   },
   {
     "id": "dauern",
@@ -3061,7 +3061,7 @@
       "leidtun",
       "schmerzen"
     ],
-    "definition": "Zeit in Anspruch nehmen. „Ich dauere gerne.“"
+    "definition": "Zeit in Anspruch nehmen."
   },
   {
     "id": "decken",
@@ -3074,7 +3074,7 @@
       "praeteritum": "deckte",
       "partizip2": "gedeckt"
     },
-    "definition": "bedecken. „Ich decke gerne.“"
+    "definition": "bedecken."
   },
   {
     "id": "dehnen",
@@ -3090,7 +3090,7 @@
     "synonyms": [
       "strecken"
     ],
-    "definition": "strecken. „Ich dehne gerne.“"
+    "definition": "strecken."
   },
   {
     "id": "demonstrieren",
@@ -3103,7 +3103,7 @@
       "praeteritum": "demonstrierte",
       "partizip2": "demonstriert"
     },
-    "definition": "zeigen, kundtun. „Man kann demonstrieren.“"
+    "definition": "zeigen, kundtun."
   },
   {
     "id": "dienen",
@@ -3116,7 +3116,7 @@
       "praeteritum": "diente",
       "partizip2": "gedient"
     },
-    "definition": "helfen. „Man kann dienen.“"
+    "definition": "helfen."
   },
   {
     "id": "dividieren",
@@ -3129,7 +3129,7 @@
       "praeteritum": "dividierte",
       "partizip2": "dividiert"
     },
-    "definition": "teilen (Mathe). „Ich dividiere gerne.“"
+    "definition": "teilen (Mathe)."
   },
   {
     "id": "drehen",
@@ -3142,7 +3142,7 @@
       "praeteritum": "drehte",
       "partizip2": "gedreht"
     },
-    "definition": "rotieren. „Ich drehe gerne.“"
+    "definition": "rotieren."
   },
   {
     "id": "drohen",
@@ -3155,7 +3155,7 @@
       "praeteritum": "drohte",
       "partizip2": "gedroht"
     },
-    "definition": "Gefahr ankündigen. „Ich drohe gerne.“"
+    "definition": "Gefahr ankündigen."
   },
   {
     "id": "druecken",
@@ -3173,7 +3173,7 @@
       "senken",
       "umarmen"
     ],
-    "definition": "pressen. „Man kann drücken.“"
+    "definition": "pressen."
   },
   {
     "id": "duerfen",
@@ -3189,7 +3189,7 @@
     "synonyms": [
       "bedürfen"
     ],
-    "definition": "Erlaubnis haben. „Ich darf gerne.“"
+    "definition": "Erlaubnis haben."
   },
   {
     "id": "ehren",
@@ -3202,7 +3202,7 @@
       "praeteritum": "ehrte",
       "partizip2": "geehrt"
     },
-    "definition": "Ehre erweisen. „Ich ehre gerne.“"
+    "definition": "Ehre erweisen."
   },
   {
     "id": "einladen",
@@ -3215,7 +3215,7 @@
       "praeteritum": "lud ein",
       "partizip2": "eingeladen"
     },
-    "definition": "bitten zu kommen. „Man kann einladen.“"
+    "definition": "bitten zu kommen."
   },
   {
     "id": "einloesen",
@@ -3228,7 +3228,7 @@
       "praeteritum": "löste ein",
       "partizip2": "eingelöst"
     },
-    "definition": "einlösen. „Ich einlöse gerne.“"
+    "definition": "einlösen."
   },
   {
     "id": "einrichten",
@@ -3241,7 +3241,7 @@
       "praeteritum": "richtete ein",
       "partizip2": "eingerichtet"
     },
-    "definition": "einrichten. „Ich einrichte gerne.“"
+    "definition": "einrichten."
   },
   {
     "id": "einschalten",
@@ -3261,7 +3261,7 @@
       "anschmeißen",
       "anstellen"
     ],
-    "definition": "aktivieren. „Man kann einschalten.“"
+    "definition": "aktivieren."
   },
   {
     "id": "einsetzen",
@@ -3277,7 +3277,7 @@
     "synonyms": [
       "implantieren"
     ],
-    "definition": "verwenden. „Man kann einsetzen.“"
+    "definition": "verwenden."
   },
   {
     "id": "einstellen",
@@ -3302,7 +3302,7 @@
       "stoppen",
       "vorbereiten"
     ],
-    "definition": "anstellen; stoppen. „Man kann einstellen.“"
+    "definition": "anstellen; stoppen."
   },
   {
     "id": "eintreten",
@@ -3318,7 +3318,7 @@
     "synonyms": [
       "einsetzen"
     ],
-    "definition": "hineingehen. „Man kann eintreten.“"
+    "definition": "hineingehen."
   },
   {
     "id": "einverstanden-sein",
@@ -3331,7 +3331,7 @@
       "praeteritum": "war einverstanden",
       "partizip2": "einverstanden gewesen"
     },
-    "definition": "zustimmen. „Man kann einverstanden sein.“"
+    "definition": "zustimmen."
   },
   {
     "id": "empfangen",
@@ -3344,7 +3344,7 @@
       "praeteritum": "empfing",
       "partizip2": "empfangen"
     },
-    "definition": "entgegennehmen. „Man kann empfangen.“"
+    "definition": "entgegennehmen."
   },
   {
     "id": "entdecken",
@@ -3360,7 +3360,7 @@
     "synonyms": [
       "offenbaren"
     ],
-    "definition": "finden. „Ich entdecke gerne.“"
+    "definition": "finden."
   },
   {
     "id": "entfernen",
@@ -3379,7 +3379,7 @@
       "beseitigen",
       "wegmachen"
     ],
-    "definition": "wegnehmen. „Ich entferne gerne.“"
+    "definition": "wegnehmen."
   },
   {
     "id": "enthalten",
@@ -3407,7 +3407,7 @@
       "umfassen",
       "umgreifen"
     ],
-    "definition": "beinhalten. „Ich enthalte gerne.“"
+    "definition": "beinhalten."
   },
   {
     "id": "entkommen",
@@ -3420,7 +3420,7 @@
       "praeteritum": "entkam",
       "partizip2": "entkommen"
     },
-    "definition": "entfliehen. „Man kann entkommen.“"
+    "definition": "entfliehen."
   },
   {
     "id": "entsprechen",
@@ -3433,7 +3433,7 @@
       "praeteritum": "entsprach",
       "partizip2": "entsprochen"
     },
-    "definition": "passen zu. „Man kann entsprechen.“"
+    "definition": "passen zu."
   },
   {
     "id": "entwickeln",
@@ -3446,7 +3446,7 @@
       "praeteritum": "entwickelte",
       "partizip2": "entwickelt"
     },
-    "definition": "entstehen lassen. „Ich entwickele gerne.“"
+    "definition": "entstehen lassen."
   },
   {
     "id": "entziehen",
@@ -3459,7 +3459,7 @@
       "praeteritum": "entzog",
       "partizip2": "entzogen"
     },
-    "definition": "wegnehmen. „Ich entziehe gerne.“"
+    "definition": "wegnehmen."
   },
   {
     "id": "erbauen",
@@ -3472,7 +3472,7 @@
       "praeteritum": "erbaute",
       "partizip2": "erbaut"
     },
-    "definition": "bauen. „Man kann erbauen.“"
+    "definition": "bauen."
   },
   {
     "id": "erfolgen",
@@ -3485,7 +3485,7 @@
       "praeteritum": "erfolgte",
       "partizip2": "erfolgt"
     },
-    "definition": "geschehen. „Ich erfolge gerne.“"
+    "definition": "geschehen."
   },
   {
     "id": "erfahren",
@@ -3498,7 +3498,7 @@
       "praeteritum": "erfuhr",
       "partizip2": "erfahren"
     },
-    "definition": "erleben. „Man kann erfahren.“"
+    "definition": "erleben."
   },
   {
     "id": "erfinden",
@@ -3511,7 +3511,7 @@
       "praeteritum": "erfand",
       "partizip2": "erfunden"
     },
-    "definition": "neu schaffen. „Man kann erfinden.“"
+    "definition": "neu schaffen."
   },
   {
     "id": "erhalten",
@@ -3524,7 +3524,7 @@
       "praeteritum": "erhielt",
       "partizip2": "erhalten"
     },
-    "definition": "bekommen; bewahren. „Ich erhalte gerne.“"
+    "definition": "bekommen; bewahren."
   },
   {
     "id": "erinnern",
@@ -3537,7 +3537,7 @@
       "praeteritum": "erinnerte",
       "partizip2": "erinnert"
     },
-    "definition": "gedenken. „Ich erinnere gerne.“"
+    "definition": "gedenken."
   },
   {
     "id": "erkennen",
@@ -3554,7 +3554,7 @@
       "wiedererkennen",
       "wiederkennen"
     ],
-    "definition": "wahrnehmen. „Ich erkenne gerne.“"
+    "definition": "wahrnehmen."
   },
   {
     "id": "erleben",
@@ -3567,7 +3567,7 @@
       "praeteritum": "erlebte",
       "partizip2": "erlebt"
     },
-    "definition": "erfahren. „Man kann erleben.“"
+    "definition": "erfahren."
   },
   {
     "id": "erlernen",
@@ -3580,14 +3580,14 @@
       "praeteritum": "erlernte",
       "partizip2": "erlernt"
     },
-    "definition": "lernen. „Ich erlerne gerne.“"
+    "definition": "lernen."
   },
   {
     "id": "ermoeglichen",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "فراهم کردن",
-    "definition": "Man schafft die Bedingungen dafür, dass etwas passieren kann. „Man kann ermöglichen.“",
+    "definition": "Man schafft die Bedingungen dafür, dass etwas passieren kann.",
     "example": "Die neue Technik ermöglichte völlig neue Wege der digitalen Kommunikation.",
     "verb": {
       "infinitiv": "ermöglichen",
@@ -3610,7 +3610,7 @@
       "praeteritum": "ernannte",
       "partizip2": "ernannt"
     },
-    "definition": "ernennen. „Ich ernenne gerne.“"
+    "definition": "ernennen."
   },
   {
     "id": "erreichen",
@@ -3623,7 +3623,7 @@
       "praeteritum": "erreichte",
       "partizip2": "erreicht"
     },
-    "definition": "hinlangen. „Man kann erreichen.“"
+    "definition": "hinlangen."
   },
   {
     "id": "erschaffen",
@@ -3636,7 +3636,7 @@
       "praeteritum": "erschuf",
       "partizip2": "erschaffen"
     },
-    "definition": "schaffen. „Ich erschaffe gerne.“"
+    "definition": "schaffen."
   },
   {
     "id": "erschrecken",
@@ -3649,7 +3649,7 @@
       "praeteritum": "erschrak",
       "partizip2": "erschrocken"
     },
-    "definition": "angst machen. „Ich erschrecke gerne.“"
+    "definition": "angst machen."
   },
   {
     "id": "erwarten",
@@ -3662,7 +3662,7 @@
       "praeteritum": "erwartete",
       "partizip2": "erwartet"
     },
-    "definition": "warten auf. „Man kann erwarten.“"
+    "definition": "warten auf."
   },
   {
     "id": "erweisen",
@@ -3675,7 +3675,7 @@
       "praeteritum": "erwies",
       "partizip2": "erwiesen"
     },
-    "definition": "zeigen. „Man kann erweisen.“"
+    "definition": "zeigen."
   },
   {
     "id": "erzaehlen",
@@ -3688,7 +3688,7 @@
       "praeteritum": "erzählte",
       "partizip2": "erzählt"
     },
-    "definition": "berichten. „Ich erzähle gerne.“"
+    "definition": "berichten."
   },
   {
     "id": "existieren",
@@ -3701,7 +3701,7 @@
       "praeteritum": "existierte",
       "partizip2": "existiert"
     },
-    "definition": "vorhanden sein. „Man kann existieren.“"
+    "definition": "vorhanden sein."
   },
   {
     "id": "fangen",
@@ -3714,7 +3714,7 @@
       "praeteritum": "fing",
       "partizip2": "gefangen"
     },
-    "definition": "greifen. „Ich fange gerne.“"
+    "definition": "greifen."
   },
   {
     "id": "feiern",
@@ -3730,7 +3730,7 @@
     "synonyms": [
       "abfeiern"
     ],
-    "definition": "festlich begehen. „Ich feiere gerne.“"
+    "definition": "festlich begehen."
   },
   {
     "id": "fehlen",
@@ -3746,7 +3746,7 @@
     "synonyms": [
       "verfehlen"
     ],
-    "definition": "nicht da sein. „Man kann fehlen.“"
+    "definition": "nicht da sein."
   },
   {
     "id": "folgen",
@@ -3763,7 +3763,7 @@
       "abonnieren",
       "followen"
     ],
-    "definition": "nachgehen. „Ich folge gerne.“"
+    "definition": "nachgehen."
   },
   {
     "id": "fordern",
@@ -3776,7 +3776,7 @@
       "praeteritum": "forderte",
       "partizip2": "gefordert"
     },
-    "definition": "verlangen. „Ich fordere gerne.“"
+    "definition": "verlangen."
   },
   {
     "id": "foerdern",
@@ -3795,7 +3795,7 @@
       "bestärken",
       "unterstützen"
     ],
-    "definition": "unterstützen. „Ich fördere gerne.“"
+    "definition": "unterstützen."
   },
   {
     "id": "fressen",
@@ -3808,7 +3808,7 @@
       "praeteritum": "fraß",
       "partizip2": "gefressen"
     },
-    "definition": "(Tiere) essen. „Man kann fressen.“"
+    "definition": "(Tiere) essen."
   },
   {
     "id": "freuen",
@@ -3821,7 +3821,7 @@
       "praeteritum": "freute",
       "partizip2": "gefreut"
     },
-    "definition": "Freude empfinden. „Ich freue gerne.“"
+    "definition": "Freude empfinden."
   },
   {
     "id": "fuehren",
@@ -3834,7 +3834,7 @@
       "praeteritum": "führte",
       "partizip2": "geführt"
     },
-    "definition": "lenken; führen. „Ich führe gerne.“"
+    "definition": "lenken; führen."
   },
   {
     "id": "fuellen",
@@ -3847,7 +3847,7 @@
       "praeteritum": "füllte",
       "partizip2": "gefüllt"
     },
-    "definition": "vollmachen. „Man kann füllen.“"
+    "definition": "vollmachen."
   },
   {
     "id": "funktionieren",
@@ -3870,7 +3870,7 @@
       "laufen",
       "sich ausgehen"
     ],
-    "definition": "arbeiten. „Ich funktioniere gerne.“"
+    "definition": "arbeiten."
   },
   {
     "id": "fuerchten",
@@ -3886,7 +3886,7 @@
     "synonyms": [
       "sich ängstigen"
     ],
-    "definition": "Angst haben. „Ich fürchte gerne.“"
+    "definition": "Angst haben."
   },
   {
     "id": "gedenken",
@@ -3899,7 +3899,7 @@
       "praeteritum": "gedachte",
       "partizip2": "gedacht"
     },
-    "definition": "denken an. „Man kann gedenken.“"
+    "definition": "denken an."
   },
   {
     "id": "gefallen",
@@ -3912,7 +3912,7 @@
       "praeteritum": "gefiel",
       "partizip2": "gefallen"
     },
-    "definition": "gefallen. „Ich gefalle gerne.“"
+    "definition": "gefallen."
   },
   {
     "id": "gelangen",
@@ -3925,7 +3925,7 @@
       "praeteritum": "gelangte",
       "partizip2": "gelangt"
     },
-    "definition": "kommen zu. „Man kann gelangen.“"
+    "definition": "kommen zu."
   },
   {
     "id": "gelingen",
@@ -3941,7 +3941,7 @@
     "synonyms": [
       "glücken"
     ],
-    "definition": "klappen. „Man kann gelingen.“"
+    "definition": "klappen."
   },
   {
     "id": "geraten",
@@ -3954,7 +3954,7 @@
       "praeteritum": "geriet",
       "partizip2": "geraten"
     },
-    "definition": "kommen in. „Man kann geraten.“"
+    "definition": "kommen in."
   },
   {
     "id": "geschehen",
@@ -3970,7 +3970,7 @@
     "synonyms": [
       "passieren"
     ],
-    "definition": "passieren. „Ich geschehe gerne.“"
+    "definition": "passieren."
   },
   {
     "id": "gleichen",
@@ -3983,7 +3983,7 @@
       "praeteritum": "glich",
       "partizip2": "geglichen"
     },
-    "definition": "ähnlich sein. „Man kann gleichen.“"
+    "definition": "ähnlich sein."
   },
   {
     "id": "gleiten",
@@ -3996,7 +3996,7 @@
       "praeteritum": "glitt",
       "partizip2": "geglitten"
     },
-    "definition": "schweben. „Man kann gleiten.“"
+    "definition": "schweben."
   },
   {
     "id": "graben",
@@ -4009,7 +4009,7 @@
       "praeteritum": "grub",
       "partizip2": "gegraben"
     },
-    "definition": "Erde ausheben. „Ich grabe gerne.“"
+    "definition": "Erde ausheben."
   },
   {
     "id": "handeln",
@@ -4026,7 +4026,7 @@
       "bewältigen",
       "handhaben"
     ],
-    "definition": "tun; handeln. „Man kann handeln.“"
+    "definition": "tun; handeln."
   },
   {
     "id": "herausgeben",
@@ -4039,7 +4039,7 @@
       "praeteritum": "gab heraus",
       "partizip2": "herausgegeben"
     },
-    "definition": "herausreichen. „Man kann herausgeben.“"
+    "definition": "herausreichen."
   },
   {
     "id": "herausfinden",
@@ -4055,7 +4055,7 @@
     "synonyms": [
       "entdecken"
     ],
-    "definition": "finden. „Man kann herausfinden.“"
+    "definition": "finden."
   },
   {
     "id": "herkommen",
@@ -4068,7 +4068,7 @@
       "praeteritum": "kam her",
       "partizip2": "hergekommen"
     },
-    "definition": "herstammen. „Man kann herkommen.“"
+    "definition": "herstammen."
   },
   {
     "id": "herrschen",
@@ -4084,7 +4084,7 @@
     "synonyms": [
       "es gibt"
     ],
-    "definition": "Macht ausüben. „Man kann herrschen.“"
+    "definition": "Macht ausüben."
   },
   {
     "id": "herstellen",
@@ -4102,7 +4102,7 @@
       "produzieren",
       "schaffen"
     ],
-    "definition": "machen. „Ich herstelle gerne.“"
+    "definition": "machen."
   },
   {
     "id": "hinausgehen",
@@ -4119,7 +4119,7 @@
       "herausgehen",
       "rausgehen"
     ],
-    "definition": "hinausgehen. „Man kann hinausgehen.“"
+    "definition": "hinausgehen."
   },
   {
     "id": "hindern",
@@ -4132,7 +4132,7 @@
       "praeteritum": "hinderte",
       "partizip2": "gehindert"
     },
-    "definition": "verhindern. „Ich hindere gerne.“"
+    "definition": "verhindern."
   },
   {
     "id": "hineingehen",
@@ -4148,7 +4148,7 @@
     "synonyms": [
       "reingehen"
     ],
-    "definition": "hineingehen. „Ich hineingehe gerne.“"
+    "definition": "hineingehen."
   },
   {
     "id": "hinfahren",
@@ -4188,7 +4188,7 @@
       "vor den Schöpfer treten",
       "wegfahren"
     ],
-    "definition": "hinfahren. „Man kann hinfahren.“"
+    "definition": "hinfahren."
   },
   {
     "id": "hinkriegen",
@@ -4205,7 +4205,7 @@
       "hinbekommen",
       "schaffen"
     ],
-    "definition": "(umg.) schaffen. „Man kann hinkriegen.“"
+    "definition": "(umg.) schaffen."
   },
   {
     "id": "hinweisen",
@@ -4218,7 +4218,7 @@
       "praeteritum": "wies hin",
       "partizip2": "hingewiesen"
     },
-    "definition": "verweisen. „Ich hinweise gerne.“"
+    "definition": "verweisen."
   },
   {
     "id": "in-kraft-treten",
@@ -4231,7 +4231,7 @@
       "praeteritum": "trat in Kraft",
       "partizip2": "in Kraft getreten"
     },
-    "definition": "gültig werden. „Man kann in Kraft treten.“"
+    "definition": "gültig werden."
   },
   {
     "id": "interessieren",
@@ -4244,7 +4244,7 @@
       "praeteritum": "interessierte",
       "partizip2": "interessiert"
     },
-    "definition": "interessant sein. „Ich interessiere gerne.“"
+    "definition": "interessant sein."
   },
   {
     "id": "jaulen",
@@ -4257,7 +4257,7 @@
       "praeteritum": "jaulten",
       "partizip2": "gejault"
     },
-    "definition": "jammern. „Ich jaule gerne.“"
+    "definition": "jammern."
   },
   {
     "id": "kaempfen",
@@ -4270,7 +4270,7 @@
       "praeteritum": "kämpfte",
       "partizip2": "gekämpft"
     },
-    "definition": "streiten. „Man kann kämpfen.“"
+    "definition": "streiten."
   },
   {
     "id": "klingen",
@@ -4287,7 +4287,7 @@
       "anhören",
       "tönen"
     ],
-    "definition": "tönen. „Man kann klingen.“"
+    "definition": "tönen."
   },
   {
     "id": "klingeln",
@@ -4304,7 +4304,7 @@
       "läuten",
       "schellen"
     ],
-    "definition": "läuten. „Ich klingele gerne.“"
+    "definition": "läuten."
   },
   {
     "id": "kochen",
@@ -4321,7 +4321,7 @@
       "garen",
       "sieden"
     ],
-    "definition": "erhitzen; kochen. „Ich koche gerne.“"
+    "definition": "erhitzen; kochen."
   },
   {
     "id": "korrigieren",
@@ -4338,7 +4338,7 @@
       "berichtigen",
       "verbessern"
     ],
-    "definition": "berichtigen. „Ich korrigiere gerne.“"
+    "definition": "berichtigen."
   },
   {
     "id": "kosten",
@@ -4357,7 +4357,7 @@
       "verkosten",
       "versuchen"
     ],
-    "definition": "Preis haben; schmecken. „Man kann kosten.“"
+    "definition": "Preis haben; schmecken."
   },
   {
     "id": "landen",
@@ -4370,7 +4370,7 @@
       "praeteritum": "landete",
       "partizip2": "gelandet"
     },
-    "definition": "auftreffen. „Ich lande gerne.“"
+    "definition": "auftreffen."
   },
   {
     "id": "leben",
@@ -4387,7 +4387,7 @@
       "am Leben sein",
       "wohnen"
     ],
-    "definition": "existieren. „Ich lebe gerne.“"
+    "definition": "existieren."
   },
   {
     "id": "leeren",
@@ -4400,7 +4400,7 @@
       "praeteritum": "leerte",
       "partizip2": "geleert"
     },
-    "definition": "leer machen. „Ich leere gerne.“"
+    "definition": "leer machen."
   },
   {
     "id": "legen",
@@ -4420,7 +4420,7 @@
       "leichten",
       "verschneiden"
     ],
-    "definition": "hinlegen. „Ich lege gerne.“"
+    "definition": "hinlegen."
   },
   {
     "id": "lehnen",
@@ -4433,7 +4433,7 @@
       "praeteritum": "lehnte",
       "partizip2": "gelehnt"
     },
-    "definition": "anlehnen. „Man kann lehnen.“"
+    "definition": "anlehnen."
   },
   {
     "id": "lernen",
@@ -4456,7 +4456,7 @@
       "sich vorbereiten",
       "üben"
     ],
-    "definition": "wissen erwerben. „Ich lerne gerne.“"
+    "definition": "wissen erwerben."
   },
   {
     "id": "liefern",
@@ -4469,7 +4469,7 @@
       "praeteritum": "lieferte",
       "partizip2": "geliefert"
     },
-    "definition": "bringen. „Ich liefere gerne.“"
+    "definition": "bringen."
   },
   {
     "id": "machen",
@@ -4491,7 +4491,7 @@
       "verdienen",
       "vorbereiten"
     ],
-    "definition": "tun. „Ich mache gerne.“"
+    "definition": "tun."
   },
   {
     "id": "malen",
@@ -4507,14 +4507,14 @@
     "synonyms": [
       "zeichnen"
     ],
-    "definition": "farbig gestalten. „Man kann malen.“"
+    "definition": "farbig gestalten."
   },
   {
     "id": "messen",
     "wordType": "verb",
     "topic": "bildung",
     "persian": "اندازه گرفتن",
-    "definition": "Man bestimmt einen genauen Wert oder eine Größe mit Zahlen. „Ich messe gerne.“",
+    "definition": "Man bestimmt einen genauen Wert oder eine Größe mit Zahlen.",
     "example": "Der Arzt maß den Blutdruck des Patienten vor der wichtigen Untersuchung.",
     "verb": {
       "infinitiv": "messen",
@@ -4536,7 +4536,7 @@
     "synonyms": [
       "aufmachen"
     ],
-    "definition": "aufmachen. „Ich öffne gerne.“"
+    "definition": "aufmachen."
   },
   {
     "id": "packen",
@@ -4549,7 +4549,7 @@
       "praeteritum": "packte",
       "partizip2": "gepackt"
     },
-    "definition": "einpacken. „Ich packe gerne.“"
+    "definition": "einpacken."
   },
   {
     "id": "probieren",
@@ -4566,7 +4566,7 @@
       "kosten",
       "versuchen"
     ],
-    "definition": "versuchen. „Man kann probieren.“"
+    "definition": "versuchen."
   },
   {
     "id": "produzieren",
@@ -4583,7 +4583,7 @@
       "erzeugen",
       "herstellen"
     ],
-    "definition": "herstellen. „Ich produziere gerne.“"
+    "definition": "herstellen."
   },
   {
     "id": "rauchen",
@@ -4596,7 +4596,7 @@
       "praeteritum": "rauchte",
       "partizip2": "geraucht"
     },
-    "definition": "Tabak rauchen. „Man kann rauchen.“"
+    "definition": "Tabak rauchen."
   },
   {
     "id": "reichen",
@@ -4615,7 +4615,7 @@
       "genügen",
       "langen"
     ],
-    "definition": "ausreichen. „Man kann reichen.“"
+    "definition": "ausreichen."
   },
   {
     "id": "reisen",
@@ -4628,7 +4628,7 @@
       "praeteritum": "reiste",
       "partizip2": "gereist"
     },
-    "definition": "reisen. „Man kann reisen.“"
+    "definition": "reisen."
   },
   {
     "id": "rennen",
@@ -4641,7 +4641,7 @@
       "praeteritum": "rannte",
       "partizip2": "gerannt"
     },
-    "definition": "schnell laufen. „Man kann rennen.“"
+    "definition": "schnell laufen."
   },
   {
     "id": "reparieren",
@@ -4658,7 +4658,7 @@
       "ausbessern",
       "instand setzen"
     ],
-    "definition": "fixen. „Man kann reparieren.“"
+    "definition": "fixen."
   },
   {
     "id": "retten",
@@ -4671,7 +4671,7 @@
       "praeteritum": "rettete",
       "partizip2": "gerettet"
     },
-    "definition": "retten. „Ich rette gerne.“"
+    "definition": "retten."
   },
   {
     "id": "ringen",
@@ -4684,7 +4684,7 @@
       "praeteritum": "rang",
       "partizip2": "gerungen"
     },
-    "definition": "kämpfen. „Man kann ringen.“"
+    "definition": "kämpfen."
   },
   {
     "id": "sammeln",
@@ -4697,7 +4697,7 @@
       "praeteritum": "sammelte",
       "partizip2": "gesammelt"
     },
-    "definition": "zusammentragen. „Ich sammele gerne.“"
+    "definition": "zusammentragen."
   },
   {
     "id": "schaffen",
@@ -4724,7 +4724,7 @@
       "kreieren",
       "malochen"
     ],
-    "definition": "schaffen; schaffen. „Ich schaffe gerne.“"
+    "definition": "schaffen; schaffen."
   },
   {
     "id": "schiessen",
@@ -4737,7 +4737,7 @@
       "praeteritum": "schoss",
       "partizip2": "geschossen"
     },
-    "definition": "feuern. „Ich schieße gerne.“"
+    "definition": "feuern."
   },
   {
     "id": "schmecken",
@@ -4750,7 +4750,7 @@
       "praeteritum": "schmeckte",
       "partizip2": "geschmeckt"
     },
-    "definition": "Geschmack haben. „Man kann schmecken.“"
+    "definition": "Geschmack haben."
   },
   {
     "id": "senden",
@@ -4766,7 +4766,7 @@
     "synonyms": [
       "schicken"
     ],
-    "definition": "senden. „Man kann senden.“"
+    "definition": "senden."
   },
   {
     "id": "sorgen",
@@ -4779,7 +4779,7 @@
       "praeteritum": "sorgte",
       "partizip2": "gesorgt"
     },
-    "definition": "achten. „Ich sorge gerne.“"
+    "definition": "achten."
   },
   {
     "id": "sparen",
@@ -4795,7 +4795,7 @@
     "synonyms": [
       "ersparen"
     ],
-    "definition": "behalten. „Ich spare gerne.“"
+    "definition": "behalten."
   },
   {
     "id": "spielen",
@@ -4808,7 +4808,7 @@
       "praeteritum": "spielte",
       "partizip2": "gespielt"
     },
-    "definition": "spielen. „Man kann spielen.“"
+    "definition": "spielen."
   },
   {
     "id": "stoeren",
@@ -4821,7 +4821,7 @@
       "praeteritum": "störte",
       "partizip2": "gestört"
     },
-    "definition": "stören. „Ich störe gerne.“"
+    "definition": "stören."
   },
   {
     "id": "studieren",
@@ -4838,7 +4838,7 @@
       "erforschen",
       "untersuchen"
     ],
-    "definition": "lernen. „Man kann studieren.“"
+    "definition": "lernen."
   },
   {
     "id": "suchen",
@@ -4856,7 +4856,7 @@
       "streben",
       "versuchen"
     ],
-    "definition": "suchen. „Ich suche gerne.“"
+    "definition": "suchen."
   },
   {
     "id": "tanzen",
@@ -4869,7 +4869,7 @@
       "praeteritum": "tanzte",
       "partizip2": "getanzt"
     },
-    "definition": "tanzen. „Ich tanze gerne.“"
+    "definition": "tanzen."
   },
   {
     "id": "teilen",
@@ -4882,7 +4882,7 @@
       "praeteritum": "teilte",
       "partizip2": "geteilt"
     },
-    "definition": "teilen. „Man kann teilen.“"
+    "definition": "teilen."
   },
   {
     "id": "toeten",
@@ -4895,7 +4895,7 @@
       "praeteritum": "tötete",
       "partizip2": "getötet"
     },
-    "definition": "umbringen. „Ich töte gerne.“"
+    "definition": "umbringen."
   },
   {
     "id": "ueberlegen",
@@ -4911,7 +4911,7 @@
     "synonyms": [
       "nachdenken"
     ],
-    "definition": "nachdenken. „Ich überlege gerne.“"
+    "definition": "nachdenken."
   },
   {
     "id": "uebernehmen",
@@ -4924,7 +4924,7 @@
       "praeteritum": "übernahm",
       "partizip2": "übernommen"
     },
-    "definition": "übernehmen. „Ich übernehme gerne.“"
+    "definition": "übernehmen."
   },
   {
     "id": "ueberraschen",
@@ -4937,7 +4937,7 @@
       "praeteritum": "überraschte",
       "partizip2": "überrascht"
     },
-    "definition": "überraschen. „Ich überrasche gerne.“"
+    "definition": "überraschen."
   },
   {
     "id": "ueberzeugen",
@@ -4950,7 +4950,7 @@
       "praeteritum": "überzeugte",
       "partizip2": "überzeugt"
     },
-    "definition": "convince. „Man kann überzeugen.“"
+    "definition": "convince."
   },
   {
     "id": "umfahren",
@@ -4963,7 +4963,7 @@
       "praeteritum": "fuhr um",
       "partizip2": "umgefahren"
     },
-    "definition": "umfahren. „Man kann umfahren.“"
+    "definition": "umfahren."
   },
   {
     "id": "umgehen",
@@ -4976,7 +4976,7 @@
       "praeteritum": "ging um",
       "partizip2": "umgegangen"
     },
-    "definition": "vermeiden; umgehen. „Man kann umgehen.“"
+    "definition": "vermeiden; umgehen."
   },
   {
     "id": "umkommen",
@@ -4989,7 +4989,7 @@
       "praeteritum": "kam um",
       "partizip2": "umgekommen"
     },
-    "definition": "umkommen. „Man kann umkommen.“"
+    "definition": "umkommen."
   },
   {
     "id": "umschreiben",
@@ -5018,7 +5018,7 @@
       "überschreiben",
       "übertragen"
     ],
-    "definition": "neu schreiben. „Ich umschreibe gerne.“"
+    "definition": "neu schreiben."
   },
   {
     "id": "unterbrechen",
@@ -5031,7 +5031,7 @@
       "praeteritum": "unterbrach",
       "partizip2": "unterbrochen"
     },
-    "definition": "stoppen. „Ich unterbreche gerne.“"
+    "definition": "stoppen."
   },
   {
     "id": "unternehmen",
@@ -5056,7 +5056,7 @@
       "durchführen",
       "veranstalten"
     ],
-    "definition": "tun. „Ich unternehme gerne.“"
+    "definition": "tun."
   },
   {
     "id": "unterscheiden",
@@ -5069,7 +5069,7 @@
       "praeteritum": "unterschied",
       "partizip2": "unterschieden"
     },
-    "definition": "unterscheiden. „Ich unterscheide gerne.“"
+    "definition": "unterscheiden."
   },
   {
     "id": "unterstuetzen",
@@ -5082,7 +5082,7 @@
       "praeteritum": "unterstützte",
       "partizip2": "unterstützt"
     },
-    "definition": "helfen. „Man kann unterstützen.“"
+    "definition": "helfen."
   },
   {
     "id": "unterwerfen",
@@ -5095,7 +5095,7 @@
       "praeteritum": "unterwarf",
       "partizip2": "unterworfen"
     },
-    "definition": "unterordnen. „Man kann unterwerfen.“"
+    "definition": "unterordnen."
   },
   {
     "id": "urteilen",
@@ -5108,7 +5108,7 @@
       "praeteritum": "urteilte",
       "partizip2": "geurteilt"
     },
-    "definition": "beurteilen. „Ich urteile gerne.“"
+    "definition": "beurteilen."
   },
   {
     "id": "verabschieden",
@@ -5121,7 +5121,7 @@
       "praeteritum": "verabschiedete",
       "partizip2": "verabschiedet"
     },
-    "definition": "verabschieden. „Ich verabschiede gerne.“"
+    "definition": "verabschieden."
   },
   {
     "id": "verbinden",
@@ -5134,7 +5134,7 @@
       "praeteritum": "verband",
       "partizip2": "verbunden"
     },
-    "definition": "verbinden. „Man kann verbinden.“"
+    "definition": "verbinden."
   },
   {
     "id": "verhindern",
@@ -5147,7 +5147,7 @@
       "praeteritum": "verhinderte",
       "partizip2": "verhindert"
     },
-    "definition": "hindern. „Ich verhindere gerne.“"
+    "definition": "hindern."
   },
   {
     "id": "versammeln",
@@ -5160,7 +5160,7 @@
       "praeteritum": "versammelte",
       "partizip2": "versammelt"
     },
-    "definition": "zusammenkommen. „Man kann versammeln.“"
+    "definition": "zusammenkommen."
   },
   {
     "id": "verschwinden",
@@ -5173,14 +5173,14 @@
       "praeteritum": "verschwand",
       "partizip2": "verschwunden"
     },
-    "definition": "weggehen. „Man kann verschwinden.“"
+    "definition": "weggehen."
   },
   {
     "id": "ablehnen",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "رد کردن",
-    "definition": "Man nimmt ein Angebot oder eine Idee nicht an. Man sagt Nein dazu. „Man kann ablehnen.“",
+    "definition": "Man nimmt ein Angebot oder eine Idee nicht an. Man sagt Nein dazu.",
     "example": "Er musste das Angebot aus zeitlichen Gründen leider ablehnen.",
     "verb": {
       "infinitiv": "ablehnen",
@@ -5193,7 +5193,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "زیر سؤال بردن / تردید کردن",
-    "definition": "Man glaubt nicht, dass etwas wahr oder richtig ist. „Ich anzweifele gerne.“",
+    "definition": "Man glaubt nicht, dass etwas wahr oder richtig ist.",
     "example": "Niemand im Team möchte deine fachliche Kompetenz anzweifeln.",
     "verb": {
       "infinitiv": "anzweifeln",
@@ -5211,7 +5211,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "فرض کردن / بر مبنای چیزی در نظر گرفتن",
-    "definition": "Man nimmt etwas als sicher an und denkt von dort aus weiter. „Man kann ausgehen von.“",
+    "definition": "Man nimmt etwas als sicher an und denkt von dort aus weiter.",
     "example": "Wir gehen von einer weiterhin positiven Entwicklung aus.",
     "verb": {
       "infinitiv": "ausgehen von",
@@ -5224,7 +5224,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "منتفی دانستن / مستثنی کردن",
-    "definition": "Man macht etwas unmöglich oder lässt es gar nicht erst zu. „Ich ausschließe gerne.“",
+    "definition": "Man macht etwas unmöglich oder lässt es gar nicht erst zu.",
     "example": "Technische Fehler können wir im Vorfeld nie ganz ausschließen.",
     "verb": {
       "infinitiv": "ausschließen",
@@ -5237,7 +5237,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تأثیر گذاشتن (بر چیزی)",
-    "definition": "Etwas hat spürbare Folgen für eine andere Sache oder Person. „Ich auswirke gerne.“",
+    "definition": "Etwas hat spürbare Folgen für eine andere Sache oder Person.",
     "example": "Die neue Regelung wirkt sich direkt auf unser tägliches Budget aus.",
     "verb": {
       "infinitiv": "auswirken",
@@ -5254,7 +5254,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "طرفداری کردن / حمایت کردن",
-    "definition": "Man findet einen Vorschlag gut und unterstützt ihn aktiv. „Ich befürworte gerne.“",
+    "definition": "Man findet einen Vorschlag gut und unterstützt ihn aktiv.",
     "example": "Viele Bürger befürworten den Ausbau des öffentlichen Nahverkehrs.",
     "verb": {
       "infinitiv": "befürworten",
@@ -5267,7 +5267,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "محدود کردن",
-    "definition": "Man setzt eine feste Grenze, damit etwas nicht weiter wächst. „Man kann begrenzen.“",
+    "definition": "Man setzt eine feste Grenze, damit etwas nicht weiter wächst.",
     "example": "Wir müssen die Ausgaben im laufenden Monat strikt begrenzen.",
     "verb": {
       "infinitiv": "begrenzen",
@@ -5280,7 +5280,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "حفظ کردن / ادامه دادن",
-    "definition": "Man führt eine bestehende Methode oder Regel unverändert weiter. „Man kann beibehalten.“",
+    "definition": "Man führt eine bestehende Methode oder Regel unverändert weiter.",
     "example": "Wir sollten diesen bewährten Prozess im Betrieb beibehalten.",
     "verb": {
       "infinitiv": "beibehalten",
@@ -5293,7 +5293,7 @@
     "wordType": "verb",
     "topic": "technik",
     "persian": "تسریع کردن / سرعت بخشیدن",
-    "definition": "Man macht einen Ablauf deutlich schneller. „Man kann beschleunigen.“",
+    "definition": "Man macht einen Ablauf deutlich schneller.",
     "example": "Neue Software-Tools können die täglichen Arbeitsabläufe beschleunigen.",
     "verb": {
       "infinitiv": "beschleunigen",
@@ -5306,7 +5306,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "اصرار کردن (بر چیزی)",
-    "definition": "Man verlangt sehr bestimmt, dass etwas genau so erfüllt wird. „Ich bestehen auf gerne.“",
+    "definition": "Man verlangt sehr bestimmt, dass etwas genau so erfüllt wird.",
     "example": "Der Kunde besteht auf einer schriftlichen Bestätigung der Vereinbarung.",
     "verb": {
       "infinitiv": "bestehen auf",
@@ -5319,7 +5319,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "از پس چیزی برآمدن / مدیریت کردن",
-    "definition": "Man schafft eine schwierige Aufgabe oder Krise erfolgreich. „Ich bewältige gerne.“",
+    "definition": "Man schafft eine schwierige Aufgabe oder Krise erfolgreich.",
     "example": "Gemeinsam können wir auch dieses anspruchsvolle Projekt bewältigen.",
     "verb": {
       "infinitiv": "bewältigen",
@@ -5332,7 +5332,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "شک داشتن / تردید داشتن",
-    "definition": "Man ist sich bei etwas unsicher und hält es für unwahrscheinlich. „Ich bezweifele gerne.“",
+    "definition": "Man ist sich bei etwas unsicher und hält es für unwahrscheinlich.",
     "example": "Ich bezweifle sehr, dass dieser unvorbereitete Plan funktioniert.",
     "verb": {
       "infinitiv": "bezweifeln",
@@ -5345,7 +5345,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "دلیل آوردن / توجیه کردن",
-    "definition": "Man nennt Gründe für eine Entscheidung oder Aussage. „Man kann begründen.“",
+    "definition": "Man nennt Gründe für eine Entscheidung oder Aussage.",
     "example": "Können Sie Ihre Entscheidung in wenigen Sätzen begründen?",
     "verb": {
       "infinitiv": "begründen",
@@ -5363,7 +5363,7 @@
     "wordType": "verb",
     "topic": "bildung",
     "persian": "ارزیابی کردن / قضاوت کردن",
-    "definition": "Man prüft etwas genau. Danach bildet man sich eine Meinung darüber. „Man kann beurteilen.“",
+    "definition": "Man prüft etwas genau. Danach bildet man sich eine Meinung darüber.",
     "example": "Der Gutachter muss den Zustand des Gebäudes fachgerecht beurteilen.",
     "verb": {
       "infinitiv": "beurteilen",
@@ -5376,7 +5376,7 @@
     "wordType": "verb",
     "topic": "bildung",
     "persian": "توضیح دادن / شرح دادن",
-    "definition": "Man erklärt schwierige Zusammenhänge Schritt für Schritt und verständlich. „Man kann darlegen.“",
+    "definition": "Man erklärt schwierige Zusammenhänge Schritt für Schritt und verständlich.",
     "example": "Der Entwickler legte seine Sicherheitsarchitektur im Detail dar.",
     "verb": {
       "infinitiv": "darlegen",
@@ -5394,7 +5394,7 @@
     "wordType": "verb",
     "topic": "arbeit",
     "persian": "انجام دادن / اجرا کردن",
-    "definition": "Man setzt eine geplante Aktion oder Untersuchung praktisch um. „Man kann durchführen.“",
+    "definition": "Man setzt eine geplante Aktion oder Untersuchung praktisch um.",
     "example": "Das Labor wird die Qualitätsprüfung morgen früh durchführen.",
     "verb": {
       "infinitiv": "durchführen",
@@ -5407,7 +5407,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "اعتراف کردن",
-    "definition": "Man gibt offen zu, dass man einen Fehler gemacht hat. „Man kann eingestehen.“",
+    "definition": "Man gibt offen zu, dass man einen Fehler gemacht hat.",
     "example": "Er musste sich schließlich eingestehen, dass die Kalkulation falsch war.",
     "verb": {
       "infinitiv": "eingestehen",
@@ -5420,7 +5420,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "محدود کردن / کاهش دادن",
-    "definition": "Man verringert bewusst die Menge oder die Freiheit von etwas. „Man kann einschränken.“",
+    "definition": "Man verringert bewusst die Menge oder die Freiheit von etwas.",
     "example": "Wir müssen die unnötigen Ausgaben im Betrieb einschränken.",
     "verb": {
       "infinitiv": "einschränken",
@@ -5433,7 +5433,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "ارزیابی کردن / برآورد کردن",
-    "definition": "Man bewertet eine Lage oder ein Risiko aus eigener Erfahrung. „Ich einschätze gerne.“",
+    "definition": "Man bewertet eine Lage oder ein Risiko aus eigener Erfahrung.",
     "example": "Es ist im Moment schwer einzuschätzen, wie der Markt reagiert.",
     "verb": {
       "infinitiv": "einschätzen",
@@ -5449,7 +5449,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "اعتراض کردن / ایراد گرفتن",
-    "definition": "Man bringt in einer Diskussion ein Gegenargument vor. „Ich einwende gerne.“",
+    "definition": "Man bringt in einer Diskussion ein Gegenargument vor.",
     "example": "Gegen diesen durchdachten Vorschlag lässt sich kaum etwas einwenden.",
     "verb": {
       "infinitiv": "einwenden",
@@ -5462,7 +5462,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "رضایت دادن / موافقت کردن",
-    "definition": "Offiziell Ja sagen zu einem Plan oder Vertrag. „Ich einwillige gerne.“",
+    "definition": "Offiziell Ja sagen zu einem Plan oder Vertrag.",
     "example": "Sie hat nach kurzer Bedenkzeit in die Vertragsänderung eingewilligt.",
     "verb": {
       "infinitiv": "einwilligen",
@@ -5475,7 +5475,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تکمیل کردن",
-    "definition": "Man macht etwas vollständig, indem man fehlende Teile hinzufügt. „Man kann ergänzen.“",
+    "definition": "Man macht etwas vollständig, indem man fehlende Teile hinzufügt.",
     "example": "Möchten Sie diesem Protokoll noch weitere Punkte ergänzen?",
     "verb": {
       "infinitiv": "ergänzen",
@@ -5488,7 +5488,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "در نظر گرفتن / سنجیدن",
-    "definition": "Man denkt gründlich über verschiedene Möglichkeiten nach. „Ich erwäge gerne.“",
+    "definition": "Man denkt gründlich über verschiedene Möglichkeiten nach.",
     "example": "Wir erwägen derzeit die Anschaffung eines neuen Serversystems.",
     "verb": {
       "infinitiv": "erwägen",
@@ -5504,7 +5504,7 @@
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "به دست آوردن / کسب کردن",
-    "definition": "Man bekommt etwas durch Kauf, Arbeit oder Lernen. „Ich erwerbe gerne.“",
+    "definition": "Man bekommt etwas durch Kauf, Arbeit oder Lernen.",
     "example": "Er hat im Laufe der Jahre fundierte IT-Kenntnisse erworben.",
     "verb": {
       "infinitiv": "erwerben",
@@ -5521,7 +5521,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "به موقع بودن / مناسب افتادن",
-    "definition": "Etwas passiert genau zum richtigen, günstigen Zeitpunkt. „Ich gelegen kommen gerne.“",
+    "definition": "Etwas passiert genau zum richtigen, günstigen Zeitpunkt.",
     "example": "Deine Unterstützung bei der Vorbereitung kommt mir sehr gelegen.",
     "verb": {
       "infinitiv": "gelegen kommen",
@@ -5534,7 +5534,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تضمین کردن",
-    "definition": "Man sorgt dafür, dass ein bestimmter Zustand sicher vorhanden ist. „Man kann gewährleisten.“",
+    "definition": "Man sorgt dafür, dass ein bestimmter Zustand sicher vorhanden ist.",
     "example": "Die Sicherheitsmaßnahmen gewährleisten den Schutz aller Daten.",
     "verb": {
       "infinitiv": "gewährleisten",
@@ -5550,7 +5550,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "برجسته کردن / تأکید کردن",
-    "definition": "Man betont einen bestimmten Punkt besonders und macht ihn sichtbar. „Man kann hervorheben.“",
+    "definition": "Man betont einen bestimmten Punkt besonders und macht ihn sichtbar.",
     "example": "Ich möchte diesen zentralen Punkt in der Präsentation hervorheben.",
     "verb": {
       "infinitiv": "hervorheben",
@@ -5563,7 +5563,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "ثابت کردن / اثبات کردن",
-    "definition": "Man belegt mit Fakten oder Beweisen, dass eine Aussage stimmt. „Ich nachweise gerne.“",
+    "definition": "Man belegt mit Fakten oder Beweisen, dass eine Aussage stimmt.",
     "example": "Sie müssen Ihre Qualifikation durch Zeugnisse schriftlich nachweisen.",
     "verb": {
       "infinitiv": "nachweisen",
@@ -5576,7 +5576,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "شکست خوردن",
-    "definition": "Man erreicht ein Ziel nicht, das man sich vorgenommen hatte. „Ich scheitere gerne.“",
+    "definition": "Man erreicht ein Ziel nicht, das man sich vorgenommen hatte.",
     "example": "Das Verhandlungsprojekt ist leider an zu hohen Forderungen gescheitert.",
     "verb": {
       "infinitiv": "scheitern",
@@ -5594,7 +5594,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "اطمینان حاصل کردن / تأمین کردن",
-    "definition": "Man sorgt dafür, dass etwas ohne Unterbrechung funktioniert. „Ich sicherstelle gerne.“",
+    "definition": "Man sorgt dafür, dass etwas ohne Unterbrechung funktioniert.",
     "example": "Wir müssen das tägliche Backup aller Daten unbedingt sicherstellen.",
     "verb": {
       "infinitiv": "sicherstellen",
@@ -5607,7 +5607,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بازنگری کردن / دوباره فکر کردن",
-    "definition": "Man denkt noch einmal kritisch über eine Entscheidung nach. „Ich überdenke gerne.“",
+    "definition": "Man denkt noch einmal kritisch über eine Entscheidung nach.",
     "example": "Wir müssen unsere Strategie angesichts der Ereignisse überdenken.",
     "verb": {
       "infinitiv": "überdenken",
@@ -5620,7 +5620,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "مطابقت داشتن / هم‌خوانی داشتن",
-    "definition": "Zwei Meinungen oder Inhalte sind genau gleich. „Ich übereinstimme gerne.“",
+    "definition": "Zwei Meinungen oder Inhalte sind genau gleich.",
     "example": "Seine Angaben stimmen exakt mit den vorliegenden Daten überein.",
     "verb": {
       "infinitiv": "übereinstimmen",
@@ -5633,7 +5633,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "فراتر از توان بودن",
-    "definition": "Man verlangt mehr, als jemand schaffen kann. „Ich überfordere gerne.“",
+    "definition": "Man verlangt mehr, als jemand schaffen kann.",
     "example": "Zu viele parallele Aufgaben können Mitarbeiter schnell überfordern.",
     "verb": {
       "infinitiv": "überfordern",
@@ -5646,7 +5646,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "عملی کردن / اجرایی کردن",
-    "definition": "Man macht aus einer Idee oder einem Plan etwas Praktisches. „Man kann umsetzen.“",
+    "definition": "Man macht aus einer Idee oder einem Plan etwas Praktisches.",
     "example": "Wir möchten die geplanten Prozessverbesserungen sofort umsetzen.",
     "verb": {
       "infinitiv": "umsetzen",
@@ -5659,7 +5659,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "کم‌اهمیت جلوه دادن / بی‌خطر جلوه دادن",
-    "definition": "Man stellt ein Problem als kleiner dar, als es wirklich ist. „Man kann verharmlosen.“",
+    "definition": "Man stellt ein Problem als kleiner dar, als es wirklich ist.",
     "example": "Man darf die Sicherheitsrisiken im Netzwerk keineswegs verharmlosen.",
     "verb": {
       "infinitiv": "verharmlosen",
@@ -5676,7 +5676,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "نادیده گرفتن / غفلت کردن",
-    "definition": "Man kümmert sich zu wenig um etwas, aus Zeitmangel oder Desinteresse. „Ich vernachlässige gerne.“",
+    "definition": "Man kümmert sich zu wenig um etwas, aus Zeitmangel oder Desinteresse.",
     "example": "Bei all dem Arbeitsstress sollte man seine Gesundheit nicht vernachlässigen.",
     "verb": {
       "infinitiv": "vernachlässigen",
@@ -5689,7 +5689,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "توافق کردن",
-    "definition": "Man legt nach einem Gespräch einen festen Termin oder feste Bedingungen fest. „Ich vereinbare gerne.“",
+    "definition": "Man legt nach einem Gespräch einen festen Termin oder feste Bedingungen fest.",
     "example": "Wir müssen einen neuen Termin für das Beratungsgespräch vereinbaren.",
     "verb": {
       "infinitiv": "vereinbaren",
@@ -5702,7 +5702,7 @@
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "در اختیار داشتن",
-    "definition": "Man besitzt etwas Wertvolles, zum Beispiel Wissen oder Geld. Man kann frei darüber entscheiden. „Ich verfügen über gerne.“",
+    "definition": "Man besitzt etwas Wertvolles, zum Beispiel Wissen oder Geld. Man kann frei darüber entscheiden.",
     "example": "Das Institut verfügt über modernste technische Ausstattungen.",
     "verb": {
       "infinitiv": "verfügen über",
@@ -5715,7 +5715,7 @@
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "مذاکره کردن",
-    "definition": "Man führt Gespräche, um sich mit anderen zu einigen. „Ich verhandele gerne.“",
+    "definition": "Man führt Gespräche, um sich mit anderen zu einigen.",
     "example": "Die beiden Firmen verhandeln derzeit über den Verkaufspreis.",
     "verb": {
       "infinitiv": "verhandeln",
@@ -5728,7 +5728,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "به تأخیر انداختن",
-    "definition": "Man macht, dass ein Ablauf später beginnt oder langsamer wird. „Man kann verzögern.“",
+    "definition": "Man macht, dass ein Ablauf später beginnt oder langsamer wird.",
     "example": "Lieferschwierigkeiten können die Fertigstellung des Projekts verzögern.",
     "verb": {
       "infinitiv": "verzögern",
@@ -5744,7 +5744,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "درک کردن / متوجه شدن",
-    "definition": "Man bemerkt etwas bewusst mit den Augen oder Ohren. Oder man nutzt eine Chance oder einen Termin. „Ich wahrnehme gerne.“",
+    "definition": "Man bemerkt etwas bewusst mit den Augen oder Ohren. Oder man nutzt eine Chance oder einen Termin.",
     "example": "Er hat den vereinbarten Beratungstermin pünktlich wahrgenommen.",
     "verb": {
       "infinitiv": "wahrnehmen",
@@ -5757,7 +5757,7 @@
     "wordType": "verb",
     "topic": "bildung",
     "persian": "خلاصه کردن",
-    "definition": "Man gibt die wichtigsten Punkte eines Textes in wenigen Sätzen wieder. „Man kann zusammenfassen.“",
+    "definition": "Man gibt die wichtigsten Punkte eines Textes in wenigen Sätzen wieder.",
     "example": "Ich möchte die Kernpunkte des Berichts kurz zusammenfassen.",
     "verb": {
       "infinitiv": "zusammenfassen",
@@ -5770,7 +5770,7 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "صادق بودن / مصداق داشتن",
-    "definition": "Etwas ist wahr und passt genau auf eine Person oder Situation. „Man kann zutreffen.“",
+    "definition": "Etwas ist wahr und passt genau auf eine Person oder Situation.",
     "example": "Diese Beschreibung trifft genau auf unser aktuelles Problem zu.",
     "verb": {
       "infinitiv": "zutreffen",
@@ -5783,7 +5783,7 @@
     "wordType": "verb",
     "topic": "umwelt",
     "persian": "باریدن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „regnen“, Wasser in Tropfen aus den Wolken fallen lassen.",
     "verb": {
       "infinitiv": "regnen",
       "praeteritum": "regnete",
@@ -5798,14 +5798,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "Wasser in Tropfen aus den Wolken fallen lassen. „Ich regne gerne.“"
+    "definition": "Wasser in Tropfen aus den Wolken fallen lassen."
   },
   {
     "id": "k156",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "فرو ریخته",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „befallen“, über jemanden hereingebrochen, befallen (Partizip).",
     "verb": {
       "infinitiv": "befallen",
       "praeteritum": "befiel",
@@ -5820,14 +5820,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "über jemanden hereingebrochen, befallen (Partizip). „Ich befalle gerne.“"
+    "definition": "über jemanden hereingebrochen, befallen (Partizip)."
   },
   {
     "id": "k196",
     "wordType": "verb",
     "topic": "wohnen",
     "persian": "بافتن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „stricken“, (engl.) stricken.",
     "verb": {
       "infinitiv": "stricken",
       "praeteritum": "strickte",
@@ -5845,7 +5845,7 @@
     "synonyms": [
       "lismen"
     ],
-    "definition": "(engl.) stricken. „Das Wort 'stricken' stammt aus dem Englischen.“"
+    "definition": "(engl.) stricken."
   },
   {
     "id": "k220",
@@ -5871,14 +5871,14 @@
       "faulen",
       "verfaulen"
     ],
-    "definition": "(engl.) verfaulen, verrotten. „Das Wort 'rotten' stammt aus dem Englischen.“"
+    "definition": "(engl.) verfaulen, verrotten."
   },
   {
     "id": "k314",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "آزار دادن",
-    "example": "Es nervt mich.",
+    "example": "In diesem Zusammenhang bedeutet „nerven“, jemanden ärgern, reizen.",
     "verb": {
       "infinitiv": "nerven",
       "praeteritum": "nervte",
@@ -5912,7 +5912,7 @@
       "verärgern",
       "ärgern"
     ],
-    "definition": "jemanden ärgern, reizen. „Man kann nerven.“"
+    "definition": "jemanden ärgern, reizen."
   },
   {
     "id": "k389",
@@ -5934,7 +5934,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "etwas krumm machen. „Man kann biegen.“"
+    "definition": "etwas krumm machen."
   },
   {
     "id": "k405",
@@ -5956,7 +5956,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "retten, in Sicherheit bringen. „Man kann bergen.“"
+    "definition": "retten, in Sicherheit bringen."
   },
   {
     "id": "k437",
@@ -5978,7 +5978,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "Text von einer Sprache in eine andere übertragen. „Man kann übersetzen.“"
+    "definition": "Text von einer Sprache in eine andere übertragen."
   },
   {
     "id": "k450",
@@ -6006,14 +6006,14 @@
       "es hat",
       "haben"
     ],
-    "definition": "existieren, vorhanden sein. „Man kann sein.“"
+    "definition": "existieren, vorhanden sein."
   },
   {
     "id": "k452",
     "wordType": "verb",
     "topic": "umwelt",
     "persian": "کاشتن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „pflanzen“, einen Setzling in die Erde setzen.",
     "verb": {
       "infinitiv": "pflanzen",
       "praeteritum": "pflanzte",
@@ -6033,14 +6033,14 @@
       "nasführen",
       "verarschen"
     ],
-    "definition": "einen Setzling in die Erde setzen. „Ich pflanze gerne.“"
+    "definition": "einen Setzling in die Erde setzen."
   },
   {
     "id": "k475",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "وزن کردن",
-    "example": "Vom Wiegen wird die Sau nicht fett",
+    "example": "In diesem Zusammenhang bedeutet „wiegen“, das Gewicht von etwas bestimmen.",
     "verb": {
       "infinitiv": "wiegen",
       "praeteritum": "wog",
@@ -6055,7 +6055,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "das Gewicht von etwas bestimmen. „Man kann wiegen.“"
+    "definition": "das Gewicht von etwas bestimmen."
   },
   {
     "id": "k476",
@@ -6082,14 +6082,14 @@
       "wiegen",
       "überlegen"
     ],
-    "definition": "das Gewicht prüfen, abwägen. „Man kann wägen.“"
+    "definition": "das Gewicht prüfen, abwägen."
   },
   {
     "id": "k487",
     "wordType": "verb",
     "topic": "umwelt",
     "persian": "لاشه‌خواری کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „aasen“, Aas fressen.",
     "verb": {
       "infinitiv": "aasen",
       "praeteritum": "aaste",
@@ -6104,7 +6104,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "Aas fressen. „Ich aase gerne.“"
+    "definition": "Aas fressen."
   },
   {
     "id": "k517",
@@ -6126,7 +6126,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "einen Betrag entrichten. „Man kann zahlen.“"
+    "definition": "einen Betrag entrichten."
   },
   {
     "id": "k518",
@@ -6153,14 +6153,14 @@
       "rechnen",
       "verlassen"
     ],
-    "definition": "die Anzahl bestimmen. „Man kann zählen.“"
+    "definition": "die Anzahl bestimmen."
   },
   {
     "id": "k528",
     "wordType": "verb",
     "topic": "arbeit",
     "persian": "انجام دادن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „abarbeiten“, Arbeit nach und nach erledigen.",
     "verb": {
       "infinitiv": "abarbeiten",
       "praeteritum": "arbeitete ab",
@@ -6180,14 +6180,14 @@
       "sich abrackern",
       "stark anstrengen"
     ],
-    "definition": "Arbeit nach und nach erledigen. „Man kann abarbeiten.“"
+    "definition": "Arbeit nach und nach erledigen."
   },
   {
     "id": "k541",
     "wordType": "verb",
     "topic": "technik",
     "persian": "تزئین کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „beschlagen“, mit Beschlag versehen; (Pferd) beschlagen.",
     "verb": {
       "infinitiv": "beschlagen",
       "praeteritum": "beschlug",
@@ -6202,14 +6202,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit Beschlag versehen; (Pferd) beschlagen. „Man kann beschlagen.“"
+    "definition": "mit Beschlag versehen; (Pferd) beschlagen."
   },
   {
     "id": "k542",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "جان بخشیدن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „beseelen“, mit Seele/Leibhaftigkeit erfüllen.",
     "verb": {
       "infinitiv": "beseelen",
       "praeteritum": "beseelte",
@@ -6224,7 +6224,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit Seele/Leibhaftigkeit erfüllen. „Man kann beseelen.“"
+    "definition": "mit Seele/Leibhaftigkeit erfüllen."
   },
   {
     "id": "k556",
@@ -6246,14 +6246,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "etwas völlig kaputt machen. „Ich zerstöre gerne.“"
+    "definition": "etwas völlig kaputt machen."
   },
   {
     "id": "k562",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بازگرداندن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „zurückbringen“, an den Ursprungsort bringen.",
     "verb": {
       "infinitiv": "zurückbringen",
       "praeteritum": "brachte zurück",
@@ -6268,14 +6268,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "an den Ursprungsort bringen. „Man kann zurückbringen.“"
+    "definition": "an den Ursprungsort bringen."
   },
   {
     "id": "k574",
     "wordType": "verb",
     "topic": "umwelt",
     "persian": "مه‌آلود کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „nebeln“, mit Nebel umhüllen.",
     "verb": {
       "infinitiv": "nebeln",
       "praeteritum": "nebelte",
@@ -6290,14 +6290,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit Nebel umhüllen. „Man kann nebeln.“"
+    "definition": "mit Nebel umhüllen."
   },
   {
     "id": "k585",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "دزدیدن",
-    "example": "1931, Gebhard Mehring, Schrift und Schrifttum, Silberburg-Verlag, page 13",
+    "example": "In diesem Zusammenhang bedeutet „rauben“, mit Gewalt wegnehmen.",
     "verb": {
       "infinitiv": "rauben",
       "praeteritum": "raubte",
@@ -6312,14 +6312,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit Gewalt wegnehmen. „Man kann rauben.“"
+    "definition": "mit Gewalt wegnehmen."
   },
   {
     "id": "k610",
     "wordType": "verb",
     "topic": "technik",
     "persian": "چسباندن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „kitten“, mit Kitt reparieren.",
     "verb": {
       "infinitiv": "kitten",
       "praeteritum": "kittete",
@@ -6334,7 +6334,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit Kitt reparieren. „Man kann kitten.“"
+    "definition": "mit Kitt reparieren."
   },
   {
     "id": "k638",
@@ -6361,14 +6361,14 @@
       "rennen",
       "stürmen"
     ],
-    "definition": "(engl.) eilen, sich beeilen. „Das Wort 'hasten' stammt aus dem Englischen.“"
+    "definition": "(engl.) eilen, sich beeilen."
   },
   {
     "id": "k678",
     "wordType": "verb",
     "topic": "umwelt",
     "persian": "ددان کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „eggen“, den Boden mit der Egge bearbeiten.",
     "verb": {
       "infinitiv": "eggen",
       "praeteritum": "eggte",
@@ -6383,14 +6383,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "den Boden mit der Egge bearbeiten. „Man kann eggen.“"
+    "definition": "den Boden mit der Egge bearbeiten."
   },
   {
     "id": "k704",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "ارج نهادن",
-    "example": "jemanden eines Blickes würdigen",
+    "example": "In diesem Zusammenhang bedeutet „würdigen“, achtend anerkennen.",
     "verb": {
       "infinitiv": "würdigen",
       "praeteritum": "würdigte",
@@ -6405,7 +6405,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "achtend anerkennen. „Ich würdige gerne.“"
+    "definition": "achtend anerkennen."
   },
   {
     "id": "k707",
@@ -6434,7 +6434,7 @@
       "vereinen",
       "übereinkommen"
     ],
-    "definition": "(veraltet) einen, einen machen. „Man kann einen.“"
+    "definition": "(veraltet) einen, einen machen."
   },
   {
     "id": "k755",
@@ -6456,14 +6456,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit Klebstoff verbinden. „Ich klebe gerne.“"
+    "definition": "mit Klebstoff verbinden."
   },
   {
     "id": "k756",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "به هم چسباندن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „zusammenkleben“, zwei Teile mit Klebstoff verbinden.",
     "verb": {
       "infinitiv": "zusammenkleben",
       "praeteritum": "klebte zusammen",
@@ -6478,7 +6478,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "zwei Teile mit Klebstoff verbinden. „Ich zusammenklebe gerne.“"
+    "definition": "zwei Teile mit Klebstoff verbinden."
   },
   {
     "id": "k766",
@@ -6500,7 +6500,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "(veraltet) regte, regen (Präteritum). „Ich rege gerne.“"
+    "definition": "(veraltet) regte, regen (Präteritum)."
   },
   {
     "id": "k926",
@@ -6522,14 +6522,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "etwas zu Ende führen. „Man kann beenden.“"
+    "definition": "etwas zu Ende führen."
   },
   {
     "id": "k936",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تحقیر کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „verachten“, jemanden tief herabwürdigen.",
     "verb": {
       "infinitiv": "verachten",
       "praeteritum": "verachtete",
@@ -6544,14 +6544,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden tief herabwürdigen. „Ich verachte gerne.“"
+    "definition": "jemanden tief herabwürdigen."
   },
   {
     "id": "k937",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بیزار بودن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „verabscheuen“, jemanden/etwas zutiefst hassen.",
     "verb": {
       "infinitiv": "verabscheuen",
       "praeteritum": "verabscheute",
@@ -6566,14 +6566,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden/etwas zutiefst hassen. „Ich verabscheue gerne.“"
+    "definition": "jemanden/etwas zutiefst hassen."
   },
   {
     "id": "k942",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "سیر کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „sättigen“, den Hunger stillen.",
     "verb": {
       "infinitiv": "sättigen",
       "praeteritum": "sättigte",
@@ -6588,14 +6588,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "den Hunger stillen. „Ich sättige gerne.“"
+    "definition": "den Hunger stillen."
   },
   {
     "id": "k991",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بودن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „dasein“, vorhanden sein, existieren.",
     "verb": {
       "infinitiv": "dasein",
       "praeteritum": "",
@@ -6610,14 +6610,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "vorhanden sein, existieren. „Ich daseie gerne.“"
+    "definition": "vorhanden sein, existieren."
   },
   {
     "id": "k1055",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "دوست داشتن",
-    "example": "Ich liebe dich.",
+    "example": "In diesem Zusammenhang bedeutet „lieben“, jemanden innig mögen.",
     "verb": {
       "infinitiv": "lieben",
       "praeteritum": "liebte",
@@ -6632,14 +6632,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden innig mögen. „Ich liebe gerne.“"
+    "definition": "jemanden innig mögen."
   },
   {
     "id": "k1070",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "آمیزش کردن",
-    "example": "Wie klug mein Rat: ich schiebe meinen Dicken\nIn dein bemoostes Tor – man nennt das Ficken.",
+    "example": "In diesem Zusammenhang bedeutet „ficken“, (umg.) geschlechtlich verkehren.",
     "verb": {
       "infinitiv": "ficken",
       "praeteritum": "fickte",
@@ -6677,14 +6677,14 @@
       "stoßen",
       "vögeln"
     ],
-    "definition": "(umg.) geschlechtlich verkehren. „Man kann ficken.“"
+    "definition": "(umg.) geschlechtlich verkehren."
   },
   {
     "id": "k1077",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "سرفه کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „husten“, rückartig Luft ausstoßen.",
     "verb": {
       "infinitiv": "husten",
       "praeteritum": "hustete",
@@ -6699,14 +6699,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "rückartig Luft ausstoßen. „Man kann husten.“"
+    "definition": "rückartig Luft ausstoßen."
   },
   {
     "id": "k1100",
     "wordType": "verb",
     "topic": "arbeit",
     "persian": "کار کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „werken“, arbeiten, werken.",
     "verb": {
       "infinitiv": "werken",
       "praeteritum": "werkte",
@@ -6728,14 +6728,14 @@
       "schuften",
       "werkeln"
     ],
-    "definition": "arbeiten, werken. „Ich werke gerne.“"
+    "definition": "arbeiten, werken."
   },
   {
     "id": "k1101",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "فلرت کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „flirten“, (engl.) flirten, kokettieren.",
     "verb": {
       "infinitiv": "flirten",
       "praeteritum": "flirtete",
@@ -6750,14 +6750,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "(engl.) flirten, kokettieren. „Das Wort 'flirten' stammt aus dem Englischen.“"
+    "definition": "(engl.) flirten, kokettieren."
   },
   {
     "id": "k1102",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "بالا رفتن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „klimmen“, (veraltet) klimmen, klettern.",
     "verb": {
       "infinitiv": "klimmen",
       "praeteritum": "klomm",
@@ -6775,14 +6775,14 @@
     "synonyms": [
       "klettern"
     ],
-    "definition": "(veraltet) klimmen, klettern. „Ich klimme gerne.“"
+    "definition": "(veraltet) klimmen, klettern."
   },
   {
     "id": "k1103",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "آزار دادن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „plagen“, jemanden quälen, belasten.",
     "verb": {
       "infinitiv": "plagen",
       "praeteritum": "plagte",
@@ -6797,14 +6797,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "jemanden quälen, belasten. „Ich plage gerne.“"
+    "definition": "jemanden quälen, belasten."
   },
   {
     "id": "k1104",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "ترسیدن",
-    "example": "Ein Neger mit Gazelle zagt im Regen nie. [a palindrome]",
+    "example": "In diesem Zusammenhang bedeutet „zagen“, verzagt sein, zögern.",
     "verb": {
       "infinitiv": "zagen",
       "praeteritum": "zagte",
@@ -6823,7 +6823,7 @@
       "bangen",
       "zögern"
     ],
-    "definition": "verzagt sein, zögern. „Ich zage gerne.“"
+    "definition": "verzagt sein, zögern."
   },
   {
     "id": "k1105",
@@ -6845,14 +6845,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "etwas tiefer machen; sich einarbeiten. „Man kann vertiefen.“"
+    "definition": "etwas tiefer machen; sich einarbeiten."
   },
   {
     "id": "k1120",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "سفت کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „straffen“, spannen, straff ziehen.",
     "verb": {
       "infinitiv": "straffen",
       "praeteritum": "straffte",
@@ -6867,14 +6867,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "spannen, straff ziehen. „Man kann straffen.“"
+    "definition": "spannen, straff ziehen."
   },
   {
     "id": "k1172",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "روزه گرفتن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „fasten“, (engl.) fasten, enthalten.",
     "verb": {
       "infinitiv": "fasten",
       "praeteritum": "fastete",
@@ -6889,14 +6889,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "(engl.) fasten, enthalten. „Das Wort 'fasten' stammt aus dem Englischen.“"
+    "definition": "(engl.) fasten, enthalten."
   },
   {
     "id": "k1201",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "مدفوع کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „scheissen“, (umg.) den Stuhl entleeren; fluchen.",
     "verb": {
       "infinitiv": "scheissen",
       "praeteritum": "schiss",
@@ -6911,14 +6911,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "(umg.) den Stuhl entleeren; fluchen. „Man kann scheissen.“"
+    "definition": "(umg.) den Stuhl entleeren; fluchen."
   },
   {
     "id": "k1207",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "بالا رفتن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „klettern“, sich an etwas hochbewegen.",
     "verb": {
       "infinitiv": "klettern",
       "praeteritum": "kletterte",
@@ -6933,14 +6933,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "sich an etwas hochbewegen. „Ich klettere gerne.“"
+    "definition": "sich an etwas hochbewegen."
   },
   {
     "id": "k1226",
     "wordType": "verb",
     "topic": "wohnen",
     "persian": "اجاره کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „mieten“, gegen Zahlung nutzen.",
     "verb": {
       "infinitiv": "mieten",
       "praeteritum": "mietete",
@@ -6955,7 +6955,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "gegen Zahlung nutzen. „Ich miete gerne.“"
+    "definition": "gegen Zahlung nutzen."
   },
   {
     "id": "k1281",
@@ -6977,7 +6977,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "zu jemandem/einer Sache passen. „Man kann gehören.“"
+    "definition": "zu jemandem/einer Sache passen."
   },
   {
     "id": "k1283",
@@ -7002,14 +7002,14 @@
     "synonyms": [
       "strählen"
     ],
-    "definition": "mit dem Kamm entwirren. „Man kann kämmen.“"
+    "definition": "mit dem Kamm entwirren."
   },
   {
     "id": "k1288",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بزرگ شدن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „erwachsen“, aus dem Kindesalter herauswachsen.",
     "verb": {
       "infinitiv": "erwachsen",
       "praeteritum": "erwuchs",
@@ -7027,14 +7027,14 @@
     "synonyms": [
       "entstehen"
     ],
-    "definition": "aus dem Kindesalter herauswachsen. „Ich erwachse gerne.“"
+    "definition": "aus dem Kindesalter herauswachsen."
   },
   {
     "id": "k1291",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بالا رفتن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „auswachsen“, aufhören zu wachsen.",
     "verb": {
       "infinitiv": "auswachsen",
       "praeteritum": "wuchs aus",
@@ -7055,14 +7055,14 @@
       "sich entwickeln [zu]",
       "sich normalisieren"
     ],
-    "definition": "aufhören zu wachsen. „Ich auswachse gerne.“"
+    "definition": "aufhören zu wachsen."
   },
   {
     "id": "k1292",
     "wordType": "verb",
     "topic": "umwelt",
     "persian": "جوانه زدن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „keimen“, einen Trieb bilden.",
     "verb": {
       "infinitiv": "keimen",
       "praeteritum": "keimte",
@@ -7083,14 +7083,14 @@
       "sich bilden",
       "sprießen"
     ],
-    "definition": "einen Trieb bilden. „Man kann keimen.“"
+    "definition": "einen Trieb bilden."
   },
   {
     "id": "k1294",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "برافراشتن",
-    "example": "Anklage erheben",
+    "example": "In diesem Zusammenhang bedeutet „erheben“, heben, erhöhen.",
     "verb": {
       "infinitiv": "erheben",
       "praeteritum": "erhob",
@@ -7116,7 +7116,7 @@
       "vorbringen",
       "widersetzen"
     ],
-    "definition": "heben, erhöhen. „Man kann erheben.“"
+    "definition": "heben, erhöhen."
   },
   {
     "id": "k1295",
@@ -7142,14 +7142,14 @@
       "sterben",
       "verscheiden"
     ],
-    "definition": "(gehoben) sterben. „Ich versterbe gerne.“"
+    "definition": "(gehoben) sterben."
   },
   {
     "id": "k1382",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "گریستن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „weinen“, Tränen vergießen.",
     "verb": {
       "infinitiv": "weinen",
       "praeteritum": "weinte",
@@ -7171,7 +7171,7 @@
       "kreischen",
       "wimmern"
     ],
-    "definition": "Tränen vergießen. „Ich weine gerne.“"
+    "definition": "Tränen vergießen."
   },
   {
     "id": "k1383",
@@ -7193,7 +7193,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "laut rufen. „Ich schreie gerne.“"
+    "definition": "laut rufen."
   },
   {
     "id": "k1385",
@@ -7218,14 +7218,14 @@
     "synonyms": [
       "sprechen"
     ],
-    "definition": "sprechen, sich äußern. „Ich rede gerne.“"
+    "definition": "sprechen, sich äußern."
   },
   {
     "id": "k1465",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "ادرار کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „pinkeln“, (umg.) die Blase entleeren.",
     "verb": {
       "infinitiv": "pinkeln",
       "praeteritum": "pinkelte",
@@ -7244,7 +7244,7 @@
       "pissen",
       "urinieren"
     ],
-    "definition": "(umg.) die Blase entleeren. „Man kann pinkeln.“"
+    "definition": "(umg.) die Blase entleeren."
   },
   {
     "id": "k1483",
@@ -7269,14 +7269,14 @@
     "synonyms": [
       "bestrafen"
     ],
-    "definition": "eine Strafe auferlegen. „Ich strafe gerne.“"
+    "definition": "eine Strafe auferlegen."
   },
   {
     "id": "k1484",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "مجازات کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „bestrafen“, mit einer Strafe belegen.",
     "verb": {
       "infinitiv": "bestrafen",
       "praeteritum": "bestrafte",
@@ -7294,7 +7294,7 @@
     "synonyms": [
       "strafen"
     ],
-    "definition": "mit einer Strafe belegen. „Man kann bestrafen.“"
+    "definition": "mit einer Strafe belegen."
   },
   {
     "id": "k1510",
@@ -7319,14 +7319,14 @@
     "synonyms": [
       "vor sich gehen"
     ],
-    "definition": "schrittweise vorgehen. „Ich vorgehe gerne.“"
+    "definition": "schrittweise vorgehen."
   },
   {
     "id": "k1522",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "آسان کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „erleichtern“, etwas leichter machen.",
     "verb": {
       "infinitiv": "erleichtern",
       "praeteritum": "erleichterte",
@@ -7341,7 +7341,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "etwas leichter machen. „Man kann erleichtern.“"
+    "definition": "etwas leichter machen."
   },
   {
     "id": "k1530",
@@ -7363,14 +7363,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "gegen eine Aussage sprechen. „Man kann widersprechen.“"
+    "definition": "gegen eine Aussage sprechen."
   },
   {
     "id": "k1532",
     "wordType": "verb",
     "topic": "technik",
     "persian": "هدایت کردن",
-    "example": "[…] es kommt ihm sicherlich Alles darauf an, sie in seine eigene, in seine Privattasche zu leiten – ich hoffe, Ihr versteht so viel von Staatsangelegenheiten, um zu begreifen, daß Das zweierlei Dinge sind, die Staatskasse und die Tasche des Ersten Consuls?\nBisher war Ulrich mit diesem Unterschied nicht ganz genau vertraut gewesen. Nach seinen dunkeln Vorstellungen über die Vortheile und Annehmlichkeiten eines Kronenträgers oder „Staatschefs“, floß so ziemlich Alles, was gesteuert, gesportelt, gehoben wurde, in die Tasche jenes beneidenswerthen Individuums und konnte von ihm ad libitum für Staatsausgaben, schöne Uniformen und menus-plaisirs verwendet werden, natürlich nach Abzug Dessen, was seine Minister, Präfecten, und Receveurs für sich zu behalten für gut fanden.",
+    "example": "In diesem Zusammenhang bedeutet „steuern“, lenken, richten.",
     "verb": {
       "infinitiv": "steuern",
       "praeteritum": "steuerte",
@@ -7409,14 +7409,14 @@
       "zwingen",
       "zähmen"
     ],
-    "definition": "lenken, richten. „Man kann steuern.“"
+    "definition": "lenken, richten."
   },
   {
     "id": "k1536",
     "wordType": "verb",
     "topic": "technik",
     "persian": "حذف کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „ausblenden“, etwas aus der Ansicht entfernen.",
     "verb": {
       "infinitiv": "ausblenden",
       "praeteritum": "blendete aus",
@@ -7431,7 +7431,7 @@
         "praesens_sie": ""
       }
     },
-    "definition": "etwas aus der Ansicht entfernen. „Man kann ausblenden.“"
+    "definition": "etwas aus der Ansicht entfernen."
   },
   {
     "id": "k1538",
@@ -7453,14 +7453,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "einschließen, enthalten. „Ich umfasse gerne.“"
+    "definition": "einschließen, enthalten."
   },
   {
     "id": "k1543",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "نیاز داشتن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „erfordern“, notwendig machen.",
     "verb": {
       "infinitiv": "erfordern",
       "praeteritum": "erforderte",
@@ -7475,14 +7475,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "notwendig machen. „Ich erfordere gerne.“"
+    "definition": "notwendig machen."
   },
   {
     "id": "k1544",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "نظارت کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „überwachen“, Kontrolle ausüben.",
     "verb": {
       "infinitiv": "überwachen",
       "praeteritum": "überwachte",
@@ -7497,14 +7497,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "Kontrolle ausüben. „Man kann überwachen.“"
+    "definition": "Kontrolle ausüben."
   },
   {
     "id": "k1547",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تاج‌گذاری کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „krönen“, mit einem Kranz/Ehre versehen.",
     "verb": {
       "infinitiv": "krönen",
       "praeteritum": "krönte",
@@ -7519,14 +7519,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "mit einem Kranz/Ehre versehen. „Ich kröne gerne.“"
+    "definition": "mit einem Kranz/Ehre versehen."
   },
   {
     "id": "k1550",
     "wordType": "verb",
     "topic": "technik",
     "persian": "خروج کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „ausloggen“, (engl.) sich abmelden.",
     "verb": {
       "infinitiv": "ausloggen",
       "praeteritum": "loggte aus",
@@ -7544,14 +7544,14 @@
     "synonyms": [
       "abmelden"
     ],
-    "definition": "(engl.) sich abmelden. „Das Wort 'ausloggen' stammt aus dem Englischen.“"
+    "definition": "(engl.) sich abmelden."
   },
   {
     "id": "k1573",
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "سفره‌خوانی کردن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „tafeln“, (veraltet) tafelte, tafeln (Präteritum).",
     "verb": {
       "infinitiv": "tafeln",
       "praeteritum": "tafelte",
@@ -7566,14 +7566,14 @@
         "praesens_sie": ""
       }
     },
-    "definition": "(veraltet) tafelte, tafeln (Präteritum). „Ich tafele gerne.“"
+    "definition": "(veraltet) tafelte, tafeln (Präteritum)."
   },
   {
     "id": "k1613",
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "لنگیدن",
-    "example": "",
+    "example": "In diesem Zusammenhang bedeutet „tappen“, unsicher gehen.",
     "verb": {
       "infinitiv": "tappen",
       "praeteritum": "tappte",
@@ -7588,15 +7588,15 @@
         "praesens_sie": ""
       }
     },
-    "definition": "unsicher gehen. „Ich tappe gerne.“"
+    "definition": "unsicher gehen."
   },
   {
     "id": "kaufen",
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "خریدن",
-    "example": "",
-    "definition": "etwas gegen Geld erwerben. „Ich möchte kaufen.“",
+    "example": "In diesem Zusammenhang bedeutet „kaufen“, etwas gegen Geld erwerben.",
+    "definition": "etwas gegen Geld erwerben.",
     "verb": {
       "infinitiv": "kaufen",
       "praeteritum": "",
@@ -7612,8 +7612,8 @@
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "(umg.) saufen",
-    "example": "",
-    "definition": "(umg.) alkoholische Getränke in großen Mengen trinken. „Ich möchte saufen.“",
+    "example": "In diesem Zusammenhang bedeutet „saufen“, (umg.) alkoholische Getränke in großen Mengen trinken.",
+    "definition": "(umg.) alkoholische Getränke in großen Mengen trinken.",
     "verb": {
       "infinitiv": "saufen",
       "praeteritum": "",
@@ -7629,8 +7629,8 @@
     "wordType": "verb",
     "topic": "technik",
     "persian": "سوراخ کردن",
-    "example": "",
-    "definition": "mit einem Werkzeug ein Loch machen. „Ich möchte bohren.“",
+    "example": "In diesem Zusammenhang bedeutet „bohren“, mit einem Werkzeug ein Loch machen.",
+    "definition": "mit einem Werkzeug ein Loch machen.",
     "verb": {
       "infinitiv": "bohren",
       "praeteritum": "",
@@ -7646,8 +7646,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "شنیدن",
-    "example": "",
-    "definition": "mit den Ohren wahrnehmen. „Man kann hören.“",
+    "example": "In diesem Zusammenhang bedeutet „hören“, mit den Ohren wahrnehmen.",
+    "definition": "mit den Ohren wahrnehmen.",
     "verb": {
       "infinitiv": "hören",
       "praeteritum": "",
@@ -7663,8 +7663,8 @@
     "wordType": "verb",
     "topic": "bildung",
     "persian": "آموختن",
-    "example": "",
-    "definition": "jemandem Wissen vermitteln. „Ich möchte lehren.“",
+    "example": "In diesem Zusammenhang bedeutet „lehren“, jemandem Wissen vermitteln.",
+    "definition": "jemandem Wissen vermitteln.",
     "verb": {
       "infinitiv": "lehren",
       "praeteritum": "",
@@ -7680,8 +7680,8 @@
     "wordType": "verb",
     "topic": "wohnen",
     "persian": "تمیز کردن",
-    "example": "",
-    "definition": "reinigen, sauber machen. „Ich möchte putzen.“",
+    "example": "In diesem Zusammenhang bedeutet „putzen“, reinigen, sauber machen.",
+    "definition": "reinigen, sauber machen.",
     "verb": {
       "infinitiv": "putzen",
       "praeteritum": "",
@@ -7697,8 +7697,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بستن",
-    "example": "",
-    "definition": "etwas zumachen. „Man kann schließen.“",
+    "example": "In diesem Zusammenhang bedeutet „schließen“, etwas zumachen.",
+    "definition": "etwas zumachen.",
     "verb": {
       "infinitiv": "schließen",
       "praeteritum": "",
@@ -7714,8 +7714,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "صبر کردن",
-    "example": "",
-    "definition": "bleiben, bis etwas geschieht. „Ich möchte warten.“",
+    "example": "In diesem Zusammenhang bedeutet „warten“, bleiben, bis etwas geschieht.",
+    "definition": "bleiben, bis etwas geschieht.",
     "verb": {
       "infinitiv": "warten",
       "praeteritum": "",
@@ -7731,8 +7731,8 @@
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "پرداخت کردن",
-    "example": "",
-    "definition": "Geld für etwas geben. „Ich möchte bezahlen.“",
+    "example": "In diesem Zusammenhang bedeutet „bezahlen“, Geld für etwas geben.",
+    "definition": "Geld für etwas geben.",
     "verb": {
       "infinitiv": "bezahlen",
       "praeteritum": "",
@@ -7748,8 +7748,8 @@
     "wordType": "verb",
     "topic": "wirtschaft",
     "persian": "فروختن",
-    "example": "",
-    "definition": "gegen Geld weggeben. „Man kann verkaufen.“",
+    "example": "In diesem Zusammenhang bedeutet „verkaufen“, gegen Geld weggeben.",
+    "definition": "gegen Geld weggeben.",
     "verb": {
       "infinitiv": "verkaufen",
       "praeteritum": "",
@@ -7765,8 +7765,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "فراموش کردن",
-    "example": "",
-    "definition": "nicht mehr wissen. „Man kann vergessen.“",
+    "example": "In diesem Zusammenhang bedeutet „vergessen“, nicht mehr wissen.",
+    "definition": "nicht mehr wissen.",
     "verb": {
       "infinitiv": "vergessen",
       "praeteritum": "",
@@ -7782,8 +7782,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "استفاده کردن",
-    "example": "",
-    "definition": "gebrauchen. „Ich möchte benutzen.“",
+    "example": "In diesem Zusammenhang bedeutet „benutzen“, gebrauchen.",
+    "definition": "gebrauchen.",
     "verb": {
       "infinitiv": "benutzen",
       "praeteritum": "",
@@ -7799,8 +7799,8 @@
     "wordType": "verb",
     "topic": "gesundheit",
     "persian": "زخمی کردن",
-    "example": "",
-    "definition": "einen Schaden zufügen. „Man kann verletzen.“",
+    "example": "In diesem Zusammenhang bedeutet „verletzen“, einen Schaden zufügen.",
+    "definition": "einen Schaden zufügen.",
     "verb": {
       "infinitiv": "verletzen",
       "praeteritum": "",
@@ -7816,8 +7816,8 @@
     "wordType": "verb",
     "topic": "bildung",
     "persian": "بهتر کردن",
-    "example": "",
-    "definition": "günstiger machen. „Ich möchte verbessern.“",
+    "example": "In diesem Zusammenhang bedeutet „verbessern“, günstiger machen.",
+    "definition": "günstiger machen.",
     "verb": {
       "infinitiv": "verbessern",
       "praeteritum": "",
@@ -7833,8 +7833,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تلاش کردن",
-    "example": "",
-    "definition": "es wagen. „Man kann versuchen.“",
+    "example": "In diesem Zusammenhang bedeutet „versuchen“, es wagen.",
+    "definition": "es wagen.",
     "verb": {
       "infinitiv": "versuchen",
       "praeteritum": "",
@@ -7850,8 +7850,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "نیاز داشتن",
-    "example": "",
-    "definition": "benötigen. „Ich möchte brauchen.“",
+    "example": "In diesem Zusammenhang bedeutet „brauchen“, benötigen.",
+    "definition": "benötigen.",
     "verb": {
       "infinitiv": "brauchen",
       "praeteritum": "",
@@ -7867,8 +7867,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تشکر کردن",
-    "example": "",
-    "definition": "sich bedanken. „Ich möchte danken.“",
+    "example": "In diesem Zusammenhang bedeutet „danken“, sich bedanken.",
+    "definition": "sich bedanken.",
     "verb": {
       "infinitiv": "danken",
       "praeteritum": "",
@@ -7884,8 +7884,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "بحث کردن",
-    "example": "",
-    "definition": "streiten, besprechen. „Man kann diskutieren.“",
+    "example": "In diesem Zusammenhang bedeutet „diskutieren“, streiten, besprechen.",
+    "definition": "streiten, besprechen.",
     "verb": {
       "infinitiv": "diskutieren",
       "praeteritum": "",
@@ -7901,8 +7901,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "جدا کردن",
-    "example": "",
-    "definition": "teilen. „Man kann trennen.“",
+    "example": "In diesem Zusammenhang bedeutet „trennen“, teilen.",
+    "definition": "teilen.",
     "verb": {
       "infinitiv": "trennen",
       "praeteritum": "",
@@ -7918,8 +7918,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "تغییر دادن",
-    "example": "",
-    "definition": "ändern. „Man kann verändern.“",
+    "example": "In diesem Zusammenhang bedeutet „verändern“, ändern.",
+    "definition": "ändern.",
     "verb": {
       "infinitiv": "verändern",
       "praeteritum": "",
@@ -7935,8 +7935,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "انتخاب کردن",
-    "example": "",
-    "definition": "auswählen. „Ich möchte wählen.“",
+    "example": "In diesem Zusammenhang bedeutet „wählen“, auswählen.",
+    "definition": "auswählen.",
     "verb": {
       "infinitiv": "wählen",
       "praeteritum": "",
@@ -7952,8 +7952,8 @@
     "wordType": "verb",
     "topic": "bildung",
     "persian": "تکرار کردن",
-    "example": "",
-    "definition": "nochmal tun. „Man kann wiederholen.“",
+    "example": "In diesem Zusammenhang bedeutet „wiederholen“, nochmal tun.",
+    "definition": "nochmal tun.",
     "verb": {
       "infinitiv": "wiederholen",
       "praeteritum": "",
@@ -7969,8 +7969,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "معرفی کردن",
-    "example": "",
-    "definition": "jemanden zeigen. „Ich möchte vorstellen.“",
+    "example": "In diesem Zusammenhang bedeutet „vorstellen“, jemanden zeigen.",
+    "definition": "jemanden zeigen.",
     "verb": {
       "infinitiv": "vorstellen",
       "praeteritum": "",
@@ -7986,8 +7986,8 @@
     "wordType": "verb",
     "topic": "gesellschaft",
     "persian": "شرکت کردن",
-    "example": "",
-    "definition": "dabei sein. „Ich möchte teilnehmen.“",
+    "example": "In diesem Zusammenhang bedeutet „teilnehmen“, dabei sein.",
+    "definition": "dabei sein.",
     "verb": {
       "infinitiv": "teilnehmen",
       "praeteritum": "",
