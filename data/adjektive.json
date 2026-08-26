@@ -1257,7 +1257,7 @@
       "komparativ": "fitter",
       "superlativ": "am fittesten"
     },
-    "definition": "fit."
+    "definition": "körperlich leistungsfähig, in guter Verfassung."
   },
   {
     "id": "k165",
@@ -1811,7 +1811,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "französisch."
+    "definition": "aus Frankreich stammend, auf Frankreich bezogen."
   },
   {
     "id": "k245",
@@ -1887,7 +1887,7 @@
       "komparativ": "härter",
       "superlativ": "am härtesten"
     },
-    "definition": "hart."
+    "definition": "fest, nicht nachgebend; auch: streng."
   },
   {
     "id": "k252",
@@ -2030,7 +2030,7 @@
       "komparativ": "enger",
       "superlativ": "am engsten"
     },
-    "definition": "eng."
+    "definition": "wenig Platz bietend, schmal."
   },
   {
     "id": "k279",
@@ -2125,7 +2125,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "null."
+    "definition": "nichts, kein Wert; die Zahl 0."
   },
   {
     "id": "k307",
@@ -2588,7 +2588,7 @@
       "engl.",
       "engländisch"
     ],
-    "definition": "englisch."
+    "definition": "aus England stammend, auf England bezogen."
   },
   {
     "id": "k381",
@@ -2664,7 +2664,7 @@
       "komparativ": "loser",
       "superlativ": "am losesten"
     },
-    "definition": "los."
+    "definition": "gelöst, nicht befestigt; frei."
   },
   {
     "id": "k407",
@@ -2677,7 +2677,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "lettisch."
+    "definition": "aus Lettland stammend."
   },
   {
     "id": "k414",
@@ -2848,7 +2848,7 @@
       "komparativ": "deutscher",
       "superlativ": "am deutschesten"
     },
-    "definition": "deutsch."
+    "definition": "aus Deutschland stammend, auf Deutschland bezogen."
   },
   {
     "id": "k441",
@@ -2877,7 +2877,7 @@
       "komparativ": "slowenischer",
       "superlativ": "am slowenischsten"
     },
-    "definition": "slowenisch."
+    "definition": "aus Slowenien stammend."
   },
   {
     "id": "k443",
@@ -2932,7 +2932,7 @@
       "sauer",
       "verärgert"
     ],
-    "definition": "böse."
+    "definition": "schlecht gesinnt, moralisch schlecht; auch: wütend."
   },
   {
     "id": "k466",
@@ -2951,7 +2951,7 @@
       "schlimm",
       "unwohl"
     ],
-    "definition": "übel."
+    "definition": "schlecht, unangenehm; moralisch verwerflich."
   },
   {
     "id": "k467",
@@ -2980,7 +2980,7 @@
     "synonyms": [
       "offen"
     ],
-    "definition": "auf."
+    "definition": "geöffnet, nicht geschlossen."
   },
   {
     "id": "k481",
@@ -3006,7 +3006,7 @@
       "komparativ": "rosaner",
       "superlativ": "am rosansten"
     },
-    "definition": "rosa."
+    "definition": "von der Farbe Rosa, hellrot."
   },
   {
     "id": "k491",
@@ -3056,7 +3056,7 @@
       "komparativ": "kälter",
       "superlativ": "am kältesten"
     },
-    "definition": "kalt.",
+    "definition": "von niedriger Temperatur; auch: unfreundlich, distanziert.",
     "synonyms": [
       "frigid",
       "frierend"
@@ -3102,7 +3102,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "zählbar."
+    "definition": "sich zählen lassend, in einzelnen Einheiten erfassbar."
   },
   {
     "id": "k535",
@@ -3128,7 +3128,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "besser."
+    "definition": "von höherer Qualität als etwas Vergleichbares (Komparativ von 'gut')."
   },
   {
     "id": "k546",
@@ -3144,7 +3144,7 @@
     "synonyms": [
       "betrunken"
     ],
-    "definition": "blau."
+    "definition": "von der Farbe des Himmels bei klarem Wetter."
   },
   {
     "id": "k547",
@@ -3173,7 +3173,7 @@
       "komparativ": "brauner",
       "superlativ": "am braunsten"
     },
-    "definition": "braun."
+    "definition": "von der Farbe zwischen Rot und Gelb, wie Erde oder Holz."
   },
   {
     "id": "k552",
@@ -3199,7 +3199,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "top."
+    "definition": "hervorragend, von bester Qualität."
   },
   {
     "id": "k555",
@@ -3212,7 +3212,7 @@
       "komparativ": "herber",
       "superlativ": "am herbsten"
     },
-    "definition": "herb."
+    "definition": "leicht bitter oder säuerlich im Geschmack; auch: streng, unnahbar."
   },
   {
     "id": "k559",
@@ -3231,7 +3231,7 @@
       "schmückend",
       "zierend"
     ],
-    "definition": "zierlich."
+    "definition": "klein und zart gebaut."
   },
   {
     "id": "k560",
@@ -3247,7 +3247,7 @@
     "synonyms": [
       "geschlossen"
     ],
-    "definition": "zu."
+    "definition": "geschlossen."
   },
   {
     "id": "k563",
@@ -3260,7 +3260,7 @@
       "komparativ": "grüner",
       "superlativ": "am grünsten"
     },
-    "definition": "grün.",
+    "definition": "von der Farbe des Grases oder der Blätter.",
     "synonyms": [
       "grün"
     ]
@@ -3302,7 +3302,7 @@
       "komparativ": "neuer",
       "superlativ": "am neuesten"
     },
-    "definition": "neu.",
+    "definition": "gerade erst entstanden oder erworben, nicht alt.",
     "synonyms": [
       "frisch",
       "neuwertig"
@@ -3324,7 +3324,7 @@
       "unbekleidet",
       "wie Gott einen schuf"
     ],
-    "definition": "nackt."
+    "definition": "ohne Kleidung, unbekleidet."
   },
   {
     "id": "k590",
@@ -3340,7 +3340,7 @@
     "synonyms": [
       "rechtwinklig"
     ],
-    "definition": "recht."
+    "definition": "richtig, angemessen."
   },
   {
     "id": "k591",
@@ -3353,7 +3353,7 @@
       "komparativ": "spanischer",
       "superlativ": "am spanischsten"
     },
-    "definition": "spanisch."
+    "definition": "aus Spanien stammend."
   },
   {
     "id": "k592",
@@ -3439,7 +3439,7 @@
       "komparativ": "japanischer",
       "superlativ": "am japanischsten"
     },
-    "definition": "japanisch."
+    "definition": "aus Japan stammend."
   },
   {
     "id": "k603",
@@ -3608,7 +3608,7 @@
       "her",
       "zu"
     ],
-    "definition": "weg."
+    "definition": "nicht mehr vorhanden, entfernt."
   },
   {
     "id": "k627",
@@ -3625,7 +3625,7 @@
       "geweiht",
       "tugendhaft"
     ],
-    "definition": "heilig."
+    "definition": "religiös verehrt, unantastbar."
   },
   {
     "id": "k628",
@@ -3669,7 +3669,7 @@
       "komparativ": "eigener",
       "superlativ": "am eigensten"
     },
-    "definition": "eigen."
+    "definition": "einer Person selbst gehörend, individuell."
   },
   {
     "id": "k633",
@@ -4047,7 +4047,7 @@
       "vorbei",
       "vorüber"
     ],
-    "definition": "aus."
+    "definition": "nicht (mehr) in Betrieb, ausgeschaltet."
   },
   {
     "id": "k708",
@@ -4186,7 +4186,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "über."
+    "definition": "übrig, verbleibend."
   },
   {
     "id": "k727",
@@ -4229,7 +4229,7 @@
       "klasse",
       "spitze"
     ],
-    "definition": "super."
+    "definition": "sehr gut, hervorragend."
   },
   {
     "id": "k732",
@@ -4397,7 +4397,7 @@
       "angeschaltet",
       "eingeschaltet"
     ],
-    "definition": "ein."
+    "definition": "die Zahl 1; einzeln."
   },
   {
     "id": "k769",
@@ -4497,7 +4497,7 @@
       "komparativ": "portugiesischer",
       "superlativ": "am portugiesischsten"
     },
-    "definition": "portugiesisch."
+    "definition": "aus Portugal stammend."
   },
   {
     "id": "k789",
@@ -4527,7 +4527,7 @@
       "komparativ": "schwärzer",
       "superlativ": "am schwärzesten"
     },
-    "definition": "schwarz.",
+    "definition": "von der dunkelsten aller Farben, ohne Helligkeit.",
     "synonyms": [
       "schwarz"
     ]
@@ -4549,7 +4549,7 @@
       "homosexuell",
       "warm"
     ],
-    "definition": "schwul."
+    "definition": "sich zum eigenen Geschlecht hingezogen fühlend (bei Männern)."
   },
   {
     "id": "k798",
@@ -4606,7 +4606,7 @@
       "komparativ": "fader",
       "superlativ": "am fadesten"
     },
-    "definition": "fade."
+    "definition": "geschmacklos, ohne Würze; auch: langweilig."
   },
   {
     "id": "k807",
@@ -4989,7 +4989,7 @@
       "komparativ": "milder",
       "superlativ": "am mildesten"
     },
-    "definition": "mild."
+    "definition": "sanft, nicht scharf oder streng."
   },
   {
     "id": "k877",
@@ -5054,7 +5054,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "dicker."
+    "definition": "von größerem Umfang (Komparativ von 'dick')."
   },
   {
     "id": "k887",
@@ -5072,7 +5072,7 @@
       "geil",
       "verrückt"
     ],
-    "definition": "toll."
+    "definition": "großartig, begeisternd."
   },
   {
     "id": "k888",
@@ -5190,7 +5190,7 @@
       "komparativ": "größer",
       "superlativ": "am größten"
     },
-    "definition": "groß.",
+    "definition": "von beträchtlicher Ausdehnung, nicht klein.",
     "synonyms": [
       "gewaltig",
       "riesig"
@@ -5207,7 +5207,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "fetter."
+    "definition": "von mehr Körperfett, dicker (Komparativ von 'fett')."
   },
   {
     "id": "k906",
@@ -5320,7 +5320,7 @@
     "synonyms": [
       "fremd"
     ],
-    "definition": "wild."
+    "definition": "in der Natur lebend, nicht gezähmt; auch: ungestüm."
   },
   {
     "id": "k929",
@@ -5410,7 +5410,7 @@
       "komparativ": "eleganter",
       "superlativ": "am elegantesten"
     },
-    "definition": "elegant."
+    "definition": "von gepflegter, stilvoller Erscheinung."
   },
   {
     "id": "k941",
@@ -5423,7 +5423,7 @@
       "komparativ": "vietnamesischer",
       "superlativ": "am vietnamesischsten"
     },
-    "definition": "vietnamesisch."
+    "definition": "aus Vietnam stammend."
   },
   {
     "id": "k946",
@@ -5436,7 +5436,7 @@
       "komparativ": "blinder",
       "superlativ": "am blindesten"
     },
-    "definition": "blind."
+    "definition": "nicht sehen könnend."
   },
   {
     "id": "k947",
@@ -5468,7 +5468,7 @@
       "komparativ": "willkommener",
       "superlativ": "am willkommensten"
     },
-    "definition": "willkommen."
+    "definition": "gern gesehen, erwünscht."
   },
   {
     "id": "k950",
@@ -5523,7 +5523,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "atonal."
+    "definition": "ohne feste Tonart (Musik)."
   },
   {
     "id": "k955",
@@ -5565,7 +5565,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "bunter."
+    "definition": "von mehr, kräftigeren Farben (Komparativ von 'bunt')."
   },
   {
     "id": "k961",
@@ -5702,7 +5702,7 @@
       "komparativ": "spitzer",
       "superlativ": "am spitzesten"
     },
-    "definition": "spitz."
+    "definition": "an einem Ende schmal zulaufend."
   },
   {
     "id": "k989",
@@ -5836,7 +5836,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "extra."
+    "definition": "zusätzlich, gesondert."
   },
   {
     "id": "k1005",
@@ -5849,7 +5849,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "fader."
+    "definition": "geschmackloser, langweiliger (Komparativ von 'fade')."
   },
   {
     "id": "k1006",
@@ -5903,7 +5903,7 @@
       "groß",
       "ordentlich"
     ],
-    "definition": "fest."
+    "definition": "nicht locker, stabil; auch: entschlossen."
   },
   {
     "id": "k1010",
@@ -6010,7 +6010,7 @@
       "komparativ": "stärker",
       "superlativ": "am stärksten"
     },
-    "definition": "stark.",
+    "definition": "körperlich kräftig; auch: intensiv, ausgeprägt.",
     "synonyms": [
       "kräftig",
       "mächtig"
@@ -6101,7 +6101,7 @@
       "komparativ": "feudaler",
       "superlativ": "am feudalsten"
     },
-    "definition": "feudal."
+    "definition": "das mittelalterliche Lehnswesen betreffend; auch: sehr aufwendig, herrschaftlich."
   },
   {
     "id": "k1046",
@@ -6127,7 +6127,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "viral."
+    "definition": "einen Virus betreffend; auch: sich rasant im Internet verbreitend."
   },
   {
     "id": "k1056",
@@ -6170,7 +6170,7 @@
       "global",
       "zwischenstaatlich"
     ],
-    "definition": "international."
+    "definition": "mehrere Staaten betreffend, über nationale Grenzen hinweg."
   },
   {
     "id": "k1061",
@@ -6226,7 +6226,7 @@
       "bedeutend",
       "maßgeblich"
     ],
-    "definition": "relevant."
+    "definition": "für eine Sache von Bedeutung."
   },
   {
     "id": "k1065",
@@ -6246,7 +6246,7 @@
       "unmaßgeblich",
       "unwichtig"
     ],
-    "definition": "irrelevant."
+    "definition": "ohne Bedeutung, unwichtig."
   },
   {
     "id": "k1066",
@@ -6301,7 +6301,7 @@
       "komparativ": "ferner",
       "superlativ": "am fernsten"
     },
-    "definition": "fern."
+    "definition": "weit entfernt."
   },
   {
     "id": "k1078",
@@ -6343,7 +6343,7 @@
       "komparativ": "wesentlicher",
       "superlativ": "am wesentlichsten"
     },
-    "definition": "wesentlich."
+    "definition": "für den Kern einer Sache wichtig, entscheidend."
   },
   {
     "id": "k1085",
@@ -6356,7 +6356,7 @@
       "komparativ": "nationaler",
       "superlativ": "am nationalsten"
     },
-    "definition": "national."
+    "definition": "ein ganzes Land, eine Nation betreffend."
   },
   {
     "id": "k1097",
@@ -6504,7 +6504,7 @@
       "unvoreingenommen",
       "wertfrei"
     ],
-    "definition": "neutral."
+    "definition": "keine Partei ergreifend, unparteiisch."
   },
   {
     "id": "k1119",
@@ -6556,7 +6556,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "prompter."
+    "definition": "unmittelbarer, schneller reagierend (Komparativ von 'prompt')."
   },
   {
     "id": "k1130",
@@ -6707,7 +6707,7 @@
       "komparativ": "jüdischer",
       "superlativ": "am jüdischsten"
     },
-    "definition": "jüdisch."
+    "definition": "das Judentum oder jüdische Menschen betreffend."
   },
   {
     "id": "k1168",
@@ -6861,7 +6861,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "frontal."
+    "definition": "von vorne, die Vorderseite betreffend."
   },
   {
     "id": "k1203",
@@ -6877,7 +6877,7 @@
     "synonyms": [
       "hochwertig"
     ],
-    "definition": "Premium."
+    "definition": "von besonders hoher Qualität, gehoben."
   },
   {
     "id": "k1204",
@@ -6937,7 +6937,7 @@
       "aus",
       "leer"
     ],
-    "definition": "alle."
+    "definition": "die gesamte Menge, ausnahmslos."
   },
   {
     "id": "k1211",
@@ -6980,7 +6980,7 @@
       "eiförmig",
       "eirund"
     ],
-    "definition": "oval."
+    "definition": "eiförmig, länglich rund."
   },
   {
     "id": "k1218",
@@ -7006,7 +7006,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "idempotent."
+    "definition": "bei mehrfacher Anwendung dasselbe Ergebnis liefernd (Mathematik/Informatik)."
   },
   {
     "id": "k1222",
@@ -7114,7 +7114,7 @@
       "Gold-",
       "aus Gold"
     ],
-    "definition": "golden."
+    "definition": "aus Gold bestehend oder goldfarben."
   },
   {
     "id": "k1240",
@@ -7148,7 +7148,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "chiral."
+    "definition": "nicht deckungsgleich mit dem eigenen Spiegelbild (Chemie/Physik)."
   },
   {
     "id": "k1244",
@@ -7236,7 +7236,7 @@
     "synonyms": [
       "arbiträr"
     ],
-    "definition": "willkürlich."
+    "definition": "nach Belieben, ohne erkennbare Regel."
   },
   {
     "id": "k1260",
@@ -7275,7 +7275,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "alveolar."
+    "definition": "das Zahnfach oder die Lungenbläschen betreffend (Anatomie/Phonetik)."
   },
   {
     "id": "k1263",
@@ -7340,7 +7340,7 @@
       "komparativ": "indonesischer",
       "superlativ": "am indonesischsten"
     },
-    "definition": "indonesisch."
+    "definition": "aus Indonesien stammend."
   },
   {
     "id": "k1274",
@@ -7371,7 +7371,7 @@
       "strafbar",
       "ungesetzlich"
     ],
-    "definition": "illegal."
+    "definition": "gesetzeswidrig, nicht erlaubt."
   },
   {
     "id": "k1279",
@@ -7384,7 +7384,7 @@
       "komparativ": "impotenter",
       "superlativ": "am impotentesten"
     },
-    "definition": "impotent."
+    "definition": "zeugungsunfähig oder machtlos."
   },
   {
     "id": "k1280",
@@ -7397,7 +7397,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "weiblich."
+    "definition": "das weibliche Geschlecht betreffend."
   },
   {
     "id": "k1282",
@@ -7540,7 +7540,7 @@
       "komparativ": "älter",
       "superlativ": "am ältesten"
     },
-    "definition": "alt.",
+    "definition": "vor langer Zeit entstanden oder geboren, nicht jung.",
     "synonyms": [
       "älter",
       "betagt"
@@ -7580,7 +7580,7 @@
       "barbarisch",
       "kaltblütig"
     ],
-    "definition": "brutal."
+    "definition": "roh und gewalttätig."
   },
   {
     "id": "k1320",
@@ -7658,7 +7658,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "minder."
+    "definition": "geringer, weniger wertvoll."
   },
   {
     "id": "k1328",
@@ -7731,7 +7731,7 @@
       "verdutzt",
       "verwirrt"
     ],
-    "definition": "perplex."
+    "definition": "verblüfft, sprachlos vor Überraschung."
   },
   {
     "id": "k1334",
@@ -7796,7 +7796,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "sagittal."
+    "definition": "in der Ebene, die den Körper in eine linke und rechte Hälfte teilt (Anatomie)."
   },
   {
     "id": "k1345",
@@ -7809,7 +7809,7 @@
       "komparativ": "",
       "superlativ": "innerster"
     },
-    "definition": "inner."
+    "definition": "im Inneren befindlich, nicht äußerlich."
   },
   {
     "id": "k1346",
@@ -7835,7 +7835,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "tabu."
+    "definition": "gesellschaftlich verboten anzusprechen oder zu tun."
   },
   {
     "id": "k1351",
@@ -7877,7 +7877,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "fester."
+    "definition": "stabiler, weniger locker (Komparativ von 'fest')."
   },
   {
     "id": "k1362",
@@ -7890,7 +7890,7 @@
       "komparativ": "optimaler",
       "superlativ": "am optimalsten"
     },
-    "definition": "optimal."
+    "definition": "bestmöglich."
   },
   {
     "id": "k1365",
@@ -7903,7 +7903,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "optional."
+    "definition": "wahlweise, nicht verpflichtend."
   },
   {
     "id": "k1366",
@@ -7955,7 +7955,7 @@
       "komparativ": "trivialer",
       "superlativ": "am trivialsten"
     },
-    "definition": "trivial."
+    "definition": "einfach, ohne besondere Bedeutung."
   },
   {
     "id": "k1395",
@@ -7988,7 +7988,7 @@
       "active",
       "aktive"
     ],
-    "definition": "aktiv."
+    "definition": "tätig, sich engagierend."
   },
   {
     "id": "k1399",
@@ -8052,7 +8052,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "viele."
+    "definition": "eine große Anzahl von etwas."
   },
   {
     "id": "k1409",
@@ -8065,7 +8065,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "einige."
+    "definition": "eine unbestimmte, kleinere Anzahl von etwas."
   },
   {
     "id": "k1410",
@@ -8078,7 +8078,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "wenige."
+    "definition": "nur eine kleine Anzahl von etwas."
   },
   {
     "id": "k1411",
@@ -8091,7 +8091,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "andere."
+    "definition": "nicht dieselben, verschieden von den genannten."
   },
   {
     "id": "k1412",
@@ -8127,7 +8127,7 @@
       "groß",
       "viel"
     ],
-    "definition": "lang."
+    "definition": "von großer Ausdehnung in einer Richtung; auch: von langer Dauer."
   },
   {
     "id": "k1414",
@@ -8146,7 +8146,7 @@
       "schwierig",
       "sehr"
     ],
-    "definition": "schwer."
+    "definition": "von hohem Gewicht; auch: schwierig."
   },
   {
     "id": "k1415",
@@ -8179,7 +8179,7 @@
     "synonyms": [
       "lang"
     ],
-    "definition": "kurz."
+    "definition": "von geringer Ausdehnung oder Dauer."
   },
   {
     "id": "k1417",
@@ -8198,7 +8198,7 @@
       "schwach",
       "wässrig"
     ],
-    "definition": "dünn."
+    "definition": "von geringem Umfang oder geringer Dicke."
   },
   {
     "id": "k1452",
@@ -8211,7 +8211,7 @@
       "komparativ": "straffer",
       "superlativ": "am straffsten"
     },
-    "definition": "straff."
+    "definition": "fest gespannt, ohne Spielraum."
   },
   {
     "id": "k1454",
@@ -8224,7 +8224,7 @@
       "komparativ": "weißer",
       "superlativ": "am weißesten"
     },
-    "definition": "weiß.",
+    "definition": "von der hellsten aller Farben.",
     "synonyms": [
       "weiß"
     ]
@@ -8240,7 +8240,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "regional."
+    "definition": "auf eine bestimmte Region begrenzt."
   },
   {
     "id": "k1457",
@@ -8373,7 +8373,7 @@
       "komparativ": "reicher",
       "superlativ": "am reichsten"
     },
-    "definition": "reich."
+    "definition": "über viel Vermögen verfügend."
   },
   {
     "id": "k1489",
@@ -8399,7 +8399,7 @@
       "komparativ": "ungewöhnlicher",
       "superlativ": "am ungewöhnlichsten"
     },
-    "definition": "ungewöhnlich."
+    "definition": "vom Üblichen abweichend, selten."
   },
   {
     "id": "k1491",
@@ -8431,7 +8431,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "täglich."
+    "definition": "jeden Tag stattfindend."
   },
   {
     "id": "k1498",
@@ -8457,7 +8457,7 @@
       "komparativ": "matter",
       "superlativ": "am mattesten"
     },
-    "definition": "matt."
+    "definition": "ohne Glanz, stumpf; auch: kraftlos."
   },
   {
     "id": "k1504",
@@ -8470,7 +8470,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "minimal."
+    "definition": "so klein wie möglich, sehr gering."
   },
   {
     "id": "k1505",
@@ -8483,7 +8483,7 @@
       "komparativ": "emotionaler",
       "superlativ": "am emotionalsten"
     },
-    "definition": "emotional."
+    "definition": "von Gefühlen geprägt oder bewegt."
   },
   {
     "id": "k1506",
@@ -8496,7 +8496,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "fossil."
+    "definition": "aus urzeitlichen Überresten bestehend."
   },
   {
     "id": "k1507",
@@ -8555,7 +8555,7 @@
       "komparativ": "unvollständiger",
       "superlativ": "am unvollständigsten"
     },
-    "definition": "unvollständig."
+    "definition": "nicht vollständig, mit fehlenden Teilen."
   },
   {
     "id": "k1525",
@@ -8606,7 +8606,7 @@
       "selbstverantwortlich",
       "selbständig"
     ],
-    "definition": "autonom."
+    "definition": "selbstständig, unabhängig von anderen entscheidend."
   },
   {
     "id": "k1529",
@@ -8619,7 +8619,7 @@
       "komparativ": "unabhängiger",
       "superlativ": "am unabhängigsten"
     },
-    "definition": "unabhängig."
+    "definition": "nicht von anderen abhängig."
   },
   {
     "id": "k1535",
@@ -8632,7 +8632,7 @@
       "komparativ": "vielfältiger",
       "superlativ": "am vielfältigsten"
     },
-    "definition": "vielfältig."
+    "definition": "aus vielen verschiedenen Arten bestehend."
   },
   {
     "id": "k1551",
@@ -8676,7 +8676,7 @@
       "schnieke",
       "toll"
     ],
-    "definition": "prima."
+    "definition": "sehr gut, ausgezeichnet."
   },
   {
     "id": "k1560",
@@ -8689,7 +8689,7 @@
       "komparativ": "sichtbarer",
       "superlativ": "am sichtbarsten"
     },
-    "definition": "sichtbar."
+    "definition": "mit den Augen wahrnehmbar."
   },
   {
     "id": "k1563",
@@ -8728,7 +8728,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "interstellar."
+    "definition": "zwischen den Sternen befindlich."
   },
   {
     "id": "k1570",
@@ -8814,7 +8814,7 @@
       "unintelligent",
       "unterbelichtet"
     ],
-    "definition": "dumm."
+    "definition": "wenig Verstand zeigend."
   },
   {
     "id": "k1583",
@@ -8846,7 +8846,7 @@
       "gefüllt",
       "satt"
     ],
-    "definition": "voll."
+    "definition": "bis zum Rand gefüllt, nichts mehr fassend."
   },
   {
     "id": "k1588",
@@ -8898,7 +8898,7 @@
       "komparativ": "tonaler",
       "superlativ": "am tonalsten"
     },
-    "definition": "tonal."
+    "definition": "eine bestimmte Tonart oder Klangfarbe betreffend."
   },
   {
     "id": "k1593",
@@ -8924,7 +8924,7 @@
       "komparativ": "patenter",
       "superlativ": "am patentesten"
     },
-    "definition": "patent."
+    "definition": "klug und geschickt, pfiffig."
   },
   {
     "id": "k1595",
@@ -9054,7 +9054,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "mongoloid."
+    "definition": "veraltete, heute als diskriminierend geltende Bezeichnung für äußere Merkmale des Down-Syndroms."
   },
   {
     "id": "k1633",
@@ -9080,7 +9080,7 @@
       "komparativ": "konvexer",
       "superlativ": "am konvexesten"
     },
-    "definition": "konvex."
+    "definition": "nach außen gewölbt."
   },
   {
     "id": "k1635",
@@ -9097,7 +9097,7 @@
       "ungerecht",
       "unlauter"
     ],
-    "definition": "unfair."
+    "definition": "nicht gerecht, regelwidrig."
   },
   {
     "id": "k1636",
@@ -9149,7 +9149,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "baskisch."
+    "definition": "das Baskenland oder die baskische Sprache betreffend."
   },
   {
     "id": "k1645",
@@ -9211,7 +9211,7 @@
       "hervorragend",
       "klasse"
     ],
-    "definition": "genial."
+    "definition": "außergewöhnlich klug und einfallsreich."
   },
   {
     "id": "k1653",
@@ -9250,7 +9250,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "postmodern."
+    "definition": "die Postmoderne betreffend, nach der Moderne kommend."
   },
   {
     "id": "k1662",
@@ -9263,7 +9263,7 @@
       "komparativ": "trauriger",
       "superlativ": "am traurigsten"
     },
-    "definition": "traurig.",
+    "definition": "von Kummer erfüllt, unglücklich.",
     "synonyms": [
       "betrübt",
       "wehmütig"
@@ -9280,7 +9280,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "homosexuell."
+    "definition": "sich zum eigenen Geschlecht hingezogen fühlend."
   },
   {
     "id": "k1670",
@@ -9358,7 +9358,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "planar."
+    "definition": "in einer Ebene liegend."
   },
   {
     "id": "k1686",
@@ -9371,7 +9371,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "gleich."
+    "definition": "identisch, nicht unterschiedlich."
   },
   {
     "id": "k1687",
@@ -9384,7 +9384,7 @@
       "komparativ": "",
       "superlativ": ""
     },
-    "definition": "dimensional."
+    "definition": "eine bestimmte Anzahl von Dimensionen betreffend."
   },
   {
     "id": "k1688",
